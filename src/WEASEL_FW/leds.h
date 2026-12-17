@@ -1,8 +1,11 @@
 // =============================================================================
 // leds.h — 4x AW9523 LED drivers over I2C
 //
-// The panel code builds a whole frame (clear(), then set() for every lit LED),
-// and flush() writes only the chips whose outputs changed.
+// The panel code builds a whole frame (clear(), then set() / setLevel() for
+// every lit LED), and flush() writes only the LEDs whose value changed.
+// Each LED has a level, 0..1 of the panel brightness, so indicators can fade
+// (envelope, pulsar, LPG modulation, random voltage, clock). On the prototype
+// boards (GPIO outputs) a level of half or more is simply "on".
 // =============================================================================
 #pragma once
 #include "Arduino.h"
@@ -54,54 +57,59 @@ class Leds
 
   void clear() { memset(frame_, 0, sizeof(frame_)); }
 
-  // Lights entry `index` of a group (out-of-range indexes are ignored)
+  // Lights entry `index` of a group fully (out-of-range indexes are ignored)
   inline void set(const LedLocation* group, int size, int index)
   {
     if (index < 0 || index >= size) return;
     const LedLocation& l = group[index];
-    frame_[l.chip][l.port] |= (1 << l.bit);
+    frame_[l.chip][l.port * 8 + l.bit] = 255;
   }
   template <int N>
   inline void set(const LedLocation (&group)[N], int index) { set(group, N, index); }
 
+  // One LED at a level, 0..1 of the panel brightness (clamped)
+  inline void setLevel(const LedLocation& l, float level)
+  {
+    if (!(level > 0.0f)) level = 0.0f;  // (also catches NaN)
+    if (level > 1.0f) level = 1.0f;
+    frame_[l.chip][l.port * 8 + l.bit] = (uint8_t)(level * 255.0f + 0.5f);
+  }
+
   void forceWrite() { force_ = true; }
 
-  // Writes the chips whose outputs changed. `idle` runs after each chip write
-  // (each is ~0.5 ms of I2C: don't let MIDI clock wait behind all four).
+  // Writes the LEDs that changed. `idle` runs after each chip that was written
+  // (don't let MIDI clock wait behind all four).
   WEASEL_NOINLINE void flush(void (*idle)())
   {
     for (int chip = 0; chip < kLedChipCount; chip++)
     {
       if (!chipPresent[chip]) continue;
-      if (!force_ && frame_[chip][0] == written_[chip][0] && frame_[chip][1] == written_[chip][1]) continue;
-
-      const uint8_t p0 = frame_[chip][0];
-      const uint8_t p1 = frame_[chip][1];
 #if !WEASEL_LED_SINK_WIRING
+      uint8_t p[2] = { 0, 0 };
+      for (int i = 0; i < 16; i++)
+        if (frame_[chip][i] >= 128) p[i >> 3] |= (uint8_t)(1 << (i & 7));
+      if (!force_ && p[0] == writtenBits_[chip][0] && p[1] == writtenBits_[chip][1]) continue;
       Wire.beginTransmission(kLedChipAddress[chip]);
       Wire.write(kRegOutput);
-      Wire.write(p0);
-      Wire.write(p1);
-      bool ok = (Wire.endTransmission() == 0);
+      Wire.write(p[0]);
+      Wire.write(p[1]);
+      if (Wire.endTransmission() == 0)
+      {
+        writtenBits_[chip][0] = p[0];
+        writtenBits_[chip][1] = p[1];
+      }
 #else
-      // One DIM register per LED that changed (all 16 on a forced write)
-      bool ok = true;
-      for (int port = 0; port < 2; port++)
+      // One DIM register per LED whose current changed (all 16 on a forced write)
+      bool any = false;
+      for (int i = 0; i < 16; i++)
       {
-        uint8_t changed = force_ ? 0xFF : (uint8_t)(frame_[chip][port] ^ written_[chip][port]);
-        for (int b = 0; b < 8; b++)
-        {
-          if (!((changed >> b) & 1)) continue;
-          bool on = (frame_[chip][port] >> b) & 1;
-          ok &= writeRegister(kLedChipAddress[chip], dimRegister(port, b), on ? brightness : 0);
-        }
+        uint8_t dim = (uint8_t)(((uint16_t)frame_[chip][i] * brightness + 127) / 255);
+        if (!force_ && dim == writtenDim_[chip][i]) continue;
+        if (writeRegister(kLedChipAddress[chip], dimRegister(i >> 3, i & 7), dim)) writtenDim_[chip][i] = dim;
+        any = true;
       }
+      if (!any) continue;
 #endif
-      if (ok)
-      {
-        written_[chip][0] = p0;
-        written_[chip][1] = p1;
-      }
       idle();
     }
     force_ = false;
@@ -179,8 +187,12 @@ class Leds
 #endif
   }
 
-  uint8_t frame_[kLedChipCount][2] = { { 0 } };    // desired state [chip][port]
-  uint8_t written_[kLedChipCount][2] = { { 0 } };  // last state sent to the chip
+  uint8_t frame_[kLedChipCount][16] = { { 0 } };  // desired level [chip][port * 8 + bit], 0-255
+#if !WEASEL_LED_SINK_WIRING
+  uint8_t writtenBits_[kLedChipCount][2] = { { 0 } };  // last outputs sent [chip][port]
+#else
+  uint8_t writtenDim_[kLedChipCount][16] = { { 0 } };  // last DIM sent [chip][pin]
+#endif
   bool force_ = true;
 };
 }  // namespace weasel

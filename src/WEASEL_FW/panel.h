@@ -128,9 +128,52 @@ inline void scanButtons(Synth& s, Buttons& buttons)
 }
 
 // -----------------------------------------------------------------------------
-// MODE LEDS: built from the real synth state, so they always show the firmware state
+// CLOCK LED (D65): a short flash, fading out over kFlashMs, on every beat of the
+// clock - the internal clock (one beat per clock step, as the web editor counts
+// BPM), or each quarter note of MIDI clock in sync mode. poll() runs every pass
+// of the main loop so the flash starts on time; level() is read by updateLeds().
 // -----------------------------------------------------------------------------
-WEASEL_NOINLINE inline void updateLeds(Synth& s, const Buttons& buttons, void (*idle)())
+class ClockFlash
+{
+ public:
+  static const unsigned long kFlashMs = 30;
+
+  void poll(const Synth& s, unsigned long nowMs)
+  {
+    uint32_t internal = s.meters.clockBeats;
+    uint32_t midi = s.midiClock.beats;
+    bool beat = s.midiClock.sync ? (midi != lastMidi_) : (internal != lastInternal_);
+    lastInternal_ = internal;
+    lastMidi_ = midi;
+    if (beat)
+    {
+      beatMs_ = nowMs;
+      flashing_ = true;
+    }
+  }
+
+  float level(unsigned long nowMs)
+  {
+    if (!flashing_) return 0.0f;
+    unsigned long dt = nowMs - beatMs_;
+    if (dt >= kFlashMs)
+    {
+      flashing_ = false;
+      return 0.0f;
+    }
+    return 1.0f - (float)dt / (float)kFlashMs;
+  }
+
+ private:
+  uint32_t lastInternal_ = 0, lastMidi_ = 0;
+  unsigned long beatMs_ = 0;
+  bool flashing_ = false;
+};
+
+// -----------------------------------------------------------------------------
+// PANEL LEDS: built from the real synth state, so they always show the firmware state
+// -----------------------------------------------------------------------------
+WEASEL_NOINLINE inline void updateLeds(Synth& s, const Buttons& buttons, ClockFlash& clockFlash, void (*idle)())
 {
   Leds& l = s.leds;
   l.clear();
@@ -140,7 +183,6 @@ WEASEL_NOINLINE inline void updateLeds(Synth& s, const Buttons& buttons, void (*
   l.set(leds::ENV_TRIG, s.env.triggerMode);
   l.set(leds::ENV_MODE, s.env.mode);
   l.set(leds::PULSAR_MODE, s.pulsar.mode);
-  if (s.pulsar.running) l.set(leds::PULSAR_ACT, 0);
   l.set(leds::MODOSC_AMFM, s.modOsc.amplitudeMod ? 1 : 0);
   l.set(leds::MODOSC_WAVE, s.modOsc.waveIndex);
   l.set(leds::COMP_POL, s.compOsc.inverted ? 1 : 0);
@@ -160,6 +202,16 @@ WEASEL_NOINLINE inline void updateLeds(Synth& s, const Buttons& buttons, void (*
     if (flash1 ? flashOn : (i == (int)s.lpg1.mode)) l.set(leds::LPG1_MODE, i);
     if (flash2 ? flashOn : (i == (int)s.lpg2.mode)) l.set(leds::LPG2_MODE, i);
   }
+
+  // Activity indicators, faded to their signal (0..1 of the panel brightness)
+  const PanelMeters& m = s.meters;
+  l.setLevel(leds::ENV_OUT, m.env);                            // D31: fades in / out with attack and decay
+  l.setLevel(leds::PULSAR_OUT, m.pulsar);                      // D37: every burst, fading with its decay
+  l.setLevel(leds::PULSAR_MANUAL, m.pulsarManual);             // D35: MANUAL triggers only
+  l.setLevel(leds::LPG1_MOD, m.lpg1Mod);                       // D41 / D45: what's patched into each LPG level
+  l.setLevel(leds::LPG2_MOD, m.lpg2Mod);
+  l.setLevel(leds::RANDOM_OUT, s.random.value);                // D62: the held random voltage
+  l.setLevel(leds::CLOCK_BEAT, clockFlash.level(millis()));    // D65: a flash on every beat
 
   l.flush(idle);
 }

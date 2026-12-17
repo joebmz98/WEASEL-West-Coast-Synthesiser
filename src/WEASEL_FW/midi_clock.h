@@ -30,6 +30,9 @@ class MidiClock
   float tempo = 120.0f;     // received tempo in BPM, averaged over a beat (web monitor)
   uint32_t lastTickMs = 0;  // when the last tick arrived
 
+  // Quarter notes received (24 ticks), counted from Start: the clock LED in sync mode
+  volatile uint32_t beats = 0;
+
   // Ticks per step, chosen by the CLOCK pot in sync mode
   int divisionIndex = 0;
   float division = 1.0f;
@@ -57,6 +60,11 @@ class MidiClock
     lastTickMs = nowMs;
     active = true;
     tickCount_ = tickCount_ + 1;
+    if (++beatTick_ >= 24)
+    {
+      beatTick_ = 0;
+      beats = beats + 1;
+    }
   }
 
   // Main loop: transport messages
@@ -65,6 +73,7 @@ class MidiClock
     startTickCount_ = tickCount_;  // written before the flag the audio callback reads
     startPending_ = true;
     transportRunning_ = true;
+    beatTick_ = 23;  // the first tick after Start is beat 1
   }
   void cont() { transportRunning_ = true; }
   void stop() { transportRunning_ = false; }
@@ -72,6 +81,7 @@ class MidiClock
   {
     resyncPending_ = true;
     transportRunning_ = true;
+    beatTick_ = 23;
   }
 
   // Main loop: is a clock arriving at all (whether or not sync is on)?
@@ -145,6 +155,7 @@ class MidiClock
   volatile bool transportRunning_ = true;    // false after Stop, until Start / Continue
   uint32_t tickTimesUs_[kTempoWindow + 1];
   uint8_t tickTimeHead_ = 0, tickTimeCount_ = 0;
+  uint8_t beatTick_ = 23;  // ticks into the current quarter note (main loop)
   uint32_t audioSeenTickCount_ = 0;  // audio callback only
   uint32_t seqTickAccum_ = 0;        // audio callback only: ticks towards the next step
 };

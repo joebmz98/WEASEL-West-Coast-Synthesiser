@@ -154,29 +154,34 @@ struct LedLocation
 
 namespace leds
 {
-const LedLocation SEQ_TRIG[] = { { 0, 0, 0 }, { 0, 0, 1 }, { 0, 0, 2 } };    // CLOCK, PULSAR, MIDI
-const LedLocation SEQ_STAGES[] = { { 0, 0, 3 }, { 0, 0, 4 }, { 0, 0, 5 } };  // 3, 4, 5 steps
-const LedLocation ENV_TRIG[] = { { 0, 1, 3 }, { 0, 1, 4 }, { 0, 1, 5 } };    // SEQ, PULSAR, MIDI
-const LedLocation ENV_MODE[] = { { 0, 1, 6 }, { 0, 1, 7 }, { 1, 0, 0 } };    // TRANSIENT, SUSTAIN, OSCILLATE
-const LedLocation PULSAR_MODE[] = { { 1, 0, 2 }, { 1, 0, 3 }, { 1, 0, 4 } };  // SEQ, MIDI, OSC
-// Pulsar trigger LED: D35 (U2 P0_5) lights while the pulsar fires. D36 (P0_6) was removed.
-const LedLocation PULSAR_ACT[] = { { 1, 0, 5 } };
-const LedLocation MODOSC_AMFM[] = { { 2, 0, 4 }, { 2, 0, 5 } };                         // FM, AM
-const LedLocation MODOSC_WAVE[] = { { 2, 0, 0 }, { 2, 0, 1 }, { 2, 0, 2 }, { 2, 0, 3 } };  // SIN, TRI, SAW, SQUARE
-const LedLocation COMP_POL[] = { { 2, 0, 6 }, { 2, 0, 7 } };                            // NORMAL, INVERTED
-const LedLocation COMP_WAVE[] = { { 2, 1, 0 }, { 2, 1, 1 }, { 2, 1, 2 } };              // TRI, SAW, SQUARE
-const LedLocation QUANTIZE[] = { { 2, 1, 3 }, { 2, 1, 4 } };                            // OFF, ON
-const LedLocation RANDOM_MODE[] = { { 2, 1, 5 }, { 2, 1, 6 }, { 2, 1, 7 } };            // SEQ, PULSAR, MIDI
-const LedLocation CLOCK_SYNC[] = { { 3, 0, 1 }, { 3, 0, 2 } };                          // FREE, MIDI SYNC
-// Sequencer step LEDs (U1 @ 0x58): D9 = P0_6, D14 = P0_7, D15 = P1_0, D16 = P1_1, D17 = P1_2
-const LedLocation SEQ_STEP[] = { { 0, 0, 6 }, { 0, 0, 7 }, { 0, 1, 0 }, { 0, 1, 1 }, { 0, 1, 2 } };
-// LPG mode LEDs: U2 @ 0x59 port 1 - the same driver as the EG oscillating / trigger and
-// pulsar LEDs on its port 0, so if those light, U2 is answering.
-// LPG 1 = D38 LO PASS (P1_0), D39 COMBI (P1_1), D40 VCA (P1_2);
-// LPG 2 = D42 LO PASS (P1_4), D43 COMBI (P1_5), D44 VCA (P1_6).
-// D41 / D45 (P1_3 / P1_7) are the LPG trigger indicators, not used yet.
-const LedLocation LPG1_MODE[] = { { 1, 1, 2 }, { 1, 1, 0 }, { 1, 1, 1 } };  // VCA, LP, COMBI
-const LedLocation LPG2_MODE[] = { { 1, 1, 6 }, { 1, 1, 4 }, { 1, 1, 5 } };  // VCA, LP, COMBI
+// Final board (D-numbers on the schematic). U1 = 0x58 (chip 0), U2 = 0x59 (1),
+// U10 = 0x5A (2), U11 = 0x5B (3).
+
+// -- Mode selections: entry N lights for state N --
+const LedLocation SEQ_TRIG[] = { { 0, 0, 1 }, { 0, 0, 2 }, { 0, 0, 0 } };      // CLOCK D4, PULSAR D5, MIDI D3 (top)
+const LedLocation SEQ_STAGES[] = { { 0, 0, 5 }, { 0, 0, 4 }, { 0, 0, 3 } };    // 3 D8, 4 D7, 5 D6
+const LedLocation ENV_TRIG[] = { { 0, 1, 3 }, { 0, 1, 4 }, { 0, 1, 5 } };      // SEQ D18, PULSAR D19, MIDI D20
+const LedLocation ENV_MODE[] = { { 0, 1, 6 }, { 0, 1, 7 }, { 1, 0, 0 } };      // TRANSIENT D21, SUSTAIN D22, OSCILLATE D30
+const LedLocation PULSAR_MODE[] = { { 1, 0, 3 }, { 1, 0, 2 }, { 1, 0, 4 } };   // SEQ D33, MIDI D32, OSC (own trigger) D34
+const LedLocation MODOSC_AMFM[] = { { 2, 0, 4 }, { 2, 0, 5 } };                // FM D50, AM D51
+const LedLocation MODOSC_WAVE[] = { { 2, 0, 0 }, { 2, 0, 1 }, { 2, 0, 2 }, { 2, 0, 3 } };  // SIN D46, TRI D47, SAW D48, SQUARE D49
+const LedLocation COMP_POL[] = { { 2, 0, 6 }, { 2, 0, 7 } };                   // NORMAL D52, INVERTED D53
+const LedLocation COMP_WAVE[] = { { 2, 1, 2 }, { 2, 1, 0 }, { 2, 1, 1 } };     // firmware order TRI D56, SAW D54, SQUARE D55
+const LedLocation QUANTIZE[] = { { 2, 1, 4 }, { 2, 1, 3 } };                   // MIDI pitch OFF D58, ON D57
+const LedLocation RANDOM_MODE[] = { { 2, 1, 5 }, { 2, 1, 6 }, { 2, 1, 7 } };   // SEQ D59, PULSAR D60, MIDI D61
+const LedLocation CLOCK_SYNC[] = { { 3, 0, 1 }, { 3, 0, 2 } };                 // FREE D63, MIDI SYNC D64
+const LedLocation SEQ_STEP[] = { { 0, 0, 6 }, { 0, 0, 7 }, { 0, 1, 0 }, { 0, 1, 1 }, { 0, 1, 2 } };  // D9, D14, D15, D16, D17
+const LedLocation LPG1_MODE[] = { { 1, 1, 2 }, { 1, 1, 0 }, { 1, 1, 1 } };     // VCA D40, LO PASS D38, COMBI D39
+const LedLocation LPG2_MODE[] = { { 1, 1, 6 }, { 1, 1, 4 }, { 1, 1, 5 } };     // VCA D44, LO PASS D42, COMBI D43
+
+// -- Activity indicators (levels, 0..1 of the panel brightness) --
+const LedLocation ENV_OUT = { 1, 0, 1 };        // D31: the envelope's output (fades with attack / decay)
+const LedLocation PULSAR_MANUAL = { 1, 0, 5 };  // D35: a MANUAL pulsar trigger (fades with that burst)
+const LedLocation PULSAR_OUT = { 1, 0, 7 };     // D37: every pulsar burst, fading with its decay
+const LedLocation LPG1_MOD = { 1, 1, 3 };       // D41: modulation patched into LPG 1's level
+const LedLocation LPG2_MOD = { 1, 1, 7 };       // D45: modulation patched into LPG 2's level
+const LedLocation RANDOM_OUT = { 3, 0, 0 };     // D62: the random voltage (sample & hold)
+const LedLocation CLOCK_BEAT = { 3, 0, 3 };     // D65: a 30 ms flash on every beat of the clock
 }  // namespace leds
 
 }  // namespace weasel

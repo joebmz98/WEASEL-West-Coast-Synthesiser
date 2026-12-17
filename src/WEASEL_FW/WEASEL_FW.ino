@@ -101,6 +101,7 @@ using namespace weasel;
 
 Buttons buttons;
 PanelMemory panelMemory;
+ClockFlash clockFlash;
 CpuMeter cpuMeter;
 
 // Main-loop schedule
@@ -110,7 +111,7 @@ unsigned long lastPotRead = 0;
 unsigned long lastLedUpdate = 0;
 const unsigned long kPatchScanIntervalMs = 20;
 const unsigned long kPotReadIntervalMs = 5;
-const unsigned long kLedUpdateIntervalMs = 10;
+const unsigned long kLedUpdateIntervalMs = 5;  // fast enough for the fading indicators
 const size_t kAudioBlockSize = 64;
 
 // Called between slow panel I/O so MIDI bytes (clock above all) are read promptly
@@ -190,7 +191,7 @@ void setup()
 
   // -- PANEL MEMORY: power up with the modes from last time --
   panelMemory.begin(synth, buttons.isDown(kPanelResetButton));
-  updateLeds(synth, buttons, serviceMidi);
+  updateLeds(synth, buttons, clockFlash, serviceMidi);
 
   // -- START AUDIO (last, so every DSP object is initialised first) --
   DAISY.begin(AudioCallback);
@@ -228,6 +229,9 @@ void loop()
   // PANEL MEMORY: save the modes a few seconds after the last change
   panelMemory.poll(synth, now);
 
+  // CLOCK LED: note each beat as it happens
+  clockFlash.poll(synth, millis());
+
   // BUTTONS
   if (now - lastButtonRead >= Buttons::kReadIntervalMs)
   {
@@ -252,7 +256,7 @@ void loop()
   // LEDS
   if (now - lastLedUpdate >= kLedUpdateIntervalMs)
   {
-    updateLeds(synth, buttons, serviceMidi);
+    updateLeds(synth, buttons, clockFlash, serviceMidi);
     lastLedUpdate = now;
   }
 

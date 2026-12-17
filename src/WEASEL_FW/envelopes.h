@@ -145,6 +145,8 @@ class Pulsar
   volatile bool manualTrigger = false;   // MANUAL button: fires on the next sample
   volatile bool running = false;         // mirrored from the audio callback for the activity LED
   bool lastActive = false;               // for the sequencer's PULSAR trigger mode
+  float manualFlash = 0.0f;              // MANUAL trigger indicator, fades over releaseTime (panel LEDs)
+  float burstPeak = 0.0f;                // highest output of the current burst (panel LEDs)
 
   daisysp::Adsr adsr;
 

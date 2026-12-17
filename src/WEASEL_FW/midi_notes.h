@@ -17,7 +17,7 @@ class MidiNotes
  public:
   static const uint8_t kMaxHeld = 16;
 
-  bool follow = false;              // MIDI button: oscillators follow the note's pitch
+  bool follow = true;               // MIDI button: oscillators follow the note's pitch (on at power-up)
   bool noteReceived = false;        // a note has arrived since MIDI follow was switched on
   volatile bool noteHeld = false;   // a note is physically held
   int currentNote = 60;             // middle C until a note arrives

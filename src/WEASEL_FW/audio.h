@@ -76,6 +76,8 @@ inline void audioCallback(float** in, float** out, size_t size)
   if (s.pulsar.mode != PULSAR_MODE_MIDI) s.midi.pulsarTrigger = false;
   if (s.random.mode != RANDOM_MODE_MIDI) s.midi.randomTrigger = false;
 
+  float envSig = 0.0f, pulsarSig = 0.0f;  // the last sample's, for the panel LEDs
+
   for (size_t i = 0; i < size; i++)
   {
     // --- 1. SEQUENCER ---
@@ -84,6 +86,7 @@ inline void audioCallback(float** in, float** out, size_t size)
     // Everything the sequencer triggers (EG, pulsar, random in SEQ mode) uses
     // stepFired, so a disabled step is a true rest: no CV change and no trigger.
     bool stepTriggered = false;
+    bool clockBeat = false;  // the internal clock ticked (clock LED)
 
     if (s.seq.triggerMode == SEQ_TRIGGER_CLOCK)
     {
@@ -98,6 +101,7 @@ inline void audioCallback(float** in, float** out, size_t size)
       else
       {
         stepTriggered = s.seq.clockTick();  // free-running clock
+        clockBeat = stepTriggered;
       }
     }
     else if (s.seq.triggerMode == SEQ_TRIGGER_PULSAR)
@@ -130,11 +134,24 @@ inline void audioCallback(float** in, float** out, size_t size)
       }
     }
 
+    // The internal clock keeps time for the clock LED when the sequencer isn't using it
+    if (!s.midiClock.sync && s.seq.triggerMode != SEQ_TRIGGER_CLOCK)
+    {
+      if (++s.meters.freeClockCount >= s.seq.samplesPerTick)
+      {
+        s.meters.freeClockCount = 0;
+        clockBeat = true;
+      }
+    }
+    if (clockBeat) s.meters.clockBeats = s.meters.clockBeats + 1;
+
     // --- 2. PULSAR TRIGGER ---
     bool pulsarTrigger = false;
+    bool pulsarManual = false;
     if (s.pulsar.manualTrigger)
     {
       pulsarTrigger = true;
+      pulsarManual = true;
       s.pulsar.manualTrigger = false;
     }
     else if (s.pulsar.mode == PULSAR_MODE_SEQ)
@@ -153,7 +170,12 @@ inline void audioCallback(float** in, float** out, size_t size)
         s.midi.pulsarTrigger = false;
       }
     }
-    if (pulsarTrigger) s.pulsar.fire();
+    if (pulsarTrigger)
+    {
+      s.pulsar.fire();
+      s.pulsar.burstPeak = 0.0f;
+      if (pulsarManual) s.pulsar.manualFlash = 1.0f;
+    }
 
     // --- 3. RANDOM VOLTAGE ---
     bool randomTrigger = false;
@@ -194,8 +216,9 @@ inline void audioCallback(float** in, float** out, size_t size)
       if (pulsarTrigger) envTrigger = true;
     }
 
-    float envSig = s.env.process(envTrigger, s.midi.noteHeld);
-    float pulsarSig = s.pulsar.process(pulsarTrigger);
+    envSig = s.env.process(envTrigger, s.midi.noteHeld);
+    pulsarSig = s.pulsar.process(pulsarTrigger);
+    if (pulsarSig > s.pulsar.burstPeak) s.pulsar.burstPeak = pulsarSig;
 
     // --- 5. PATCH BAY (every sample - no staircase) ---
     float mod[kPatchDestCount];
@@ -270,5 +293,29 @@ inline void audioCallback(float** in, float** out, size_t size)
 
     s.pulsar.running = s.pulsar.isRunning();
   }
+
+  // --- PANEL INDICATORS (once a block) ---
+  PanelMeters& m = s.meters;
+  m.env = envSig;
+  // The pulsar's raw output is tiny (its 20 ms attack is released after one sample, which
+  // is why the patch bay scales it up): show each burst relative to its own peak
+  m.pulsar = (s.pulsar.burstPeak > 0.0f) ? pulsarSig / s.pulsar.burstPeak : 0.0f;
+  // MANUAL indicator: its own fade over the pulsar's decay time, so later bursts don't cut it short
+  if (s.pulsar.manualFlash > 0.0f)
+  {
+    s.pulsar.manualFlash -= (float)size / (sr * s.pulsar.releaseTime);
+    if (s.pulsar.manualFlash < 0.0f) s.pulsar.manualFlash = 0.0f;
+  }
+  m.pulsarManual = s.pulsar.manualFlash;
+  // What's patched into each LPG level, before its CTRL pot (pulsar as on its own LED)
+  const float srcValue[kPatchSourceCount] = { s.seq.activeCV, envSig, m.pulsar, s.random.value };
+  float lpg1 = 0.0f, lpg2 = 0.0f;
+  for (int src = 0; src < kPatchSourceCount; src++)
+  {
+    if (s.patchBay.connected[src][DEST_LPG1_LEVEL]) lpg1 += srcValue[src];
+    if (s.patchBay.connected[src][DEST_LPG2_LEVEL]) lpg2 += srcValue[src];
+  }
+  m.lpg1Mod = lpg1;
+  m.lpg2Mod = lpg2;
 }
 }  // namespace weasel
