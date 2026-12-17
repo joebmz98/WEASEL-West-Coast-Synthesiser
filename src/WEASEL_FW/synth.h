@@ -70,8 +70,8 @@ struct PanelMeters
   volatile float env = 0.0f;           // envelope output, 0..1
   volatile float pulsar = 0.0f;        // pulsar burst, 1 at its peak fading to 0 with its decay
   volatile float pulsarManual = 0.0f;  // MANUAL trigger: 1 when pressed, fading over the pulsar's decay
-  volatile float lpg1Mod = 0.0f;       // sum of the sources patched into LPG 1 / 2 level (before CTRL)
-  volatile float lpg2Mod = 0.0f;
+  volatile float lpg1Level = 0.0f;     // LPG 1 / 2 overall level: LEVEL + modulation x CTRL, 0..1
+  volatile float lpg2Level = 0.0f;
   volatile uint32_t clockBeats = 0;    // beats of the internal clock (one per clock step)
   uint32_t freeClockCount = 0;         // audio only: internal clock count when the sequencer isn't using it
 };

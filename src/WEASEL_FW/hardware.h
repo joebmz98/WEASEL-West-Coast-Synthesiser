@@ -178,8 +178,8 @@ const LedLocation LPG2_MODE[] = { { 1, 1, 6 }, { 1, 1, 4 }, { 1, 1, 5 } };     /
 const LedLocation ENV_OUT = { 1, 0, 1 };        // D31: the envelope's output (fades with attack / decay)
 const LedLocation PULSAR_MANUAL = { 1, 0, 5 };  // D35: a MANUAL pulsar trigger (fades with that burst)
 const LedLocation PULSAR_OUT = { 1, 0, 7 };     // D37: every pulsar burst, fading with its decay
-const LedLocation LPG1_MOD = { 1, 1, 3 };       // D41: modulation patched into LPG 1's level
-const LedLocation LPG2_MOD = { 1, 1, 7 };       // D45: modulation patched into LPG 2's level
+const LedLocation LPG1_LEVEL = { 1, 1, 3 };     // D41: LPG 1's overall level (LEVEL + modulation x CTRL)
+const LedLocation LPG2_LEVEL = { 1, 1, 7 };     // D45: LPG 2's overall level
 const LedLocation RANDOM_OUT = { 3, 0, 0 };     // D62: the random voltage (sample & hold)
 const LedLocation CLOCK_BEAT = { 3, 0, 3 };     // D65: a 30 ms flash on every beat of the clock
 }  // namespace leds

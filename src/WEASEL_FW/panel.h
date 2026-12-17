@@ -208,8 +208,8 @@ WEASEL_NOINLINE inline void updateLeds(Synth& s, const Buttons& buttons, ClockFl
   l.setLevel(leds::ENV_OUT, m.env);                            // D31: fades in / out with attack and decay
   l.setLevel(leds::PULSAR_OUT, m.pulsar);                      // D37: every burst, fading with its decay
   l.setLevel(leds::PULSAR_MANUAL, m.pulsarManual);             // D35: MANUAL triggers only
-  l.setLevel(leds::LPG1_MOD, m.lpg1Mod);                       // D41 / D45: what's patched into each LPG level
-  l.setLevel(leds::LPG2_MOD, m.lpg2Mod);
+  l.setLevel(leds::LPG1_LEVEL, m.lpg1Level);                   // D41 / D45: each LPG's overall level
+  l.setLevel(leds::LPG2_LEVEL, m.lpg2Level);
   l.setLevel(leds::RANDOM_OUT, s.random.value);                // D62: the held random voltage
   l.setLevel(leds::CLOCK_BEAT, clockFlash.level(millis()));    // D65: a flash on every beat
 

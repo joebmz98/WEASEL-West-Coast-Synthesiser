@@ -26,7 +26,8 @@ namespace weasel
 extern Editor editor;
 
 const float kMixHeadroom = 0.5f;     // the two LPG channels are summed at half level
-const float kOutputHeadroom = 0.8f;  // doubled from 0.4 to make up for kMixHeadroom
+const float kOutputHeadroom = 0.8f;
+const float kLpgLevelMax = 0.98f;    // LPG control with the LEVEL fader at 100 % (controls.h)  // doubled from 0.4 to make up for kMixHeadroom
 
 // Patch bay: each patched source adds its signal to the destination.
 // The pulsar is scaled up (it's a short burst, so it needs more to be heard).
@@ -77,6 +78,7 @@ inline void audioCallback(float** in, float** out, size_t size)
   if (s.random.mode != RANDOM_MODE_MIDI) s.midi.randomTrigger = false;
 
   float envSig = 0.0f, pulsarSig = 0.0f;  // the last sample's, for the panel LEDs
+  float lpg1Ctrl = 0.0f, lpg2Ctrl = 0.0f;
 
   for (size_t i = 0; i < size; i++)
   {
@@ -268,8 +270,11 @@ inline void audioCallback(float** in, float** out, size_t size)
     float compSig = s.compOsc.process(compFreq, sm[SM_COMP_TIMBRE], foldGain, amGain);
 
     // --- 9. BUCHLA LPG MIXER ---
-    float lpgOut1 = s.lpg1.process(compSig, sm[SM_LPG1_LEVEL] + lpg1Mod);
-    float lpgOut2 = s.lpg2.process(clamp(modSig, -1.0f, 1.0f), sm[SM_LPG2_LEVEL] + lpg2Mod);
+    // Control = LEVEL fader + patched modulation x CTRL fader (clamped to 0..1 in the LPG)
+    lpg1Ctrl = sm[SM_LPG1_LEVEL] + lpg1Mod;
+    lpg2Ctrl = sm[SM_LPG2_LEVEL] + lpg2Mod;
+    float lpgOut1 = s.lpg1.process(compSig, lpg1Ctrl);
+    float lpgOut2 = s.lpg2.process(clamp(modSig, -1.0f, 1.0f), lpg2Ctrl);
 
     // Sum at half level so two full channels don't clip, then a soft knee as a safety net
     float mix = (lpgOut1 + lpgOut2) * kMixHeadroom;
@@ -307,15 +312,10 @@ inline void audioCallback(float** in, float** out, size_t size)
     if (s.pulsar.manualFlash < 0.0f) s.pulsar.manualFlash = 0.0f;
   }
   m.pulsarManual = s.pulsar.manualFlash;
-  // What's patched into each LPG level, before its CTRL pot (pulsar as on its own LED)
-  const float srcValue[kPatchSourceCount] = { s.seq.activeCV, envSig, m.pulsar, s.random.value };
-  float lpg1 = 0.0f, lpg2 = 0.0f;
-  for (int src = 0; src < kPatchSourceCount; src++)
-  {
-    if (s.patchBay.connected[src][DEST_LPG1_LEVEL]) lpg1 += srcValue[src];
-    if (s.patchBay.connected[src][DEST_LPG2_LEVEL]) lpg2 += srcValue[src];
-  }
-  m.lpg1Mod = lpg1;
-  m.lpg2Mod = lpg2;
+  // Each LPG's overall level: the control driving the gate, scaled so the LEVEL fader at
+  // 100 % (0.98) is full brightness. Both faders at 0 = off; LEVEL 0 and CTRL 50 % with a
+  // full-scale input = half brightness.
+  m.lpg1Level = clamp(lpg1Ctrl * (1.0f / kLpgLevelMax), 0.0f, 1.0f);
+  m.lpg2Level = clamp(lpg2Ctrl * (1.0f / kLpgLevelMax), 0.0f, 1.0f);
 }
 }  // namespace weasel
