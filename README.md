@@ -229,8 +229,8 @@ To build it yourself:
 1. Install the [Arduino IDE](https://www.arduino.cc/en/software), [DaisyDuino](https://github.com/electro-smith/DaisyDuino#installation) and the [MIDI Library](https://github.com/FortySevenEffects/arduino_midi_library).
 2. Open `src/WEASEL_FW/WEASEL_FW.ino`.
 3. Set the build options in `src/WEASEL_FW/config.h`:
-   - `WEASEL_LED_SINK_WIRING`: `1` for the current board (LED cathodes on the AW9523, dimmable), `0` for the prototype boards.
-     With `1`, `brightness` (0-255) and `kLedCurrentRange` in `leds.h` set the LED current.
+   - `WEASEL_LED_SINK_WIRING`: `1` for the final board (LED cathodes on the AW9523, which sinks a set current), `0` for the prototype boards.
+   - `WEASEL_LED_BRIGHTNESS_PERCENT`: LED brightness on the final board, 0-100 (default 30). 100 % is about 18.5 mA per LED.
    - `SEQ_STEP_SWITCHES_LATCHING`: `1` for toggle switches on the sequencer steps, `0` for momentary buttons.
    - `WEASEL_SHARED_MUX_SELECT`: `1` for the current board (both pot muxes on D0-D3), `0` for the prototype boards (second mux on D4, D5, D6, D10).
    - `WEASEL_COMPLEX_OVERSAMPLING`: `4` (default), `2`, or `1` for the 1.1.x complex oscillator (aliasing included), to compare.

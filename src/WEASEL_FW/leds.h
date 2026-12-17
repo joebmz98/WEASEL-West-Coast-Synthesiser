@@ -21,12 +21,16 @@ class Leds
   static const uint32_t kI2cClockHz = 400000;
 
   // LED current (LED mode only, WEASEL_LED_SINK_WIRING 1). The AW9523 sinks a
-  // regulated current in LED mode, so brightness is set here, not by the series
-  // resistors. Max per pin = 37 mA scaled by ISEL:
+  // regulated current in LED mode, so brightness is set here (as long as it stays
+  // below what the 47R series resistors allow). Full scale per pin, by ISEL:
   //   0 = 37 mA, 1 = 27.75 mA, 2 = 18.5 mA, 3 = 9.25 mA
-  // Pin current = Imax * brightness / 256. ISEL 3 + 128 gives ~4.6 mA, roughly half brightness.
-  static const uint8_t kLedCurrentRange = 3;
-  uint8_t brightness = 128;  // 0-255; call forceWrite() after changing it
+  // Pin current = full scale * brightness / 256. ISEL 2 makes 100 % roughly the
+  // resistor-limited current, so WEASEL_LED_BRIGHTNESS_PERCENT reads naturally.
+  static const uint8_t kLedCurrentRange = 2;
+  static_assert(WEASEL_LED_BRIGHTNESS_PERCENT >= 0 && WEASEL_LED_BRIGHTNESS_PERCENT <= 100,
+                "WEASEL_LED_BRIGHTNESS_PERCENT must be 0-100");
+  // 0-255 DIM value; call forceWrite() after changing it
+  uint8_t brightness = (uint8_t)((WEASEL_LED_BRIGHTNESS_PERCENT * 255 + 50) / 100);
 
   bool chipPresent[kLedChipCount] = { false };
 
@@ -73,22 +77,30 @@ class Leds
 
       const uint8_t p0 = frame_[chip][0];
       const uint8_t p1 = frame_[chip][1];
-      Wire.beginTransmission(kLedChipAddress[chip]);
 #if !WEASEL_LED_SINK_WIRING
+      Wire.beginTransmission(kLedChipAddress[chip]);
       Wire.write(kRegOutput);
       Wire.write(p0);
       Wire.write(p1);
+      bool ok = (Wire.endTransmission() == 0);
 #else
-      // DIM register order: 0x20-0x23 = P1_0..P1_3, 0x24-0x2B = P0_0..P0_7, 0x2C-0x2F = P1_4..P1_7
-      Wire.write(kRegDimBase);
-      for (int b = 0; b < 4; b++) Wire.write((p1 >> b) & 1 ? brightness : 0);
-      for (int b = 0; b < 8; b++) Wire.write((p0 >> b) & 1 ? brightness : 0);
-      for (int b = 4; b < 8; b++) Wire.write((p1 >> b) & 1 ? brightness : 0);
-#endif
-      if (Wire.endTransmission() == 0)
+      // One DIM register per LED that changed (all 16 on a forced write)
+      bool ok = true;
+      for (int port = 0; port < 2; port++)
       {
-        written_[chip][0] = frame_[chip][0];
-        written_[chip][1] = frame_[chip][1];
+        uint8_t changed = force_ ? 0xFF : (uint8_t)(frame_[chip][port] ^ written_[chip][port]);
+        for (int b = 0; b < 8; b++)
+        {
+          if (!((changed >> b) & 1)) continue;
+          bool on = (frame_[chip][port] >> b) & 1;
+          ok &= writeRegister(kLedChipAddress[chip], dimRegister(port, b), on ? brightness : 0);
+        }
+      }
+#endif
+      if (ok)
+      {
+        written_[chip][0] = p0;
+        written_[chip][1] = p1;
       }
       idle();
     }
@@ -102,6 +114,22 @@ class Leds
   static const uint8_t kRegLedModeP0 = 0x12;  // 0 = LED (constant-current sink) mode, 1 = GPIO
   static const uint8_t kRegDimBase = 0x20;    // 0x20..0x2F, one 0-255 current level per pin
   static const uint8_t kRegSoftwareReset = 0x7F;
+
+  static bool writeRegister(uint8_t address, uint8_t reg, uint8_t value)
+  {
+    Wire.beginTransmission(address);
+    Wire.write(reg);
+    Wire.write(value);
+    return Wire.endTransmission() == 0;
+  }
+
+  // DIM (current) register of a pin: 0x20-0x23 = P1_0..P1_3, 0x24-0x2B = P0_0..P0_7,
+  // 0x2C-0x2F = P1_4..P1_7
+  static inline uint8_t dimRegister(int port, int bit)
+  {
+    if (port == 0) return kRegDimBase + 4 + bit;
+    return (bit < 4) ? kRegDimBase + bit : kRegDimBase + 8 + bit;
+  }
 
   static bool initChip(uint8_t address)
   {
@@ -139,18 +167,13 @@ class Leds
     Wire.write(kLedCurrentRange & 0x03);
     if (Wire.endTransmission() != 0) return false;
 
-    // All 16 pins to LED mode (0x12 and 0x13, auto-increment)
-    Wire.beginTransmission(address);
-    Wire.write(kRegLedModeP0);
-    Wire.write(0x00);
-    Wire.write(0x00);
-    if (Wire.endTransmission() != 0) return false;
-
-    // All LEDs off
-    Wire.beginTransmission(address);
-    Wire.write(kRegDimBase);
-    for (int i = 0; i < 16; i++) Wire.write(0x00);
-    if (Wire.endTransmission() != 0) return false;
+    // All LEDs off (DIM = 0), then all 16 pins to LED mode (0x12 = port 0, 0x13 = port 1)
+    for (int i = 0; i < 16; i++)
+    {
+      if (!writeRegister(address, kRegDimBase + i, 0x00)) return false;
+    }
+    if (!writeRegister(address, kRegLedModeP0, 0x00)) return false;
+    if (!writeRegister(address, kRegLedModeP0 + 1, 0x00)) return false;
 
     return true;
 #endif
