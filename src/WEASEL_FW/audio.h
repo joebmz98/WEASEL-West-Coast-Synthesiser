@@ -26,7 +26,8 @@ namespace weasel
 extern Editor editor;
 
 const float kMixHeadroom = 0.5f;     // the two LPG channels are summed at half level
-const float kOutputHeadroom = 0.8f;  // doubled from 0.4 to make up for kMixHeadroom
+const float kOutputHeadroom = 0.8f;
+const float kLpgLevelMax = 0.98f;    // LPG control with the LEVEL fader at 100 % (controls.h)  // doubled from 0.4 to make up for kMixHeadroom
 
 // Patch bay: each patched source adds its signal to the destination.
 // The pulsar is scaled up (it's a short burst, so it needs more to be heard).
@@ -76,6 +77,9 @@ inline void audioCallback(float** in, float** out, size_t size)
   if (s.pulsar.mode != PULSAR_MODE_MIDI) s.midi.pulsarTrigger = false;
   if (s.random.mode != RANDOM_MODE_MIDI) s.midi.randomTrigger = false;
 
+  float envSig = 0.0f, pulsarSig = 0.0f;  // the last sample's, for the panel LEDs
+  float lpg1Ctrl = 0.0f, lpg2Ctrl = 0.0f;
+
   for (size_t i = 0; i < size; i++)
   {
     // --- 1. SEQUENCER ---
@@ -84,6 +88,7 @@ inline void audioCallback(float** in, float** out, size_t size)
     // Everything the sequencer triggers (EG, pulsar, random in SEQ mode) uses
     // stepFired, so a disabled step is a true rest: no CV change and no trigger.
     bool stepTriggered = false;
+    bool clockBeat = false;  // the internal clock ticked (clock LED)
 
     if (s.seq.triggerMode == SEQ_TRIGGER_CLOCK)
     {
@@ -98,6 +103,7 @@ inline void audioCallback(float** in, float** out, size_t size)
       else
       {
         stepTriggered = s.seq.clockTick();  // free-running clock
+        clockBeat = stepTriggered;
       }
     }
     else if (s.seq.triggerMode == SEQ_TRIGGER_PULSAR)
@@ -130,11 +136,24 @@ inline void audioCallback(float** in, float** out, size_t size)
       }
     }
 
+    // The internal clock keeps time for the clock LED when the sequencer isn't using it
+    if (!s.midiClock.sync && s.seq.triggerMode != SEQ_TRIGGER_CLOCK)
+    {
+      if (++s.meters.freeClockCount >= s.seq.samplesPerTick)
+      {
+        s.meters.freeClockCount = 0;
+        clockBeat = true;
+      }
+    }
+    if (clockBeat) s.meters.clockBeats = s.meters.clockBeats + 1;
+
     // --- 2. PULSAR TRIGGER ---
     bool pulsarTrigger = false;
+    bool pulsarManual = false;
     if (s.pulsar.manualTrigger)
     {
       pulsarTrigger = true;
+      pulsarManual = true;
       s.pulsar.manualTrigger = false;
     }
     else if (s.pulsar.mode == PULSAR_MODE_SEQ)
@@ -153,7 +172,12 @@ inline void audioCallback(float** in, float** out, size_t size)
         s.midi.pulsarTrigger = false;
       }
     }
-    if (pulsarTrigger) s.pulsar.fire();
+    if (pulsarTrigger)
+    {
+      s.pulsar.fire();
+      s.pulsar.burstPeak = 0.0f;
+      if (pulsarManual) s.pulsar.manualFlash = 1.0f;
+    }
 
     // --- 3. RANDOM VOLTAGE ---
     bool randomTrigger = false;
@@ -194,8 +218,9 @@ inline void audioCallback(float** in, float** out, size_t size)
       if (pulsarTrigger) envTrigger = true;
     }
 
-    float envSig = s.env.process(envTrigger, s.midi.noteHeld);
-    float pulsarSig = s.pulsar.process(pulsarTrigger);
+    envSig = s.env.process(envTrigger, s.midi.noteHeld);
+    pulsarSig = s.pulsar.process(pulsarTrigger);
+    if (pulsarSig > s.pulsar.burstPeak) s.pulsar.burstPeak = pulsarSig;
 
     // --- 5. PATCH BAY (every sample - no staircase) ---
     float mod[kPatchDestCount];
@@ -245,8 +270,11 @@ inline void audioCallback(float** in, float** out, size_t size)
     float compSig = s.compOsc.process(compFreq, sm[SM_COMP_TIMBRE], foldGain, amGain);
 
     // --- 9. BUCHLA LPG MIXER ---
-    float lpgOut1 = s.lpg1.process(compSig, sm[SM_LPG1_LEVEL] + lpg1Mod);
-    float lpgOut2 = s.lpg2.process(clamp(modSig, -1.0f, 1.0f), sm[SM_LPG2_LEVEL] + lpg2Mod);
+    // Control = LEVEL fader + patched modulation x CTRL fader (clamped to 0..1 in the LPG)
+    lpg1Ctrl = sm[SM_LPG1_LEVEL] + lpg1Mod;
+    lpg2Ctrl = sm[SM_LPG2_LEVEL] + lpg2Mod;
+    float lpgOut1 = s.lpg1.process(compSig, lpg1Ctrl);
+    float lpgOut2 = s.lpg2.process(clamp(modSig, -1.0f, 1.0f), lpg2Ctrl);
 
     // Sum at half level so two full channels don't clip, then a soft knee as a safety net
     float mix = (lpgOut1 + lpgOut2) * kMixHeadroom;
@@ -270,5 +298,24 @@ inline void audioCallback(float** in, float** out, size_t size)
 
     s.pulsar.running = s.pulsar.isRunning();
   }
+
+  // --- PANEL INDICATORS (once a block) ---
+  PanelMeters& m = s.meters;
+  m.env = envSig;
+  // The pulsar's raw output is tiny (its 20 ms attack is released after one sample, which
+  // is why the patch bay scales it up): show each burst relative to its own peak
+  m.pulsar = (s.pulsar.burstPeak > 0.0f) ? pulsarSig / s.pulsar.burstPeak : 0.0f;
+  // MANUAL indicator: its own fade over the pulsar's decay time, so later bursts don't cut it short
+  if (s.pulsar.manualFlash > 0.0f)
+  {
+    s.pulsar.manualFlash -= (float)size / (sr * s.pulsar.releaseTime);
+    if (s.pulsar.manualFlash < 0.0f) s.pulsar.manualFlash = 0.0f;
+  }
+  m.pulsarManual = s.pulsar.manualFlash;
+  // Each LPG's overall level: the control driving the gate, scaled so the LEVEL fader at
+  // 100 % (0.98) is full brightness. Both faders at 0 = off; LEVEL 0 and CTRL 50 % with a
+  // full-scale input = half brightness.
+  m.lpg1Level = clamp(lpg1Ctrl * (1.0f / kLpgLevelMax), 0.0f, 1.0f);
+  m.lpg2Level = clamp(lpg2Ctrl * (1.0f / kLpgLevelMax), 0.0f, 1.0f);
 }
 }  // namespace weasel

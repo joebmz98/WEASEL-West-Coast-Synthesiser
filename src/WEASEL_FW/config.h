@@ -8,7 +8,7 @@
 
 // Reported to the web pages (display only: WeaselEditor.h's PROTOCOL decides
 // compatibility). Must be defined before WeaselEditor.h is included.
-#define WEASEL_FIRMWARE_VERSION "1.2.0"
+#define WEASEL_FIRMWARE_VERSION "1.2.1"
 
 // 1 = print button presses, patch changes, pot glitches and MIDI input over USB
 // serial (115200 baud). The web editor uses the same USB port: leave this at 0
@@ -16,13 +16,27 @@
 #define WEASEL_DEBUG 0
 
 // AW9523 LED wiring:
+//   1 = final board: D3V3 -> 47R -> LED anode, cathode -> AW9523 pin. The AW9523
+//       sinks the current: pins run in constant-current LED mode, so a lit LED
+//       in the firmware is a lit LED on the panel, and the brightness is set
+//       below (WEASEL_LED_BRIGHTNESS_PERCENT).
 //   0 = prototype boards: AW9523 pin -> LED anode, cathode -> resistor -> GND.
-//       Pins run as push-pull GPIO (HIGH = on). LED mode can't be used (it only
-//       sinks current), so brightness is set by the series resistors.
-//   1 = current schematic: 3V3 -> resistor -> LED anode, cathode -> AW9523 pin.
-//       Pins run in constant-current LED mode, brightness set by
-//       kLedCurrentRange / ledBrightness in leds.h.
-#define WEASEL_LED_SINK_WIRING 0
+//       Pins run as push-pull GPIO (HIGH = on); brightness is set by the series
+//       resistors. On the final board this setting shows every LED inverted.
+#define WEASEL_LED_SINK_WIRING 1
+
+// LED brightness (final board, WEASEL_LED_SINK_WIRING 1), 0-100 %.
+// 100 % = 18.5 mA per LED, about what the 47R resistors let through with the
+// pins fully on (the brightness before 1.2.1). 30 % = ~5.5 mA.
+// Every lit LED gets the same current, whatever its colour.
+#define WEASEL_LED_BRIGHTNESS_PERCENT 30
+
+// Pot mux select lines:
+//   1 = both CD74HC4067s (U4, U5) share MUX1_S0..S3 on D0-D3 (current PCB).
+//       D4, D5, D6 and D10 are unconnected and left alone.
+//   0 = prototype boards: U5 has its own select lines on D4, D5, D6, D10,
+//       driven to the same channel as U4's.
+#define WEASEL_SHARED_MUX_SELECT 1
 
 // Sequencer step buttons:
 //   1 = latching switches, step enabled/disabled by switch level (see below)

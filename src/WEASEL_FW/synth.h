@@ -64,6 +64,18 @@ enum Smoothed : uint8_t
   SM_COUNT
 };
 
+// What the activity LEDs follow, published by the audio callback once a block
+struct PanelMeters
+{
+  volatile float env = 0.0f;           // envelope output, 0..1
+  volatile float pulsar = 0.0f;        // pulsar burst, 1 at its peak fading to 0 with its decay
+  volatile float pulsarManual = 0.0f;  // MANUAL trigger: 1 when pressed, fading over the pulsar's decay
+  volatile float lpg1Level = 0.0f;     // LPG 1 / 2 overall level: LEVEL + modulation x CTRL, 0..1
+  volatile float lpg2Level = 0.0f;
+  volatile uint32_t clockBeats = 0;    // beats of the internal clock (one per clock step)
+  uint32_t freeClockCount = 0;         // audio only: internal clock count when the sequencer isn't using it
+};
+
 struct Synth
 {
   float sampleRate = 48000.0f;
@@ -91,6 +103,9 @@ struct Synth
   LpgChannel lpg2;  // modulation oscillator
   daisysp::MoogLadder outputFilter;  // "analogue" output filter
   daisysp::ReverbSc reverb;
+
+  // Panel indicators
+  PanelMeters meters;
 
   // Output
   float masterVolumeSmoothed = 0.0f;  // per-sample smoothed (boots silent, fades in)

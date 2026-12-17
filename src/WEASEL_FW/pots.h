@@ -2,10 +2,10 @@
 // pots.h — 32 pots on 2x CD74HC4067 muxes, with noise filtering
 //
 // Both muxes are switched to the same channel together and then both ADCs are
-// read. Current schematic: U4 and U5 share MUX1_S0..S3 (D4/D5/D6/D10 are
-// unconnected on the board). Prototype boards: U5 still has its own select
-// lines, so those are driven to the same channel as well - the same code works
-// on both boards.
+// read. Current PCB: U4 and U5 share MUX1_S0..S3 on D0-D3, so one set of select
+// writes switches both (D4/D5/D6/D10 are unconnected and not touched).
+// Prototype boards (WEASEL_SHARED_MUX_SELECT 0 in config.h): U5 has its own
+// select lines, driven to the same channel as well.
 //
 // Noise filtering: a one-pole low-pass on the raw ADC value, then hysteresis so
 // a pot at rest stops twitching, and snapping at both ends so minimum and
@@ -41,11 +41,13 @@ class Pots
       pinMode(pins::kMux1Sel[i], OUTPUT);
       digitalWrite(pins::kMux1Sel[i], LOW);
     }
+#if !WEASEL_SHARED_MUX_SELECT
     for (int i = 0; i < 4; i++)
     {
       pinMode(pins::kMux2Sel[i], OUTPUT);
       digitalWrite(pins::kMux2Sel[i], LOW);
     }
+#endif
     pinMode(pins::kMux1Sig, INPUT);
     pinMode(pins::kMux2Sig, INPUT);
   }
@@ -55,8 +57,10 @@ class Pots
   {
     for (int ch = 0; ch < kPerMux; ch++)
     {
-      selectChannel(ch, pins::kMux1Sel);
-      selectChannel(ch, pins::kMux2Sel);  // prototype only, harmless otherwise
+      selectChannel(ch, pins::kMux1Sel);  // both muxes on the current PCB
+#if !WEASEL_SHARED_MUX_SELECT
+      selectChannel(ch, pins::kMux2Sel);  // prototype boards: U5's own select lines
+#endif
       delayMicroseconds(20);              // settle after switching the mux
       int raw1 = analogRead(pins::kMux1Sig);
       int raw2 = analogRead(pins::kMux2Sig);
