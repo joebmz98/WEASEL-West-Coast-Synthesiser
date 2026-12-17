@@ -160,7 +160,7 @@ namespace leds
 // -- Mode selections: entry N lights for state N --
 const LedLocation SEQ_TRIG[] = { { 0, 0, 1 }, { 0, 0, 2 }, { 0, 0, 0 } };      // CLOCK D4, PULSAR D5, MIDI D3 (top)
 const LedLocation SEQ_STAGES[] = { { 0, 0, 5 }, { 0, 0, 4 }, { 0, 0, 3 } };    // 3 D8, 4 D7, 5 D6
-const LedLocation ENV_TRIG[] = { { 0, 1, 3 }, { 0, 1, 4 }, { 0, 1, 5 } };      // SEQ D18, PULSAR D19, MIDI D20
+const LedLocation ENV_TRIG[] = { { 0, 1, 4 }, { 0, 1, 5 }, { 0, 1, 3 } };      // SEQ D19 (LED 2), PULSAR D20 (LED 3), MIDI D18 (LED 1)
 const LedLocation ENV_MODE[] = { { 0, 1, 6 }, { 0, 1, 7 }, { 1, 0, 0 } };      // TRANSIENT D21, SUSTAIN D22, OSCILLATE D30
 const LedLocation PULSAR_MODE[] = { { 1, 0, 3 }, { 1, 0, 2 }, { 1, 0, 4 } };   // SEQ D33, MIDI D32, OSC (own trigger) D34
 const LedLocation MODOSC_AMFM[] = { { 2, 0, 4 }, { 2, 0, 5 } };                // FM D50, AM D51

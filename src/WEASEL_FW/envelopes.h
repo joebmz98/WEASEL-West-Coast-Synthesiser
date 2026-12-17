@@ -158,7 +158,8 @@ class Pulsar
     adsr.SetSustainLevel(1.0f);
   }
 
-  void cycleMode() { mode = static_cast<PulsarMode>((mode + 1) % 3); }
+  // Button order on the panel: SEQ -> OSC (own trigger) -> MIDI -> SEQ
+  void cycleMode() { mode = static_cast<PulsarMode>((mode + 2) % 3); }
 
   inline bool isRunning() { return adsr.IsRunning(); }
 

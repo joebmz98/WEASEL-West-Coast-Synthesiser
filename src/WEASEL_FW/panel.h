@@ -63,7 +63,7 @@ WEASEL_NOINLINE inline void buttonAction(Synth& s, uint8_t bit)
     case BTN_PULSAR_MANUAL:
       s.pulsar.manualTrigger = true;  // fires on the next audio sample
       break;
-    case BTN_PULSAR_MODE:  // SEQ -> MIDI -> OSC (free running)
+    case BTN_PULSAR_MODE:  // SEQ (D33) -> OSC, own trigger (D34) -> MIDI (D32)
       s.pulsar.cycleMode();
       break;
     case BTN_MODOSC_AM_FM:
