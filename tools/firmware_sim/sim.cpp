@@ -96,9 +96,20 @@ int main(int argc, char** argv) {
   float l[BS], r[BS], il[BS] = {0}, ir[BS] = {0};
   float* ins[2] = {il, ir}; float* outs[2] = {l, r};
   double blockUs = BS * 1e6 / 48000.0, tUs = 0;
+  // SIM_STALL_MS=<n>: the main loop stalls for a random 0..n ms between passes, as
+  // the real one does during the pot / patch scans and I2C writes (default 0: a pass
+  // every audio block). Uses its own random numbers, so the firmware's are unchanged.
+  const char* stallEnv = getenv("SIM_STALL_MS");
+  const double stallMs = stallEnv ? atof(stallEnv) : 0.0;
+  unsigned stallSeed = 12345;
+  double nextLoopMs = 0.0;
   while (sim::nowUs / 1000.0 < endMs) {
     apply(sim::nowUs / 1000.0);
-    loop();
+    if (sim::nowUs / 1000.0 >= nextLoopMs) {
+      loop();
+      stallSeed = stallSeed * 1103515245u + 12345u;
+      nextLoopMs = sim::nowUs / 1000.0 + stallMs * ((stallSeed >> 8) & 0xFFFF) / 65535.0;
+    }
     sim::audioCb(ins, outs, BS);
     for (int i = 0; i < BS; i++) { fwrite(&l[i], 4, 1, out); fwrite(&r[i], 4, 1, out); }
     tUs += blockUs; sim::nowUs = (uint64_t)tUs;

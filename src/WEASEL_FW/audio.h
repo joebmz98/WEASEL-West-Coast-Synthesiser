@@ -59,6 +59,14 @@ inline void patchModulation(Synth& s, float envSig, float pulsarSig, float* mod)
   }
 }
 
+// An activity LED: the block's peak, or the last value fallen back by `fall`, whichever is higher
+inline float ledFollow(float last, float peak, float fall)
+{
+  float fallen = last - fall;
+  if (fallen < 0.0f) fallen = 0.0f;
+  return (peak > fallen) ? peak : fallen;
+}
+
 inline void audioCallback(float** in, float** out, size_t size)
 {
   Synth& s = synth;
@@ -77,8 +85,10 @@ inline void audioCallback(float** in, float** out, size_t size)
   if (s.pulsar.mode != PULSAR_MODE_MIDI) s.midi.pulsarTrigger = false;
   if (s.random.mode != RANDOM_MODE_MIDI) s.midi.randomTrigger = false;
 
-  float envSig = 0.0f, pulsarSig = 0.0f;  // the last sample's, for the panel LEDs
+  float envSig = 0.0f, pulsarSig = 0.0f;
   float lpg1Ctrl = 0.0f, lpg2Ctrl = 0.0f;
+  // Panel LEDs: the highest value of each this block (see PanelMeters)
+  float envPeak = 0.0f, pulsarPeak = 0.0f, lpg1Peak = 0.0f, lpg2Peak = 0.0f;
 
   for (size_t i = 0; i < size; i++)
   {
@@ -221,6 +231,14 @@ inline void audioCallback(float** in, float** out, size_t size)
     envSig = s.env.process(envTrigger, s.midi.noteHeld);
     pulsarSig = s.pulsar.process(pulsarTrigger);
     if (pulsarSig > s.pulsar.burstPeak) s.pulsar.burstPeak = pulsarSig;
+    if (envSig > envPeak) envPeak = envSig;
+    // The pulsar's raw output is tiny (its 20 ms attack is released after one sample,
+    // which is why the patch bay scales it up): show each burst against its own peak
+    if (s.pulsar.burstPeak > 0.0f)
+    {
+      float p = pulsarSig / s.pulsar.burstPeak;
+      if (p > pulsarPeak) pulsarPeak = p;
+    }
 
     // --- 5. PATCH BAY (every sample - no staircase) ---
     float mod[kPatchDestCount];
@@ -273,6 +291,8 @@ inline void audioCallback(float** in, float** out, size_t size)
     // Control = LEVEL fader + patched modulation x CTRL fader (clamped to 0..1 in the LPG)
     lpg1Ctrl = sm[SM_LPG1_LEVEL] + lpg1Mod;
     lpg2Ctrl = sm[SM_LPG2_LEVEL] + lpg2Mod;
+    if (lpg1Ctrl > lpg1Peak) lpg1Peak = lpg1Ctrl;
+    if (lpg2Ctrl > lpg2Peak) lpg2Peak = lpg2Ctrl;
     float lpgOut1 = s.lpg1.process(compSig, lpg1Ctrl);
     float lpgOut2 = s.lpg2.process(clamp(modSig, -1.0f, 1.0f), lpg2Ctrl);
 
@@ -300,11 +320,11 @@ inline void audioCallback(float** in, float** out, size_t size)
   }
 
   // --- PANEL INDICATORS (once a block) ---
+  // Each follows its block peak, falling back no faster than full scale in kLedFallMs
   PanelMeters& m = s.meters;
-  m.env = envSig;
-  // The pulsar's raw output is tiny (its 20 ms attack is released after one sample, which
-  // is why the patch bay scales it up): show each burst relative to its own peak
-  m.pulsar = (s.pulsar.burstPeak > 0.0f) ? pulsarSig / s.pulsar.burstPeak : 0.0f;
+  const float fall = (float)size / (sr * kLedFallMs * 0.001f);
+  m.env = ledFollow(m.env, envPeak, fall);
+  m.pulsar = ledFollow(m.pulsar, pulsarPeak, fall);
   // MANUAL indicator: its own fade over the pulsar's decay time, so later bursts don't cut it short
   if (s.pulsar.manualFlash > 0.0f)
   {
@@ -315,7 +335,8 @@ inline void audioCallback(float** in, float** out, size_t size)
   // Each LPG's overall level: the control driving the gate, scaled so the LEVEL fader at
   // 100 % (0.98) is full brightness. Both faders at 0 = off; LEVEL 0 and CTRL 50 % with a
   // full-scale input = half brightness.
-  m.lpg1Level = clamp(lpg1Ctrl * (1.0f / kLpgLevelMax), 0.0f, 1.0f);
-  m.lpg2Level = clamp(lpg2Ctrl * (1.0f / kLpgLevelMax), 0.0f, 1.0f);
+  m.lpg1Level = ledFollow(m.lpg1Level, clamp(lpg1Peak * (1.0f / kLpgLevelMax), 0.0f, 1.0f), fall);
+  m.lpg2Level = ledFollow(m.lpg2Level, clamp(lpg2Peak * (1.0f / kLpgLevelMax), 0.0f, 1.0f), fall);
+
 }
 }  // namespace weasel

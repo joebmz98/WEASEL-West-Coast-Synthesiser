@@ -64,7 +64,14 @@ enum Smoothed : uint8_t
   SM_COUNT
 };
 
-// What the activity LEDs follow, published by the audio callback once a block
+// What the activity LEDs show, worked out by the audio callback every block (1.33 ms)
+// whatever the main loop is doing: each follows its signal's highest value in the
+// block, and falls back no faster than full scale in kLedFallMs. Slow fades are
+// shown as they are; a trigger shorter than an LED refresh still gives a blink; and
+// as the main loop only samples these, a refresh it delays (pot / patch scans, a few
+// ms) shows a flash a little dimmer, never loses it.
+const float kLedFallMs = 20.0f;
+
 struct PanelMeters
 {
   volatile float env = 0.0f;           // envelope output, 0..1

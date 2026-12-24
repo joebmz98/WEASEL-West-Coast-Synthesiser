@@ -69,9 +69,13 @@ WEASEL_NOINLINE inline void buttonAction(Synth& s, uint8_t bit)
     case BTN_MODOSC_AM_FM:
       s.modOsc.amplitudeMod = !s.modOsc.amplitudeMod;
       break;
-    case BTN_MODOSC_WAVE:  // SIN -> TRI -> SAW -> SQUARE
-      s.modOsc.setWave((s.modOsc.waveIndex + 1) % 4);
+    case BTN_MODOSC_WAVE:  // panel order SIN (D46) -> TRI (D47) -> SQUARE (D48) -> SAW (D49)
+    {
+      // waveIndex keeps its meaning (0 SIN, 1 TRI, 2 SAW, 3 SQUARE: presets, panel memory)
+      static const uint8_t kNext[4] = { 1, 3, 0, 2 };
+      s.modOsc.setWave(kNext[s.modOsc.waveIndex & 3]);
       break;
+    }
     case BTN_COMPOSC_POLARITY:
       s.compOsc.inverted = !s.compOsc.inverted;
       break;
@@ -145,15 +149,20 @@ class ClockFlash
     bool beat = s.midiClock.sync ? (midi != lastMidi_) : (internal != lastInternal_);
     lastInternal_ = internal;
     lastMidi_ = midi;
-    if (beat)
-    {
-      beatMs_ = nowMs;
-      flashing_ = true;
-    }
+    if (beat) pending_ = true;
   }
 
+  // The flash starts on the first LED refresh after the beat, so a refresh that
+  // comes late (main loop busy) delays a flash a little but never skips it
   float level(unsigned long nowMs)
   {
+    if (pending_)
+    {
+      pending_ = false;
+      beatMs_ = nowMs;
+      flashing_ = true;
+      return 1.0f;
+    }
     if (!flashing_) return 0.0f;
     unsigned long dt = nowMs - beatMs_;
     if (dt >= kFlashMs)
@@ -168,6 +177,7 @@ class ClockFlash
   uint32_t lastInternal_ = 0, lastMidi_ = 0;
   unsigned long beatMs_ = 0;
   bool flashing_ = false;
+  volatile bool pending_ = false;
 };
 
 // -----------------------------------------------------------------------------
@@ -203,7 +213,9 @@ WEASEL_NOINLINE inline void updateLeds(Synth& s, const Buttons& buttons, ClockFl
     if (flash2 ? flashOn : (i == (int)s.lpg2.mode)) l.set(leds::LPG2_MODE, i);
   }
 
-  // Activity indicators, faded to their signal (0..1 of the panel brightness)
+  // Activity indicators, faded to their signal (0..1 of the panel brightness).
+  // The audio callback works these out every block (PanelMeters), so they don't
+  // depend on how often this runs.
   const PanelMeters& m = s.meters;
   l.setLevel(leds::ENV_OUT, m.env);                            // D31: fades in / out with attack and decay
   l.setLevel(leds::PULSAR_OUT, m.pulsar);                      // D37: every burst, fading with its decay
