@@ -77,6 +77,17 @@ class Leds
 
   void forceWrite() { force_ = true; }
 
+  // Power-up lamp test: every AW9523 output on at the panel brightness for `ms`, then
+  // all off. An LED that stays dark here is a hardware fault (LED, its resistor, a joint).
+  void lampTest(unsigned long ms, void (*idle)())
+  {
+    memset(frame_, 255, sizeof(frame_));
+    flush(idle);
+    delay(ms);
+    clear();
+    flush(idle);
+  }
+
   // Writes the LEDs that changed. `idle` runs after each chip that was written
   // (don't let MIDI clock wait behind all four).
   WEASEL_NOINLINE void flush(void (*idle)())

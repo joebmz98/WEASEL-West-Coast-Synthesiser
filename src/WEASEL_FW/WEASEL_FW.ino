@@ -158,6 +158,7 @@ void setup()
   synth.shiftRegisters.begin();
   synth.patchBay.begin();
   synth.leds.begin();
+  synth.leds.lampTest(500, []() {});  // every LED on for 0.5 s: shows any that do not light (MIDI not started yet)
   analogReadResolution(16);  // 16-bit ADC
   synth.pots.begin();
 
