@@ -187,8 +187,8 @@ const LedLocation LPG2_LEVEL = { 1, 1, 7 };     // D45: LPG 2's overall level
 const LedLocation RANDOM_OUT = { 3, 0, 0 };     // D62: the random voltage (sample & hold)
 const LedLocation CLOCK_BEAT = { 3, 0, 3 };     // D65: a 30 ms flash on every beat of the clock
 
-// Power-up chase: every LED in turn, in D-number order (D3 .. D65), final board
-const LedLocation STARTUP_CHASE[] = {
+// Every panel LED, in D-number order (D3 .. D65), final board: the power-up animation
+const LedLocation STARTUP_LEDS[] = {
   { 0, 0, 0 }, { 0, 0, 1 }, { 0, 0, 2 }, { 0, 0, 3 }, { 0, 0, 4 }, { 0, 0, 5 },  // D3 D4 D5 D6 D7 D8
   { 0, 0, 6 }, { 0, 0, 7 }, { 0, 1, 0 }, { 0, 1, 1 }, { 0, 1, 2 }, { 0, 1, 3 },  // D9 D14 D15 D16 D17 D18
   { 0, 1, 4 }, { 0, 1, 5 }, { 0, 1, 6 }, { 0, 1, 7 }, { 1, 0, 0 }, { 1, 0, 1 },  // D19 D20 D21 D22 D30 D31

@@ -8,7 +8,7 @@
 
 // Reported to the web pages (display only: WeaselEditor.h's PROTOCOL decides
 // compatibility). Must be defined before WeaselEditor.h is included.
-#define WEASEL_FIRMWARE_VERSION "1.2.3"
+#define WEASEL_FIRMWARE_VERSION "1.2.4"
 
 // 1 = print button presses, patch changes, pot glitches and MIDI input over USB
 // serial (115200 baud). The web editor uses the same USB port: leave this at 0

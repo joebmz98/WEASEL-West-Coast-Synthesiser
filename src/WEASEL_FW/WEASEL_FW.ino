@@ -160,8 +160,9 @@ void setup()
   // -- PANEL HARDWARE --
   synth.shiftRegisters.begin();
   synth.patchBay.begin();
-  // Each LED in turn over 1 s, at the panel brightness: shows any that don't light
-  synth.leds.chase(leds::STARTUP_CHASE, 1000, []() {});  // (MIDI isn't started yet)
+  // "Vactrol bloom" for 2 s at the panel brightness: every LED pings once, so shows
+  // any that don't light
+  synth.leds.bloom(leds::STARTUP_LEDS, []() {});  // (MIDI isn't started yet)
   analogReadResolution(16);  // 16-bit ADC
   synth.pots.begin();
 

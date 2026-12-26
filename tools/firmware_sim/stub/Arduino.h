@@ -26,8 +26,8 @@ int adcRead(int pin);
 }
 inline unsigned long millis() { return (unsigned long)(sim::nowUs / 1000); }
 inline unsigned long micros() { return (unsigned long)sim::nowUs; }
-inline void delay(unsigned long) {}
-inline void delayMicroseconds(unsigned int) {}
+inline void delay(unsigned long ms) { sim::nowUs += (uint64_t)ms * 1000; }  // time passes, as on the Seed
+inline void delayMicroseconds(unsigned int us) { sim::nowUs += us; }
 inline void pinMode(int, int) {}
 inline void digitalWrite(int p, int v) { sim::pinWrite(p, v); }
 inline int digitalRead(int p) { return sim::pinRead(p); }

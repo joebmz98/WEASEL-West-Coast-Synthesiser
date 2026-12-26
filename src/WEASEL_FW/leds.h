@@ -84,27 +84,45 @@ class Leds
 
   void forceWrite() { force_ = true; }
 
-  // Power-up chase: lights each LED of `order` in turn, one at a time, at the panel
-  // brightness, taking `totalMs` in all, then leaves them all off. An LED that never
-  // lights here is a hardware fault (LED, its 47R, a joint).
-  void chase(const LedLocation* order, int count, unsigned long totalMs, void (*idle)())
+  // Power-up "vactrol bloom", 2 s: each LED of `list` pings once at a random moment in
+  // the first 1.2 s - a 30 ms rise, then a slow exponential decay like a vactrol / LPG
+  // pluck - at the panel brightness, and all are off again at 2 s. Every LED lights,
+  // so one that never does is a hardware fault (LED, its 47R, a joint). The random
+  // timing is a fixed sequence (seed 7), the same at every power-up.
+  WEASEL_NOINLINE void bloom(const LedLocation* list, int count, void (*idle)())
   {
-    const unsigned long start = millis();
+    static const int kMaxLeds = 64;
+    static const float kSpreadMs = 1200.0f;     // pings start somewhere in 0 .. 1.2 s
+    static const float kAttackMs = 30.0f;
+    static const float kDecayMs = 220.0f;       // time constant of the fall
+    static const unsigned long kTotalMs = 2000;
+    static const unsigned long kFrameMs = 5;
+    if (count > kMaxLeds) count = kMaxLeds;
+    uint16_t startMs[kMaxLeds];
+    uint32_t seed = 7;
     for (int i = 0; i < count; i++)
     {
-      clear();
-      setLevel(order[i], 1.0f);
+      seed = (seed * 1103515245u + 12345u) & 0x7fffffffu;
+      startMs[i] = (uint16_t)((float)seed / 2147483647.0f * kSpreadMs);
+    }
+    const unsigned long start = millis();
+    for (unsigned long t = 0; t < kTotalMs; t = millis() - start)
+    {
+      for (int i = 0; i < count; i++)
+      {
+        const float u = (float)t - (float)startMs[i];
+        const float level = (u < 0.0f) ? 0.0f : (u < kAttackMs) ? u / kAttackMs : expf(-(u - kAttackMs) / kDecayMs);
+        setLevel(list[i], level);
+      }
       flush(idle);
-      // time each step from the start, so the I2C writes don't stretch the total
-      const unsigned long until = start + (totalMs * (unsigned long)(i + 1)) / (unsigned long)count;
-      const unsigned long now = millis();
-      if ((long)(until - now) > 0) delay(until - now);
+      const unsigned long elapsed = millis() - start;  // ~200 frames a second, timed from the start
+      if (elapsed < t + kFrameMs) delay(t + kFrameMs - elapsed);
     }
     clear();
     flush(idle);
   }
   template <int N>
-  void chase(const LedLocation (&order)[N], unsigned long totalMs, void (*idle)()) { chase(order, N, totalMs, idle); }
+  void bloom(const LedLocation (&list)[N], void (*idle)()) { bloom(list, N, idle); }
 
   // Writes the LEDs that changed. `idle` runs after each chip that was written
   // (don't let MIDI clock wait behind all four).
