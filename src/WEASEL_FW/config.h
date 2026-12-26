@@ -29,7 +29,7 @@
 // 100 % = 18.5 mA per LED, about what the 47R resistors let through with the
 // pins fully on (the brightness before 1.2.1). 30 % = ~5.5 mA.
 // Every lit LED gets the same current, whatever its colour.
-#define WEASEL_LED_BRIGHTNESS_PERCENT 30
+#define WEASEL_LED_BRIGHTNESS_PERCENT 20
 
 // Pot mux select lines:
 //   1 = both CD74HC4067s (U4, U5) share MUX1_S0..S3 on D0-D3 (current PCB).
