@@ -149,6 +149,9 @@ void scanPots()
 // =============================================================================
 void setup()
 {
+  // -- LEDS FIRST: until the AW9523s are set up, every panel LED is fully on --
+  synth.leds.begin();
+
 #if WEASEL_DEBUG
   Serial.begin(115200);
 #endif
@@ -157,8 +160,8 @@ void setup()
   // -- PANEL HARDWARE --
   synth.shiftRegisters.begin();
   synth.patchBay.begin();
-  synth.leds.begin();
-  synth.leds.lampTest(500, []() {});  // every LED on for 0.5 s: shows any that do not light (MIDI not started yet)
+  // Each LED in turn over 1 s, at the panel brightness: shows any that don't light
+  synth.leds.chase(leds::STARTUP_CHASE, 1000, []() {});  // (MIDI isn't started yet)
   analogReadResolution(16);  // 16-bit ADC
   synth.pots.begin();
 

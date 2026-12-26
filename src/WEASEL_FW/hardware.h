@@ -186,6 +186,19 @@ const LedLocation LPG1_LEVEL = { 1, 1, 3 };     // D41: LPG 1's overall level (L
 const LedLocation LPG2_LEVEL = { 1, 1, 7 };     // D45: LPG 2's overall level
 const LedLocation RANDOM_OUT = { 3, 0, 0 };     // D62: the random voltage (sample & hold)
 const LedLocation CLOCK_BEAT = { 3, 0, 3 };     // D65: a 30 ms flash on every beat of the clock
+
+// Power-up chase: every LED in turn, in D-number order (D3 .. D65), final board
+const LedLocation STARTUP_CHASE[] = {
+  { 0, 0, 0 }, { 0, 0, 1 }, { 0, 0, 2 }, { 0, 0, 3 }, { 0, 0, 4 }, { 0, 0, 5 },  // D3 D4 D5 D6 D7 D8
+  { 0, 0, 6 }, { 0, 0, 7 }, { 0, 1, 0 }, { 0, 1, 1 }, { 0, 1, 2 }, { 0, 1, 3 },  // D9 D14 D15 D16 D17 D18
+  { 0, 1, 4 }, { 0, 1, 5 }, { 0, 1, 6 }, { 0, 1, 7 }, { 1, 0, 0 }, { 1, 0, 1 },  // D19 D20 D21 D22 D30 D31
+  { 1, 0, 2 }, { 1, 0, 3 }, { 1, 0, 4 }, { 1, 0, 5 }, { 1, 0, 7 }, { 1, 1, 0 },  // D32 D33 D34 D35 D37 D38
+  { 1, 1, 1 }, { 1, 1, 2 }, { 1, 1, 3 }, { 1, 1, 4 }, { 1, 1, 5 }, { 1, 1, 6 },  // D39 D40 D41 D42 D43 D44
+  { 1, 1, 7 }, { 2, 0, 0 }, { 2, 0, 1 }, { 2, 0, 2 }, { 2, 0, 3 }, { 2, 0, 4 },  // D45 D46 D47 D48 D49 D50
+  { 2, 0, 5 }, { 2, 0, 6 }, { 2, 0, 7 }, { 2, 1, 0 }, { 2, 1, 1 }, { 2, 1, 2 },  // D51 D52 D53 D54 D55 D56
+  { 2, 1, 3 }, { 2, 1, 4 }, { 2, 1, 5 }, { 2, 1, 6 }, { 2, 1, 7 }, { 3, 0, 0 },  // D57 D58 D59 D60 D61 D62
+  { 3, 0, 1 }, { 3, 0, 2 }, { 3, 0, 3 },  // D63 D64 D65
+};
 }  // namespace leds
 
 }  // namespace weasel

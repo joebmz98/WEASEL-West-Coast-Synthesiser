@@ -37,13 +37,20 @@ class Leds
 
   bool chipPresent[kLedChipCount] = { false };
 
+  // Call first thing in setup(): until the chips are set up their pins drive LOW,
+  // which on the final board turns every LED fully on.
   WEASEL_NOINLINE void begin()
   {
     Wire.begin();
     Wire.setClock(kI2cClockHz);  // must come after begin() - begin() resets it to 100 kHz
     for (int chip = 0; chip < kLedChipCount; chip++)
     {
-      chipPresent[chip] = initChip(kLedChipAddress[chip]);
+      // A chip still powering up may not answer at once: try for up to ~50 ms
+      for (int attempt = 0; attempt < 10 && !chipPresent[chip]; attempt++)
+      {
+        chipPresent[chip] = initChip(kLedChipAddress[chip]);
+        if (!chipPresent[chip]) delay(5);
+      }
 #if WEASEL_DEBUG
       if (!chipPresent[chip])
       {
@@ -77,16 +84,27 @@ class Leds
 
   void forceWrite() { force_ = true; }
 
-  // Power-up lamp test: every AW9523 output on at the panel brightness for `ms`, then
-  // all off. An LED that stays dark here is a hardware fault (LED, its resistor, a joint).
-  void lampTest(unsigned long ms, void (*idle)())
+  // Power-up chase: lights each LED of `order` in turn, one at a time, at the panel
+  // brightness, taking `totalMs` in all, then leaves them all off. An LED that never
+  // lights here is a hardware fault (LED, its 47R, a joint).
+  void chase(const LedLocation* order, int count, unsigned long totalMs, void (*idle)())
   {
-    memset(frame_, 255, sizeof(frame_));
-    flush(idle);
-    delay(ms);
+    const unsigned long start = millis();
+    for (int i = 0; i < count; i++)
+    {
+      clear();
+      setLevel(order[i], 1.0f);
+      flush(idle);
+      // time each step from the start, so the I2C writes don't stretch the total
+      const unsigned long until = start + (totalMs * (unsigned long)(i + 1)) / (unsigned long)count;
+      const unsigned long now = millis();
+      if ((long)(until - now) > 0) delay(until - now);
+    }
     clear();
     flush(idle);
   }
+  template <int N>
+  void chase(const LedLocation (&order)[N], unsigned long totalMs, void (*idle)()) { chase(order, N, totalMs, idle); }
 
   // Writes the LEDs that changed. `idle` runs after each chip that was written
   // (don't let MIDI clock wait behind all four).
@@ -157,7 +175,18 @@ class Leds
     Wire.write(0x00);
     if (Wire.endTransmission() != 0) return false;
 
+#if WEASEL_LED_SINK_WIRING
+    // After a reset every pin is a GPIO output driving LOW, which on the final board
+    // turns its LED fully on. First thing: drive them all HIGH (port 0 open-drain
+    // released, port 1 at 3V3), which turns every LED off.
+    Wire.beginTransmission(address);
+    Wire.write(kRegOutput);
+    Wire.write(0xFF);
+    Wire.write(0xFF);
+    if (Wire.endTransmission() != 0) return false;
+#else
     delay(10);
+#endif
 
 #if !WEASEL_LED_SINK_WIRING
     // Prototype: all pins GPIO outputs (default after reset), Port 0 push-pull, all off
