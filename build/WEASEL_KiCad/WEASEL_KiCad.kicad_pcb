@@ -2785,7 +2785,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "4k7, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2797,7 +2797,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "4k7, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2810,7 +2810,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2823,7 +2823,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF4701T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2849,7 +2849,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2862,7 +2862,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4371,7 +4371,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -4383,7 +4383,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4396,7 +4396,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4409,7 +4409,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4435,7 +4435,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4448,7 +4448,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6218,7 +6218,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -6230,7 +6230,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6243,7 +6243,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6256,7 +6256,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6282,7 +6282,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6295,7 +6295,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6625,7 +6625,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -6637,7 +6637,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6650,7 +6650,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6663,7 +6663,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6689,7 +6689,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6702,7 +6702,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6849,7 +6849,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "82f09e49-c380-4d31-b493-42d0845f4036")
@@ -6872,7 +6872,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6884,7 +6884,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6897,7 +6897,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6910,7 +6910,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6936,7 +6936,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6949,7 +6949,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7119,7 +7119,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -7131,7 +7131,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7144,7 +7144,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7157,7 +7157,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7183,7 +7183,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7196,7 +7196,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7343,7 +7343,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "5be0519a-1a5e-49be-8384-754bf0ea7834")
@@ -7366,7 +7366,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7378,7 +7378,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7391,7 +7391,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7404,7 +7404,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7430,7 +7430,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7443,7 +7443,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8244,7 +8244,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8256,7 +8256,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8269,7 +8269,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8282,7 +8282,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8308,7 +8308,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8321,7 +8321,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8664,7 +8664,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 0 1.850001 90)
 			(layer "F.Fab")
 			(uuid "47706970-ed5b-4a92-82d1-21538d7cb5da")
@@ -8687,7 +8687,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8699,7 +8699,7 @@
 				)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8712,7 +8712,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8725,7 +8725,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8751,7 +8751,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C14663"
+		(property "JLCPCB ID" "C24497"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14861,7 +14861,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -14873,7 +14873,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14886,7 +14886,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14899,7 +14899,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14925,7 +14925,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14938,7 +14938,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15160,7 +15160,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "66e0edd6-a461-46e4-9cf1-14c3cd7ae41c")
@@ -15183,7 +15183,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -15195,7 +15195,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15208,7 +15208,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15221,7 +15221,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15247,7 +15247,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15260,7 +15260,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15910,7 +15910,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -15922,7 +15922,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15935,7 +15935,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15948,7 +15948,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15974,7 +15974,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15987,7 +15987,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16986,7 +16986,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "edf29b35-95cf-40f3-8ab5-ac982680d2e0")
@@ -17009,7 +17009,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -17021,7 +17021,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17034,7 +17034,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17047,7 +17047,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17073,7 +17073,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17086,7 +17086,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17256,7 +17256,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17268,7 +17268,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17281,7 +17281,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17294,7 +17294,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17320,7 +17320,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17333,7 +17333,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19676,7 +19676,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.069655 -1.448153 0)
 			(layer "F.SilkS")
 			(uuid "fb076976-8647-41a0-be63-102b30157c01")
@@ -19699,7 +19699,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19711,7 +19711,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19724,7 +19724,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19737,7 +19737,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19763,7 +19763,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19776,7 +19776,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30379,7 +30379,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30391,7 +30391,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30404,7 +30404,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30417,7 +30417,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30443,7 +30443,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30456,7 +30456,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30843,7 +30843,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -30855,7 +30855,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30868,7 +30868,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30881,7 +30881,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30907,7 +30907,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30920,7 +30920,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33161,7 +33161,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -33173,7 +33173,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33186,7 +33186,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33199,7 +33199,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33225,7 +33225,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33238,7 +33238,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34274,7 +34274,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "4k7, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34286,7 +34286,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "4k7, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34299,7 +34299,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34312,7 +34312,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF4701T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34338,7 +34338,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34351,7 +34351,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34875,7 +34875,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -34887,7 +34887,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34900,7 +34900,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34913,7 +34913,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34939,7 +34939,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34952,7 +34952,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35122,7 +35122,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -35134,7 +35134,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35147,7 +35147,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35160,7 +35160,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35186,7 +35186,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35199,7 +35199,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35369,7 +35369,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -35381,7 +35381,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35394,7 +35394,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35407,7 +35407,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35433,7 +35433,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35446,7 +35446,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37277,7 +37277,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -37289,7 +37289,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37302,7 +37302,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37315,7 +37315,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37341,7 +37341,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37354,7 +37354,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45230,7 +45230,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -45242,7 +45242,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45255,7 +45255,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45268,7 +45268,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45294,7 +45294,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45307,7 +45307,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45516,7 +45516,7 @@
 				)
 			)
 		)
-		(property "Value" "1k_0402"
+		(property "Value" "1k"
 			(at 0.069655 -1.448153 0)
 			(layer "F.SilkS")
 			(uuid "273f1052-e651-498e-9f2d-96fda9ba95f2")
@@ -45539,7 +45539,7 @@
 				)
 			)
 		)
-		(property "Description" "1k, 1%, 1/16W, 0603"
+		(property "Description" "1k, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -45551,7 +45551,7 @@
 				)
 			)
 		)
-		(property "Specifications" "1k, 1%, 1/10W, 0402"
+		(property "Specifications" "1k, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45564,7 +45564,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45577,7 +45577,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE071KL"
+		(property "Part Number" "0603WAF1001T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45603,7 +45603,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45616,7 +45616,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE071KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49477,7 +49477,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -49489,7 +49489,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49502,7 +49502,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49515,7 +49515,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49541,7 +49541,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49554,7 +49554,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49701,7 +49701,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "4b155146-6c67-4adf-9516-2a897a3568f9")
@@ -49724,7 +49724,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -49736,7 +49736,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49749,7 +49749,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49762,7 +49762,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49788,7 +49788,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49801,7 +49801,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49971,7 +49971,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -49983,7 +49983,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49996,7 +49996,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50009,7 +50009,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50035,7 +50035,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50048,7 +50048,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52927,7 +52927,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -52939,7 +52939,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52952,7 +52952,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52965,7 +52965,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52991,7 +52991,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53004,7 +53004,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53319,7 +53319,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 0)
 			(layer "F.Fab")
 			(uuid "5ec48652-9f74-4974-8f15-dea5378b3bb9")
@@ -53342,7 +53342,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -53354,7 +53354,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53367,7 +53367,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53380,7 +53380,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53406,7 +53406,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53419,7 +53419,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53566,7 +53566,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "ceabe0b4-de6f-42cb-920f-6e5b2d78bfb5")
@@ -53589,7 +53589,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -53601,7 +53601,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53614,7 +53614,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53627,7 +53627,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53653,7 +53653,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53666,7 +53666,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56292,7 +56292,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -56304,7 +56304,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56317,7 +56317,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56330,7 +56330,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56356,7 +56356,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -56369,7 +56369,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58468,7 +58468,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -58480,7 +58480,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58493,7 +58493,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58506,7 +58506,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58532,7 +58532,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58545,7 +58545,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58692,7 +58692,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "863d04b9-964b-4442-8038-9599c3eb65ec")
@@ -58715,7 +58715,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -58727,7 +58727,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58740,7 +58740,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58753,7 +58753,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58779,7 +58779,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58792,7 +58792,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -61279,7 +61279,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "1096e5c8-22f7-49da-b50c-88939b5f47ad")
@@ -61302,7 +61302,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -61314,7 +61314,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -61327,7 +61327,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -61340,7 +61340,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -61366,7 +61366,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -61379,7 +61379,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62225,7 +62225,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -62237,7 +62237,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62250,7 +62250,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62263,7 +62263,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62289,7 +62289,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62302,7 +62302,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -69881,7 +69881,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 0 1.850001 0)
 			(layer "F.Fab")
 			(uuid "1b2bd3ff-e457-45e7-9ce7-c7c6b2106587")
@@ -69904,7 +69904,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -69916,7 +69916,7 @@
 				)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -69929,7 +69929,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -69942,7 +69942,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -69968,7 +69968,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C14663"
+		(property "JLCPCB ID" "C24497"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70101,7 +70101,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -70125,7 +70125,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -70137,7 +70137,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70150,7 +70150,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70163,7 +70163,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70189,7 +70189,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70202,7 +70202,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70881,7 +70881,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -70893,7 +70893,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70906,7 +70906,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70919,7 +70919,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70945,7 +70945,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70958,7 +70958,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -71105,7 +71105,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -71129,7 +71129,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71141,7 +71141,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -71154,7 +71154,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -71167,7 +71167,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -71193,7 +71193,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -71206,7 +71206,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -71353,7 +71353,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 0 1.850001 0)
 			(layer "F.Fab")
 			(uuid "e3747c8c-18a8-46c9-bb98-9ec915ec7447")
@@ -71376,7 +71376,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71388,7 +71388,7 @@
 				)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -71401,7 +71401,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -71414,7 +71414,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -71440,7 +71440,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C14663"
+		(property "JLCPCB ID" "C24497"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -73626,7 +73626,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -73638,7 +73638,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -73651,7 +73651,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -73664,7 +73664,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -73690,7 +73690,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -73703,7 +73703,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74702,7 +74702,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "58548f16-91fa-4fcb-ac96-f2abd21a7a90")
@@ -74725,7 +74725,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -74737,7 +74737,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74750,7 +74750,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74763,7 +74763,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74789,7 +74789,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74802,7 +74802,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -75166,7 +75166,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 0 1.850001 90)
 			(layer "F.Fab")
 			(uuid "a2c62b7a-96d2-42cd-9560-b29c400731fb")
@@ -75189,7 +75189,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -75201,7 +75201,7 @@
 				)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -75214,7 +75214,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -75227,7 +75227,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -75253,7 +75253,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C14663"
+		(property "JLCPCB ID" "C24497"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -75386,7 +75386,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 0 1.850001 0)
 			(layer "F.Fab")
 			(uuid "27e325ce-6488-47cd-825c-f228b77ff549")
@@ -75409,7 +75409,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -75421,7 +75421,7 @@
 				)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -75434,7 +75434,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -75447,7 +75447,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -75473,7 +75473,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C14663"
+		(property "JLCPCB ID" "C24497"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -75962,7 +75962,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 0 1.850001 90)
 			(layer "F.Fab")
 			(uuid "3490c9ea-da27-4778-aa99-89df3d4c0538")
@@ -75985,7 +75985,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -75997,7 +75997,7 @@
 				)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76010,7 +76010,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76023,7 +76023,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76049,7 +76049,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C14663"
+		(property "JLCPCB ID" "C24497"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76244,7 +76244,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -76268,7 +76268,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -76280,7 +76280,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76293,7 +76293,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76306,7 +76306,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76332,7 +76332,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76345,7 +76345,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76515,7 +76515,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -76527,7 +76527,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76540,7 +76540,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76553,7 +76553,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76579,7 +76579,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76592,7 +76592,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76762,7 +76762,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -76774,7 +76774,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76787,7 +76787,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76800,7 +76800,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76826,7 +76826,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76839,7 +76839,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77706,7 +77706,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -77718,7 +77718,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77731,7 +77731,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77744,7 +77744,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77770,7 +77770,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77783,7 +77783,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -79377,7 +79377,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -79389,7 +79389,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -79402,7 +79402,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -79415,7 +79415,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -79441,7 +79441,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -79454,7 +79454,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80329,7 +80329,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "bbe78e55-c1ac-45f6-bb61-8966bfc97620")
@@ -80352,7 +80352,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -80364,7 +80364,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80377,7 +80377,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80390,7 +80390,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80416,7 +80416,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80429,7 +80429,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80599,7 +80599,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -80611,7 +80611,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80624,7 +80624,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80637,7 +80637,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80663,7 +80663,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80676,7 +80676,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80823,7 +80823,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 0 1.850001 0)
 			(layer "F.Fab")
 			(uuid "9f08fbb5-2add-4090-9605-df7cfc2565e4")
@@ -80846,7 +80846,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -80858,7 +80858,7 @@
 				)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80871,7 +80871,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80884,7 +80884,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80910,7 +80910,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C14663"
+		(property "JLCPCB ID" "C24497"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81128,7 +81128,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -81140,7 +81140,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81153,7 +81153,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81166,7 +81166,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81192,7 +81192,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81205,7 +81205,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81375,7 +81375,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -81387,7 +81387,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81400,7 +81400,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81413,7 +81413,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81439,7 +81439,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81452,7 +81452,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81782,7 +81782,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -81794,7 +81794,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81807,7 +81807,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81820,7 +81820,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81846,7 +81846,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81859,7 +81859,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84352,7 +84352,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -84364,7 +84364,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84377,7 +84377,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84390,7 +84390,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84416,7 +84416,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -84429,7 +84429,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -86969,7 +86969,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 0 1.85 0)
 			(layer "F.Fab")
 			(uuid "2c8f0e2e-7805-465a-a1d4-f7f91848c960")
@@ -86992,7 +86992,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -87004,7 +87004,7 @@
 				)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87017,7 +87017,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87030,7 +87030,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87056,7 +87056,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C14663"
+		(property "JLCPCB ID" "C24497"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87187,7 +87187,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -87211,7 +87211,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -87223,7 +87223,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87236,7 +87236,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87249,7 +87249,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87275,7 +87275,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -87288,7 +87288,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88539,7 +88539,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -88551,7 +88551,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88564,7 +88564,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88577,7 +88577,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88603,7 +88603,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88616,7 +88616,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88786,7 +88786,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -88798,7 +88798,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88811,7 +88811,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88824,7 +88824,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88850,7 +88850,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88863,7 +88863,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -91217,7 +91217,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -91229,7 +91229,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -91242,7 +91242,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -91255,7 +91255,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -91281,7 +91281,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -91294,7 +91294,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -92930,7 +92930,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -92942,7 +92942,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -92955,7 +92955,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -92968,7 +92968,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -92994,7 +92994,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -93007,7 +93007,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -93523,7 +93523,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -93547,7 +93547,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -93559,7 +93559,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -93572,7 +93572,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -93585,7 +93585,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -93611,7 +93611,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -93624,7 +93624,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -93856,7 +93856,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -93868,7 +93868,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -93881,7 +93881,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -93894,7 +93894,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -93920,7 +93920,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -93933,7 +93933,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -96048,7 +96048,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "9ed0e772-62e8-4409-b8f0-f1db764c27be")
@@ -96071,7 +96071,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -96083,7 +96083,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -96096,7 +96096,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -96109,7 +96109,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -96135,7 +96135,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -96148,7 +96148,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -96295,7 +96295,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "5a880168-2f8f-45c5-952b-1d80cdd70bc3")
@@ -96318,7 +96318,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -96330,7 +96330,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -96343,7 +96343,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -96356,7 +96356,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -96382,7 +96382,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -96395,7 +96395,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97354,7 +97354,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 0 1.850001 90)
 			(layer "F.Fab")
 			(uuid "1b8e6b06-8344-4cc4-bdd6-2d03c3d46c5d")
@@ -97377,7 +97377,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -97389,7 +97389,7 @@
 				)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97402,7 +97402,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97415,7 +97415,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97441,7 +97441,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C14663"
+		(property "JLCPCB ID" "C24497"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -97988,7 +97988,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -98000,7 +98000,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98013,7 +98013,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98026,7 +98026,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98052,7 +98052,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98065,7 +98065,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98212,7 +98212,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -98236,7 +98236,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -98248,7 +98248,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98261,7 +98261,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98274,7 +98274,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98300,7 +98300,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -98313,7 +98313,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -99840,7 +99840,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 0 1.850001 90)
 			(layer "F.Fab")
 			(uuid "647a9718-b539-4784-94cc-5e13418a0e7d")
@@ -99863,7 +99863,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -99875,7 +99875,7 @@
 				)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -99888,7 +99888,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -99901,7 +99901,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -99927,7 +99927,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C14663"
+		(property "JLCPCB ID" "C24497"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -100300,7 +100300,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -100312,7 +100312,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -100325,7 +100325,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -100338,7 +100338,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -100364,7 +100364,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -100377,7 +100377,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -101748,7 +101748,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -101760,7 +101760,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -101773,7 +101773,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -101786,7 +101786,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -101812,7 +101812,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -101825,7 +101825,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -102646,7 +102646,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "16b8b257-318b-4fef-a631-e23a2510f2bd")
@@ -102669,7 +102669,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -102681,7 +102681,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -102694,7 +102694,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -102707,7 +102707,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -102733,7 +102733,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -102746,7 +102746,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -103389,7 +103389,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "7ab5b07d-0557-4b4c-9213-65582cf19aa3")
@@ -103412,7 +103412,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -103424,7 +103424,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -103437,7 +103437,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -103450,7 +103450,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -103476,7 +103476,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -103489,7 +103489,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104139,7 +104139,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -104151,7 +104151,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104164,7 +104164,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104177,7 +104177,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104203,7 +104203,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104216,7 +104216,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104364,7 +104364,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 0)
 			(layer "F.Fab")
 			(uuid "f23f8902-f9c0-422a-99f3-d09e9de369f9")
@@ -104387,7 +104387,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -104399,7 +104399,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104412,7 +104412,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104425,7 +104425,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104451,7 +104451,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104464,7 +104464,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104611,7 +104611,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "a85732df-d404-400b-a69e-764f6ce05767")
@@ -104634,7 +104634,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -104646,7 +104646,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104659,7 +104659,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104672,7 +104672,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104698,7 +104698,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -104711,7 +104711,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -105653,7 +105653,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -105665,7 +105665,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -105678,7 +105678,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -105691,7 +105691,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -105717,7 +105717,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -105730,7 +105730,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -106125,7 +106125,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -106137,7 +106137,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -106150,7 +106150,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -106163,7 +106163,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -106189,7 +106189,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -106202,7 +106202,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -107029,7 +107029,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 0 1.850001 90)
 			(layer "F.Fab")
 			(uuid "2192fa59-cce2-4e84-9c16-ca788692e452")
@@ -107052,7 +107052,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -107064,7 +107064,7 @@
 				)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -107077,7 +107077,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -107090,7 +107090,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -107116,7 +107116,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C14663"
+		(property "JLCPCB ID" "C24497"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108244,7 +108244,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -108256,7 +108256,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108269,7 +108269,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108282,7 +108282,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108308,7 +108308,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108321,7 +108321,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108491,7 +108491,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -108503,7 +108503,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108516,7 +108516,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108529,7 +108529,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108555,7 +108555,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108568,7 +108568,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108813,7 +108813,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -108825,7 +108825,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108838,7 +108838,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108851,7 +108851,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108877,7 +108877,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108890,7 +108890,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -109788,7 +109788,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "5ccb315b-9c9f-462b-b3c4-9bb119e782de")
@@ -109811,7 +109811,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -109823,7 +109823,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -109836,7 +109836,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -109849,7 +109849,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -109875,7 +109875,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -109888,7 +109888,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -110035,7 +110035,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "2d5c6c59-0fe7-409c-b28d-f69e32571773")
@@ -110058,7 +110058,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -110070,7 +110070,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -110083,7 +110083,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -110096,7 +110096,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -110122,7 +110122,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -110135,7 +110135,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111024,7 +111024,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "8e035fea-3018-460e-8ccc-4777536d225d")
@@ -111047,7 +111047,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -111059,7 +111059,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111072,7 +111072,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111085,7 +111085,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111111,7 +111111,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111124,7 +111124,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111511,7 +111511,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -111523,7 +111523,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111536,7 +111536,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111549,7 +111549,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111575,7 +111575,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111588,7 +111588,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111735,7 +111735,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "61efa7fe-cd28-49ad-8e49-f62a98b2f4b2")
@@ -111758,7 +111758,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -111770,7 +111770,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111783,7 +111783,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111796,7 +111796,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111822,7 +111822,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -111835,7 +111835,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -112005,7 +112005,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -112017,7 +112017,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -112030,7 +112030,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -112043,7 +112043,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -112069,7 +112069,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -112082,7 +112082,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -113086,7 +113086,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -113110,7 +113110,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -113122,7 +113122,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -113135,7 +113135,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -113148,7 +113148,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -113174,7 +113174,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -113187,7 +113187,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -113357,7 +113357,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -113369,7 +113369,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -113382,7 +113382,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -113395,7 +113395,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -113421,7 +113421,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -113434,7 +113434,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -115566,7 +115566,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -115578,7 +115578,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -115591,7 +115591,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -115604,7 +115604,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -115630,7 +115630,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -115643,7 +115643,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -116130,7 +116130,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 0.090001 -1.61 90)
 			(layer "F.Fab")
 			(uuid "ae9308d4-2826-4cb1-befb-6906a66ff788")
@@ -116153,7 +116153,7 @@
 				)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -116165,7 +116165,7 @@
 				)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -116178,7 +116178,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -116191,7 +116191,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -116217,7 +116217,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -116230,7 +116230,7 @@
 				)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")

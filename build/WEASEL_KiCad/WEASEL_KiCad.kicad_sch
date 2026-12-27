@@ -24302,7 +24302,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 152.4 346.71 90)
 			(effects
 				(font
@@ -24330,7 +24330,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 152.4 344.17 0)
 			(effects
 				(font
@@ -24339,7 +24339,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 160.274 346.71 0)
 			(effects
 				(font
@@ -24349,7 +24349,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 161.798 346.71 0)
 			(effects
 				(font
@@ -24359,7 +24359,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 163.322 346.71 0)
 			(effects
 				(font
@@ -24377,7 +24377,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 152.4 344.17 0)
 			(effects
 				(font
@@ -24386,7 +24386,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 152.4 344.17 0)
 			(effects
 				(font
@@ -24532,7 +24532,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 171.45 0)
 			(effects
 				(font
@@ -24541,7 +24541,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 173.99 0)
 			(effects
 				(font
@@ -24551,7 +24551,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 173.99 0)
 			(effects
 				(font
@@ -24561,7 +24561,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 173.99 0)
 			(effects
 				(font
@@ -24579,7 +24579,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 171.45 0)
 			(effects
 				(font
@@ -24588,7 +24588,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 171.45 0)
 			(effects
 				(font
@@ -24880,7 +24880,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 100.33 0)
 			(effects
 				(font
@@ -24889,7 +24889,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 102.87 0)
 			(effects
 				(font
@@ -24899,7 +24899,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 102.87 0)
 			(effects
 				(font
@@ -24909,7 +24909,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 102.87 0)
 			(effects
 				(font
@@ -24927,7 +24927,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 100.33 0)
 			(effects
 				(font
@@ -24936,7 +24936,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 100.33 0)
 			(effects
 				(font
@@ -25213,7 +25213,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 54.61 259.08 90)
 			(effects
 				(font
@@ -25241,7 +25241,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 57.15 259.08 0)
 			(effects
 				(font
@@ -25250,7 +25250,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 54.61 266.954 0)
 			(effects
 				(font
@@ -25260,7 +25260,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 54.61 268.478 0)
 			(effects
 				(font
@@ -25270,7 +25270,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 54.61 270.002 0)
 			(effects
 				(font
@@ -25289,7 +25289,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 57.15 259.08 0)
 			(effects
 				(font
@@ -25298,7 +25298,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 57.15 259.08 0)
 			(effects
 				(font
@@ -25511,7 +25511,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 87.63 0)
 			(effects
 				(font
@@ -25520,7 +25520,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 90.17 0)
 			(effects
 				(font
@@ -25530,7 +25530,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 90.17 0)
 			(effects
 				(font
@@ -25540,7 +25540,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 90.17 0)
 			(effects
 				(font
@@ -25558,7 +25558,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 87.63 0)
 			(effects
 				(font
@@ -25567,7 +25567,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 87.63 0)
 			(effects
 				(font
@@ -25767,7 +25767,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 99.06 294.64 90)
 			(effects
 				(font
@@ -25795,7 +25795,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 101.6 294.64 0)
 			(effects
 				(font
@@ -25804,7 +25804,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 99.06 302.514 0)
 			(effects
 				(font
@@ -25814,7 +25814,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 99.06 304.038 0)
 			(effects
 				(font
@@ -25824,7 +25824,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 99.06 305.562 0)
 			(effects
 				(font
@@ -25843,7 +25843,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 101.6 294.64 0)
 			(effects
 				(font
@@ -25852,7 +25852,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 101.6 294.64 0)
 			(effects
 				(font
@@ -25904,7 +25904,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 73.66 54.61 0)
 			(effects
 				(font
@@ -25932,7 +25932,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 73.66 50.8 0)
 			(effects
 				(font
@@ -25941,7 +25941,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 76.2 42.926 0)
 			(effects
 				(font
@@ -25951,7 +25951,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 76.2 41.402 0)
 			(effects
 				(font
@@ -25961,7 +25961,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 76.2 39.878 0)
 			(effects
 				(font
@@ -26264,7 +26264,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 156.21 0)
 			(effects
 				(font
@@ -26273,7 +26273,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 158.75 0)
 			(effects
 				(font
@@ -26283,7 +26283,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 158.75 0)
 			(effects
 				(font
@@ -26293,7 +26293,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 158.75 0)
 			(effects
 				(font
@@ -26311,7 +26311,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 156.21 0)
 			(effects
 				(font
@@ -26320,7 +26320,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 156.21 0)
 			(effects
 				(font
@@ -26487,7 +26487,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 82.55 0)
 			(effects
 				(font
@@ -26496,7 +26496,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 85.09 0)
 			(effects
 				(font
@@ -26506,7 +26506,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 85.09 0)
 			(effects
 				(font
@@ -26516,7 +26516,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 85.09 0)
 			(effects
 				(font
@@ -26534,7 +26534,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 82.55 0)
 			(effects
 				(font
@@ -26543,7 +26543,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 82.55 0)
 			(effects
 				(font
@@ -26845,7 +26845,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 105.41 0)
 			(effects
 				(font
@@ -26854,7 +26854,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 107.95 0)
 			(effects
 				(font
@@ -26864,7 +26864,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 107.95 0)
 			(effects
 				(font
@@ -26874,7 +26874,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 107.95 0)
 			(effects
 				(font
@@ -26892,7 +26892,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 105.41 0)
 			(effects
 				(font
@@ -26901,7 +26901,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 105.41 0)
 			(effects
 				(font
@@ -26953,7 +26953,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 104.14 224.79 90)
 			(effects
 				(font
@@ -26981,7 +26981,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 106.68 224.79 0)
 			(effects
 				(font
@@ -26990,7 +26990,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 104.14 232.664 0)
 			(effects
 				(font
@@ -27000,7 +27000,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 104.14 234.188 0)
 			(effects
 				(font
@@ -27010,7 +27010,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 104.14 235.712 0)
 			(effects
 				(font
@@ -27029,7 +27029,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 106.68 224.79 0)
 			(effects
 				(font
@@ -27038,7 +27038,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 106.68 224.79 0)
 			(effects
 				(font
@@ -27740,7 +27740,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 180.34 482.6 0)
 			(effects
 				(font
@@ -27768,7 +27768,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 184.15 482.6 0)
 			(effects
 				(font
@@ -27777,7 +27777,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 192.024 485.14 0)
 			(effects
 				(font
@@ -27787,7 +27787,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 193.548 485.14 0)
 			(effects
 				(font
@@ -27797,7 +27797,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 195.072 485.14 0)
 			(effects
 				(font
@@ -27925,7 +27925,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 120.65 187.96 90)
 			(effects
 				(font
@@ -27953,7 +27953,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 123.19 187.96 0)
 			(effects
 				(font
@@ -27962,7 +27962,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 120.65 195.834 0)
 			(effects
 				(font
@@ -27972,7 +27972,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 120.65 197.358 0)
 			(effects
 				(font
@@ -27982,7 +27982,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 120.65 198.882 0)
 			(effects
 				(font
@@ -28001,7 +28001,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 123.19 187.96 0)
 			(effects
 				(font
@@ -28010,7 +28010,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 123.19 187.96 0)
 			(effects
 				(font
@@ -28195,7 +28195,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 156.21 127 90)
 			(effects
 				(font
@@ -28223,7 +28223,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 158.75 127 0)
 			(effects
 				(font
@@ -28232,7 +28232,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 156.21 134.874 0)
 			(effects
 				(font
@@ -28242,7 +28242,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 156.21 136.398 0)
 			(effects
 				(font
@@ -28252,7 +28252,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 156.21 137.922 0)
 			(effects
 				(font
@@ -28271,7 +28271,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 158.75 127 0)
 			(effects
 				(font
@@ -28280,7 +28280,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 158.75 127 0)
 			(effects
 				(font
@@ -28426,7 +28426,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 151.13 0)
 			(effects
 				(font
@@ -28435,7 +28435,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 153.67 0)
 			(effects
 				(font
@@ -28445,7 +28445,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 153.67 0)
 			(effects
 				(font
@@ -28455,7 +28455,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 153.67 0)
 			(effects
 				(font
@@ -28473,7 +28473,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 151.13 0)
 			(effects
 				(font
@@ -28482,7 +28482,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 151.13 0)
 			(effects
 				(font
@@ -29016,7 +29016,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 152.4 328.93 90)
 			(effects
 				(font
@@ -29044,7 +29044,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 152.4 326.39 0)
 			(effects
 				(font
@@ -29053,7 +29053,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 160.274 328.93 0)
 			(effects
 				(font
@@ -29063,7 +29063,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 161.798 328.93 0)
 			(effects
 				(font
@@ -29073,7 +29073,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 163.322 328.93 0)
 			(effects
 				(font
@@ -29091,7 +29091,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 152.4 326.39 0)
 			(effects
 				(font
@@ -29100,7 +29100,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 152.4 326.39 0)
 			(effects
 				(font
@@ -29662,7 +29662,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 175.26 77.47 0)
 			(effects
 				(font
@@ -29690,7 +29690,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 179.07 77.47 0)
 			(effects
 				(font
@@ -29699,7 +29699,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 186.944 80.01 0)
 			(effects
 				(font
@@ -29709,7 +29709,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 188.468 80.01 0)
 			(effects
 				(font
@@ -29719,7 +29719,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 189.992 80.01 0)
 			(effects
 				(font
@@ -29807,7 +29807,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 115.57 0)
 			(effects
 				(font
@@ -29816,7 +29816,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 118.11 0)
 			(effects
 				(font
@@ -29826,7 +29826,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 118.11 0)
 			(effects
 				(font
@@ -29836,7 +29836,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 118.11 0)
 			(effects
 				(font
@@ -29854,7 +29854,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 115.57 0)
 			(effects
 				(font
@@ -29863,7 +29863,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 115.57 0)
 			(effects
 				(font
@@ -30797,7 +30797,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 179.07 0)
 			(effects
 				(font
@@ -30806,7 +30806,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 181.61 0)
 			(effects
 				(font
@@ -30816,7 +30816,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 181.61 0)
 			(effects
 				(font
@@ -30826,7 +30826,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 181.61 0)
 			(effects
 				(font
@@ -30844,7 +30844,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 179.07 0)
 			(effects
 				(font
@@ -30853,7 +30853,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 179.07 0)
 			(effects
 				(font
@@ -30904,7 +30904,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 152.4 398.78 90)
 			(effects
 				(font
@@ -30932,7 +30932,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 152.4 396.24 0)
 			(effects
 				(font
@@ -30941,7 +30941,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 160.274 398.78 0)
 			(effects
 				(font
@@ -30951,7 +30951,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 161.798 398.78 0)
 			(effects
 				(font
@@ -30961,7 +30961,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 163.322 398.78 0)
 			(effects
 				(font
@@ -30979,7 +30979,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 152.4 396.24 0)
 			(effects
 				(font
@@ -30988,7 +30988,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 152.4 396.24 0)
 			(effects
 				(font
@@ -31298,7 +31298,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 97.79 0)
 			(effects
 				(font
@@ -31307,7 +31307,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 100.33 0)
 			(effects
 				(font
@@ -31317,7 +31317,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 100.33 0)
 			(effects
 				(font
@@ -31327,7 +31327,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 100.33 0)
 			(effects
 				(font
@@ -31345,7 +31345,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 97.79 0)
 			(effects
 				(font
@@ -31354,7 +31354,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 97.79 0)
 			(effects
 				(font
@@ -31996,7 +31996,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 335.28 36.83 90)
 			(effects
 				(font
@@ -32024,7 +32024,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 337.82 36.83 0)
 			(effects
 				(font
@@ -32033,7 +32033,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 335.28 44.704 0)
 			(effects
 				(font
@@ -32043,7 +32043,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 335.28 46.228 0)
 			(effects
 				(font
@@ -32053,7 +32053,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 335.28 47.752 0)
 			(effects
 				(font
@@ -32072,7 +32072,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 337.82 36.83 0)
 			(effects
 				(font
@@ -32081,7 +32081,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 337.82 36.83 0)
 			(effects
 				(font
@@ -33050,7 +33050,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "4k7, 1%, 1/10W, 0603"
 			(at 124.46 99.06 0)
 			(effects
 				(font
@@ -33059,7 +33059,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "4k7, 1%, 1/10W, 0603"
 			(at 121.92 106.934 0)
 			(effects
 				(font
@@ -33069,7 +33069,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 121.92 108.458 0)
 			(effects
 				(font
@@ -33079,7 +33079,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF4701T5E"
 			(at 121.92 109.982 0)
 			(effects
 				(font
@@ -33098,7 +33098,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 124.46 99.06 0)
 			(effects
 				(font
@@ -33107,7 +33107,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 124.46 99.06 0)
 			(effects
 				(font
@@ -33428,7 +33428,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 95.25 0)
 			(effects
 				(font
@@ -33437,7 +33437,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 97.79 0)
 			(effects
 				(font
@@ -33447,7 +33447,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 97.79 0)
 			(effects
 				(font
@@ -33457,7 +33457,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 97.79 0)
 			(effects
 				(font
@@ -33475,7 +33475,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 95.25 0)
 			(effects
 				(font
@@ -33484,7 +33484,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 95.25 0)
 			(effects
 				(font
@@ -33536,7 +33536,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 54.61 187.96 90)
 			(effects
 				(font
@@ -33564,7 +33564,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 57.15 187.96 0)
 			(effects
 				(font
@@ -33573,7 +33573,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 54.61 195.834 0)
 			(effects
 				(font
@@ -33583,7 +33583,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 54.61 197.358 0)
 			(effects
 				(font
@@ -33593,7 +33593,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 54.61 198.882 0)
 			(effects
 				(font
@@ -33612,7 +33612,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 57.15 187.96 0)
 			(effects
 				(font
@@ -33621,7 +33621,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 57.15 187.96 0)
 			(effects
 				(font
@@ -34124,7 +34124,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 171.45 187.96 90)
 			(effects
 				(font
@@ -34152,7 +34152,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 173.99 187.96 0)
 			(effects
 				(font
@@ -34161,7 +34161,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 171.45 195.834 0)
 			(effects
 				(font
@@ -34171,7 +34171,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 171.45 197.358 0)
 			(effects
 				(font
@@ -34181,7 +34181,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 171.45 198.882 0)
 			(effects
 				(font
@@ -34200,7 +34200,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 173.99 187.96 0)
 			(effects
 				(font
@@ -34209,7 +34209,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 173.99 187.96 0)
 			(effects
 				(font
@@ -34404,7 +34404,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 69.85 223.52 90)
 			(effects
 				(font
@@ -34432,7 +34432,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 72.39 223.52 0)
 			(effects
 				(font
@@ -34441,7 +34441,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 69.85 231.394 0)
 			(effects
 				(font
@@ -34451,7 +34451,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 69.85 232.918 0)
 			(effects
 				(font
@@ -34461,7 +34461,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 69.85 234.442 0)
 			(effects
 				(font
@@ -34480,7 +34480,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 72.39 223.52 0)
 			(effects
 				(font
@@ -34489,7 +34489,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 72.39 223.52 0)
 			(effects
 				(font
@@ -34635,7 +34635,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 113.03 0)
 			(effects
 				(font
@@ -34644,7 +34644,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 115.57 0)
 			(effects
 				(font
@@ -34654,7 +34654,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 115.57 0)
 			(effects
 				(font
@@ -34664,7 +34664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 115.57 0)
 			(effects
 				(font
@@ -34682,7 +34682,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 113.03 0)
 			(effects
 				(font
@@ -34691,7 +34691,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 113.03 0)
 			(effects
 				(font
@@ -34770,7 +34770,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 82.55 0)
 			(effects
 				(font
@@ -34779,7 +34779,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 85.09 0)
 			(effects
 				(font
@@ -34789,7 +34789,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 85.09 0)
 			(effects
 				(font
@@ -34799,7 +34799,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 85.09 0)
 			(effects
 				(font
@@ -34817,7 +34817,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 82.55 0)
 			(effects
 				(font
@@ -34826,7 +34826,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 82.55 0)
 			(effects
 				(font
@@ -35581,7 +35581,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 168.91 0)
 			(effects
 				(font
@@ -35590,7 +35590,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 171.45 0)
 			(effects
 				(font
@@ -35600,7 +35600,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 171.45 0)
 			(effects
 				(font
@@ -35610,7 +35610,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 171.45 0)
 			(effects
 				(font
@@ -35628,7 +35628,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 168.91 0)
 			(effects
 				(font
@@ -35637,7 +35637,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 168.91 0)
 			(effects
 				(font
@@ -35689,7 +35689,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 212.09 128.27 90)
 			(effects
 				(font
@@ -35717,7 +35717,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 214.63 128.27 0)
 			(effects
 				(font
@@ -35726,7 +35726,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 212.09 136.144 0)
 			(effects
 				(font
@@ -35736,7 +35736,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 212.09 137.668 0)
 			(effects
 				(font
@@ -35746,7 +35746,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 212.09 139.192 0)
 			(effects
 				(font
@@ -35765,7 +35765,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 214.63 128.27 0)
 			(effects
 				(font
@@ -35774,7 +35774,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 214.63 128.27 0)
 			(effects
 				(font
@@ -36113,7 +36113,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 120.65 0)
 			(effects
 				(font
@@ -36122,7 +36122,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 123.19 0)
 			(effects
 				(font
@@ -36132,7 +36132,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 123.19 0)
 			(effects
 				(font
@@ -36142,7 +36142,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 123.19 0)
 			(effects
 				(font
@@ -36160,7 +36160,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 120.65 0)
 			(effects
 				(font
@@ -36169,7 +36169,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 120.65 0)
 			(effects
 				(font
@@ -36248,7 +36248,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 97.79 0)
 			(effects
 				(font
@@ -36257,7 +36257,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 100.33 0)
 			(effects
 				(font
@@ -36267,7 +36267,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 100.33 0)
 			(effects
 				(font
@@ -36277,7 +36277,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 100.33 0)
 			(effects
 				(font
@@ -36295,7 +36295,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 97.79 0)
 			(effects
 				(font
@@ -36304,7 +36304,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 97.79 0)
 			(effects
 				(font
@@ -36464,7 +36464,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 148.59 0)
 			(effects
 				(font
@@ -36473,7 +36473,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 151.13 0)
 			(effects
 				(font
@@ -36483,7 +36483,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 151.13 0)
 			(effects
 				(font
@@ -36493,7 +36493,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 151.13 0)
 			(effects
 				(font
@@ -36511,7 +36511,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 148.59 0)
 			(effects
 				(font
@@ -36520,7 +36520,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 148.59 0)
 			(effects
 				(font
@@ -37129,7 +37129,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 585.47 76.2 0)
 			(effects
 				(font
@@ -37157,7 +37157,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 589.28 76.2 0)
 			(effects
 				(font
@@ -37166,7 +37166,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 597.154 78.74 0)
 			(effects
 				(font
@@ -37176,7 +37176,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 598.678 78.74 0)
 			(effects
 				(font
@@ -37186,7 +37186,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 600.202 78.74 0)
 			(effects
 				(font
@@ -37547,7 +37547,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "4k7, 1%, 1/10W, 0603"
 			(at 120.65 96.52 0)
 			(effects
 				(font
@@ -37556,7 +37556,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "4k7, 1%, 1/10W, 0603"
 			(at 118.11 104.394 0)
 			(effects
 				(font
@@ -37566,7 +37566,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 118.11 105.918 0)
 			(effects
 				(font
@@ -37576,7 +37576,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF4701T5E"
 			(at 118.11 107.442 0)
 			(effects
 				(font
@@ -37595,7 +37595,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 120.65 96.52 0)
 			(effects
 				(font
@@ -37604,7 +37604,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 120.65 96.52 0)
 			(effects
 				(font
@@ -37941,7 +37941,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 152.4 364.49 90)
 			(effects
 				(font
@@ -37969,7 +37969,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 152.4 361.95 0)
 			(effects
 				(font
@@ -37978,7 +37978,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 160.274 364.49 0)
 			(effects
 				(font
@@ -37988,7 +37988,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 161.798 364.49 0)
 			(effects
 				(font
@@ -37998,7 +37998,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 163.322 364.49 0)
 			(effects
 				(font
@@ -38016,7 +38016,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 152.4 361.95 0)
 			(effects
 				(font
@@ -38025,7 +38025,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 152.4 361.95 0)
 			(effects
 				(font
@@ -38104,7 +38104,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 153.67 0)
 			(effects
 				(font
@@ -38113,7 +38113,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 156.21 0)
 			(effects
 				(font
@@ -38123,7 +38123,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 156.21 0)
 			(effects
 				(font
@@ -38133,7 +38133,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 156.21 0)
 			(effects
 				(font
@@ -38151,7 +38151,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 153.67 0)
 			(effects
 				(font
@@ -38160,7 +38160,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 153.67 0)
 			(effects
 				(font
@@ -38849,7 +38849,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 153.67 0)
 			(effects
 				(font
@@ -38858,7 +38858,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 156.21 0)
 			(effects
 				(font
@@ -38868,7 +38868,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 156.21 0)
 			(effects
 				(font
@@ -38878,7 +38878,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 156.21 0)
 			(effects
 				(font
@@ -38896,7 +38896,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 153.67 0)
 			(effects
 				(font
@@ -38905,7 +38905,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 153.67 0)
 			(effects
 				(font
@@ -38957,7 +38957,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 129.54 294.64 90)
 			(effects
 				(font
@@ -38985,7 +38985,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 132.08 294.64 0)
 			(effects
 				(font
@@ -38994,7 +38994,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 129.54 302.514 0)
 			(effects
 				(font
@@ -39004,7 +39004,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 129.54 304.038 0)
 			(effects
 				(font
@@ -39014,7 +39014,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 129.54 305.562 0)
 			(effects
 				(font
@@ -39033,7 +39033,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 132.08 294.64 0)
 			(effects
 				(font
@@ -39042,7 +39042,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 132.08 294.64 0)
 			(effects
 				(font
@@ -40547,7 +40547,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 129.54 482.6 0)
 			(effects
 				(font
@@ -40575,7 +40575,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 133.35 482.6 0)
 			(effects
 				(font
@@ -40584,7 +40584,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 141.224 485.14 0)
 			(effects
 				(font
@@ -40594,7 +40594,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 142.748 485.14 0)
 			(effects
 				(font
@@ -40604,7 +40604,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 144.272 485.14 0)
 			(effects
 				(font
@@ -40757,7 +40757,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 176.53 0)
 			(effects
 				(font
@@ -40766,7 +40766,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 179.07 0)
 			(effects
 				(font
@@ -40776,7 +40776,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 179.07 0)
 			(effects
 				(font
@@ -40786,7 +40786,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 179.07 0)
 			(effects
 				(font
@@ -40804,7 +40804,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 176.53 0)
 			(effects
 				(font
@@ -40813,7 +40813,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 176.53 0)
 			(effects
 				(font
@@ -41056,7 +41056,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 181.61 0)
 			(effects
 				(font
@@ -41065,7 +41065,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 184.15 0)
 			(effects
 				(font
@@ -41075,7 +41075,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 184.15 0)
 			(effects
 				(font
@@ -41085,7 +41085,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 184.15 0)
 			(effects
 				(font
@@ -41103,7 +41103,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 181.61 0)
 			(effects
 				(font
@@ -41112,7 +41112,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 181.61 0)
 			(effects
 				(font
@@ -41496,7 +41496,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 110.49 0)
 			(effects
 				(font
@@ -41505,7 +41505,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 113.03 0)
 			(effects
 				(font
@@ -41515,7 +41515,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 113.03 0)
 			(effects
 				(font
@@ -41525,7 +41525,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 113.03 0)
 			(effects
 				(font
@@ -41543,7 +41543,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 110.49 0)
 			(effects
 				(font
@@ -41552,7 +41552,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 110.49 0)
 			(effects
 				(font
@@ -42195,7 +42195,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 90.17 0)
 			(effects
 				(font
@@ -42204,7 +42204,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 92.71 0)
 			(effects
 				(font
@@ -42214,7 +42214,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 92.71 0)
 			(effects
 				(font
@@ -42224,7 +42224,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 92.71 0)
 			(effects
 				(font
@@ -42242,7 +42242,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 90.17 0)
 			(effects
 				(font
@@ -42251,7 +42251,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 90.17 0)
 			(effects
 				(font
@@ -42330,7 +42330,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 85.09 0)
 			(effects
 				(font
@@ -42339,7 +42339,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 87.63 0)
 			(effects
 				(font
@@ -42349,7 +42349,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 87.63 0)
 			(effects
 				(font
@@ -42359,7 +42359,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 87.63 0)
 			(effects
 				(font
@@ -42377,7 +42377,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 85.09 0)
 			(effects
 				(font
@@ -42386,7 +42386,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 85.09 0)
 			(effects
 				(font
@@ -42583,7 +42583,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 231.14 482.6 0)
 			(effects
 				(font
@@ -42611,7 +42611,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 234.95 482.6 0)
 			(effects
 				(font
@@ -42620,7 +42620,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 242.824 485.14 0)
 			(effects
 				(font
@@ -42630,7 +42630,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 244.348 485.14 0)
 			(effects
 				(font
@@ -42640,7 +42640,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 245.872 485.14 0)
 			(effects
 				(font
@@ -42816,7 +42816,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 173.99 0)
 			(effects
 				(font
@@ -42825,7 +42825,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 176.53 0)
 			(effects
 				(font
@@ -42835,7 +42835,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 176.53 0)
 			(effects
 				(font
@@ -42845,7 +42845,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 176.53 0)
 			(effects
 				(font
@@ -42863,7 +42863,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 173.99 0)
 			(effects
 				(font
@@ -42872,7 +42872,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 173.99 0)
 			(effects
 				(font
@@ -43031,7 +43031,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 105.41 0)
 			(effects
 				(font
@@ -43040,7 +43040,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 107.95 0)
 			(effects
 				(font
@@ -43050,7 +43050,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 107.95 0)
 			(effects
 				(font
@@ -43060,7 +43060,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 107.95 0)
 			(effects
 				(font
@@ -43078,7 +43078,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 105.41 0)
 			(effects
 				(font
@@ -43087,7 +43087,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 105.41 0)
 			(effects
 				(font
@@ -43321,7 +43321,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 186.69 0)
 			(effects
 				(font
@@ -43330,7 +43330,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 189.23 0)
 			(effects
 				(font
@@ -43340,7 +43340,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 189.23 0)
 			(effects
 				(font
@@ -43350,7 +43350,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 189.23 0)
 			(effects
 				(font
@@ -43368,7 +43368,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 186.69 0)
 			(effects
 				(font
@@ -43377,7 +43377,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 186.69 0)
 			(effects
 				(font
@@ -43534,7 +43534,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 107.95 0)
 			(effects
 				(font
@@ -43543,7 +43543,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 110.49 0)
 			(effects
 				(font
@@ -43553,7 +43553,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 110.49 0)
 			(effects
 				(font
@@ -43563,7 +43563,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 110.49 0)
 			(effects
 				(font
@@ -43581,7 +43581,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 107.95 0)
 			(effects
 				(font
@@ -43590,7 +43590,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 107.95 0)
 			(effects
 				(font
@@ -43894,7 +43894,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 87.63 0)
 			(effects
 				(font
@@ -43903,7 +43903,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 90.17 0)
 			(effects
 				(font
@@ -43913,7 +43913,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 90.17 0)
 			(effects
 				(font
@@ -43923,7 +43923,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 90.17 0)
 			(effects
 				(font
@@ -43941,7 +43941,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 87.63 0)
 			(effects
 				(font
@@ -43950,7 +43950,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 87.63 0)
 			(effects
 				(font
@@ -44029,7 +44029,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 110.49 0)
 			(effects
 				(font
@@ -44038,7 +44038,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 113.03 0)
 			(effects
 				(font
@@ -44048,7 +44048,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 113.03 0)
 			(effects
 				(font
@@ -44058,7 +44058,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 113.03 0)
 			(effects
 				(font
@@ -44076,7 +44076,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 110.49 0)
 			(effects
 				(font
@@ -44085,7 +44085,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 110.49 0)
 			(effects
 				(font
@@ -44466,7 +44466,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 68.58 294.64 90)
 			(effects
 				(font
@@ -44494,7 +44494,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 71.12 294.64 0)
 			(effects
 				(font
@@ -44503,7 +44503,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 68.58 302.514 0)
 			(effects
 				(font
@@ -44513,7 +44513,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 68.58 304.038 0)
 			(effects
 				(font
@@ -44523,7 +44523,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 68.58 305.562 0)
 			(effects
 				(font
@@ -44542,7 +44542,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 71.12 294.64 0)
 			(effects
 				(font
@@ -44551,7 +44551,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 71.12 294.64 0)
 			(effects
 				(font
@@ -45003,7 +45003,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 120.65 0)
 			(effects
 				(font
@@ -45012,7 +45012,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 123.19 0)
 			(effects
 				(font
@@ -45022,7 +45022,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 123.19 0)
 			(effects
 				(font
@@ -45032,7 +45032,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 123.19 0)
 			(effects
 				(font
@@ -45050,7 +45050,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 120.65 0)
 			(effects
 				(font
@@ -45059,7 +45059,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 120.65 0)
 			(effects
 				(font
@@ -45138,7 +45138,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 148.59 0)
 			(effects
 				(font
@@ -45147,7 +45147,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 151.13 0)
 			(effects
 				(font
@@ -45157,7 +45157,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 151.13 0)
 			(effects
 				(font
@@ -45167,7 +45167,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 151.13 0)
 			(effects
 				(font
@@ -45185,7 +45185,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 148.59 0)
 			(effects
 				(font
@@ -45194,7 +45194,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 148.59 0)
 			(effects
 				(font
@@ -45322,7 +45322,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 196.85 187.96 90)
 			(effects
 				(font
@@ -45350,7 +45350,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 199.39 187.96 0)
 			(effects
 				(font
@@ -45359,7 +45359,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 196.85 195.834 0)
 			(effects
 				(font
@@ -45369,7 +45369,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 196.85 197.358 0)
 			(effects
 				(font
@@ -45379,7 +45379,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 196.85 198.882 0)
 			(effects
 				(font
@@ -45398,7 +45398,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 199.39 187.96 0)
 			(effects
 				(font
@@ -45407,7 +45407,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 199.39 187.96 0)
 			(effects
 				(font
@@ -45769,7 +45769,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 146.05 0)
 			(effects
 				(font
@@ -45778,7 +45778,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 148.59 0)
 			(effects
 				(font
@@ -45788,7 +45788,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 148.59 0)
 			(effects
 				(font
@@ -45798,7 +45798,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 148.59 0)
 			(effects
 				(font
@@ -45816,7 +45816,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 146.05 0)
 			(effects
 				(font
@@ -45825,7 +45825,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 146.05 0)
 			(effects
 				(font
@@ -46619,7 +46619,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 95.25 187.96 90)
 			(effects
 				(font
@@ -46647,7 +46647,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 97.79 187.96 0)
 			(effects
 				(font
@@ -46656,7 +46656,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 95.25 195.834 0)
 			(effects
 				(font
@@ -46666,7 +46666,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 95.25 197.358 0)
 			(effects
 				(font
@@ -46676,7 +46676,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 95.25 198.882 0)
 			(effects
 				(font
@@ -46695,7 +46695,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 97.79 187.96 0)
 			(effects
 				(font
@@ -46704,7 +46704,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 97.79 187.96 0)
 			(effects
 				(font
@@ -46849,7 +46849,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 158.75 0)
 			(effects
 				(font
@@ -46858,7 +46858,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 161.29 0)
 			(effects
 				(font
@@ -46868,7 +46868,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 161.29 0)
 			(effects
 				(font
@@ -46878,7 +46878,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 161.29 0)
 			(effects
 				(font
@@ -46896,7 +46896,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 158.75 0)
 			(effects
 				(font
@@ -46905,7 +46905,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 158.75 0)
 			(effects
 				(font
@@ -47489,7 +47489,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 120.65 224.79 90)
 			(effects
 				(font
@@ -47517,7 +47517,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 123.19 224.79 0)
 			(effects
 				(font
@@ -47526,7 +47526,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 120.65 232.664 0)
 			(effects
 				(font
@@ -47536,7 +47536,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 120.65 234.188 0)
 			(effects
 				(font
@@ -47546,7 +47546,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 120.65 235.712 0)
 			(effects
 				(font
@@ -47565,7 +47565,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 123.19 224.79 0)
 			(effects
 				(font
@@ -47574,7 +47574,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 123.19 224.79 0)
 			(effects
 				(font
@@ -47858,7 +47858,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 71.12 187.96 90)
 			(effects
 				(font
@@ -47886,7 +47886,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 73.66 187.96 0)
 			(effects
 				(font
@@ -47895,7 +47895,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 71.12 195.834 0)
 			(effects
 				(font
@@ -47905,7 +47905,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 71.12 197.358 0)
 			(effects
 				(font
@@ -47915,7 +47915,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 71.12 198.882 0)
 			(effects
 				(font
@@ -47934,7 +47934,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 73.66 187.96 0)
 			(effects
 				(font
@@ -47943,7 +47943,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 73.66 187.96 0)
 			(effects
 				(font
@@ -48307,7 +48307,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 123.19 0)
 			(effects
 				(font
@@ -48316,7 +48316,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 125.73 0)
 			(effects
 				(font
@@ -48326,7 +48326,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 125.73 0)
 			(effects
 				(font
@@ -48336,7 +48336,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 125.73 0)
 			(effects
 				(font
@@ -48354,7 +48354,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 123.19 0)
 			(effects
 				(font
@@ -48363,7 +48363,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 123.19 0)
 			(effects
 				(font
@@ -48752,7 +48752,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 163.83 0)
 			(effects
 				(font
@@ -48761,7 +48761,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 166.37 0)
 			(effects
 				(font
@@ -48771,7 +48771,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 166.37 0)
 			(effects
 				(font
@@ -48781,7 +48781,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 166.37 0)
 			(effects
 				(font
@@ -48799,7 +48799,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 163.83 0)
 			(effects
 				(font
@@ -48808,7 +48808,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 163.83 0)
 			(effects
 				(font
@@ -49130,7 +49130,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 123.19 0)
 			(effects
 				(font
@@ -49139,7 +49139,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 125.73 0)
 			(effects
 				(font
@@ -49149,7 +49149,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 125.73 0)
 			(effects
 				(font
@@ -49159,7 +49159,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 125.73 0)
 			(effects
 				(font
@@ -49177,7 +49177,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 123.19 0)
 			(effects
 				(font
@@ -49186,7 +49186,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 123.19 0)
 			(effects
 				(font
@@ -49353,7 +49353,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 118.11 0)
 			(effects
 				(font
@@ -49362,7 +49362,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 120.65 0)
 			(effects
 				(font
@@ -49372,7 +49372,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 120.65 0)
 			(effects
 				(font
@@ -49382,7 +49382,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 120.65 0)
 			(effects
 				(font
@@ -49400,7 +49400,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 118.11 0)
 			(effects
 				(font
@@ -49409,7 +49409,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 118.11 0)
 			(effects
 				(font
@@ -49643,7 +49643,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 113.03 0)
 			(effects
 				(font
@@ -49652,7 +49652,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 115.57 0)
 			(effects
 				(font
@@ -49662,7 +49662,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 115.57 0)
 			(effects
 				(font
@@ -49672,7 +49672,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 115.57 0)
 			(effects
 				(font
@@ -49690,7 +49690,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 113.03 0)
 			(effects
 				(font
@@ -49699,7 +49699,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 113.03 0)
 			(effects
 				(font
@@ -50069,7 +50069,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 90.17 0)
 			(effects
 				(font
@@ -50078,7 +50078,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 92.71 0)
 			(effects
 				(font
@@ -50088,7 +50088,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 92.71 0)
 			(effects
 				(font
@@ -50098,7 +50098,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 92.71 0)
 			(effects
 				(font
@@ -50116,7 +50116,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 90.17 0)
 			(effects
 				(font
@@ -50125,7 +50125,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 90.17 0)
 			(effects
 				(font
@@ -50204,7 +50204,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 92.71 0)
 			(effects
 				(font
@@ -50213,7 +50213,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 95.25 0)
 			(effects
 				(font
@@ -50223,7 +50223,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 95.25 0)
 			(effects
 				(font
@@ -50233,7 +50233,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 95.25 0)
 			(effects
 				(font
@@ -50251,7 +50251,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 92.71 0)
 			(effects
 				(font
@@ -50260,7 +50260,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 92.71 0)
 			(effects
 				(font
@@ -50339,7 +50339,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 118.11 0)
 			(effects
 				(font
@@ -50348,7 +50348,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 120.65 0)
 			(effects
 				(font
@@ -50358,7 +50358,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 120.65 0)
 			(effects
 				(font
@@ -50368,7 +50368,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 120.65 0)
 			(effects
 				(font
@@ -50386,7 +50386,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 118.11 0)
 			(effects
 				(font
@@ -50395,7 +50395,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 118.11 0)
 			(effects
 				(font
@@ -51410,7 +51410,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 152.4 382.27 90)
 			(effects
 				(font
@@ -51438,7 +51438,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 152.4 379.73 0)
 			(effects
 				(font
@@ -51447,7 +51447,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 160.274 382.27 0)
 			(effects
 				(font
@@ -51457,7 +51457,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 161.798 382.27 0)
 			(effects
 				(font
@@ -51467,7 +51467,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 163.322 382.27 0)
 			(effects
 				(font
@@ -51485,7 +51485,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 152.4 379.73 0)
 			(effects
 				(font
@@ -51494,7 +51494,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 152.4 379.73 0)
 			(effects
 				(font
@@ -52465,7 +52465,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 105.41 259.08 90)
 			(effects
 				(font
@@ -52493,7 +52493,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 107.95 259.08 0)
 			(effects
 				(font
@@ -52502,7 +52502,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 105.41 266.954 0)
 			(effects
 				(font
@@ -52512,7 +52512,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 105.41 268.478 0)
 			(effects
 				(font
@@ -52522,7 +52522,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 105.41 270.002 0)
 			(effects
 				(font
@@ -52541,7 +52541,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 107.95 259.08 0)
 			(effects
 				(font
@@ -52550,7 +52550,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 107.95 259.08 0)
 			(effects
 				(font
@@ -52629,7 +52629,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 151.13 0)
 			(effects
 				(font
@@ -52638,7 +52638,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 153.67 0)
 			(effects
 				(font
@@ -52648,7 +52648,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 153.67 0)
 			(effects
 				(font
@@ -52658,7 +52658,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 153.67 0)
 			(effects
 				(font
@@ -52676,7 +52676,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 151.13 0)
 			(effects
 				(font
@@ -52685,7 +52685,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 151.13 0)
 			(effects
 				(font
@@ -52764,7 +52764,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 85.09 0)
 			(effects
 				(font
@@ -52773,7 +52773,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 87.63 0)
 			(effects
 				(font
@@ -52783,7 +52783,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 87.63 0)
 			(effects
 				(font
@@ -52793,7 +52793,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 87.63 0)
 			(effects
 				(font
@@ -52811,7 +52811,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 85.09 0)
 			(effects
 				(font
@@ -52820,7 +52820,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 85.09 0)
 			(effects
 				(font
@@ -52937,7 +52937,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 491.49 139.7 0)
 			(effects
 				(font
@@ -52965,7 +52965,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 495.3 139.7 0)
 			(effects
 				(font
@@ -52974,7 +52974,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 503.174 142.24 0)
 			(effects
 				(font
@@ -52984,7 +52984,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 504.698 142.24 0)
 			(effects
 				(font
@@ -52994,7 +52994,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 506.222 142.24 0)
 			(effects
 				(font
@@ -53745,7 +53745,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 82.55 482.6 0)
 			(effects
 				(font
@@ -53773,7 +53773,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 86.36 482.6 0)
 			(effects
 				(font
@@ -53782,7 +53782,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 94.234 485.14 0)
 			(effects
 				(font
@@ -53792,7 +53792,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 95.758 485.14 0)
 			(effects
 				(font
@@ -53802,7 +53802,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 97.282 485.14 0)
 			(effects
 				(font
@@ -53928,7 +53928,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 491.49 76.2 0)
 			(effects
 				(font
@@ -53956,7 +53956,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 495.3 76.2 0)
 			(effects
 				(font
@@ -53965,7 +53965,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 503.174 78.74 0)
 			(effects
 				(font
@@ -53975,7 +53975,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 504.698 78.74 0)
 			(effects
 				(font
@@ -53985,7 +53985,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 506.222 78.74 0)
 			(effects
 				(font
@@ -54044,7 +54044,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 585.47 139.7 0)
 			(effects
 				(font
@@ -54072,7 +54072,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 589.28 139.7 0)
 			(effects
 				(font
@@ -54081,7 +54081,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 597.154 142.24 0)
 			(effects
 				(font
@@ -54091,7 +54091,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 598.678 142.24 0)
 			(effects
 				(font
@@ -54101,7 +54101,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 600.202 142.24 0)
 			(effects
 				(font
@@ -54229,7 +54229,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k_0402"
+		(property "Value" "1k"
 			(at 322.58 45.72 90)
 			(effects
 				(font
@@ -54257,7 +54257,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1k, 1%, 1/16W, 0603"
+		(property "Description" "1k, 1%, 1/10W, 0603"
 			(at 325.12 45.72 0)
 			(effects
 				(font
@@ -54266,7 +54266,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "1k, 1%, 1/10W, 0402"
+		(property "Specifications" "1k, 1%, 1/10W, 0603"
 			(at 322.58 53.594 0)
 			(effects
 				(font
@@ -54276,7 +54276,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 322.58 55.118 0)
 			(effects
 				(font
@@ -54286,7 +54286,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE071KL"
+		(property "Part Number" "0603WAF1001T5E"
 			(at 322.58 56.642 0)
 			(effects
 				(font
@@ -54305,7 +54305,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 325.12 45.72 0)
 			(effects
 				(font
@@ -54314,7 +54314,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE071KL"
+		(property "Part Number 2" ""
 			(at 325.12 45.72 0)
 			(effects
 				(font
@@ -54471,7 +54471,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 130.81 259.08 90)
 			(effects
 				(font
@@ -54499,7 +54499,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 133.35 259.08 0)
 			(effects
 				(font
@@ -54508,7 +54508,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 130.81 266.954 0)
 			(effects
 				(font
@@ -54518,7 +54518,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 130.81 268.478 0)
 			(effects
 				(font
@@ -54528,7 +54528,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 130.81 270.002 0)
 			(effects
 				(font
@@ -54547,7 +54547,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 133.35 259.08 0)
 			(effects
 				(font
@@ -54556,7 +54556,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 133.35 259.08 0)
 			(effects
 				(font
@@ -54684,7 +54684,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 158.75 259.08 90)
 			(effects
 				(font
@@ -54712,7 +54712,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 161.29 259.08 0)
 			(effects
 				(font
@@ -54721,7 +54721,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 158.75 266.954 0)
 			(effects
 				(font
@@ -54731,7 +54731,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 158.75 268.478 0)
 			(effects
 				(font
@@ -54741,7 +54741,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 158.75 270.002 0)
 			(effects
 				(font
@@ -54760,7 +54760,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 161.29 259.08 0)
 			(effects
 				(font
@@ -54769,7 +54769,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 161.29 259.08 0)
 			(effects
 				(font
@@ -55217,7 +55217,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 46.99 294.64 90)
 			(effects
 				(font
@@ -55245,7 +55245,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 49.53 294.64 0)
 			(effects
 				(font
@@ -55254,7 +55254,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 46.99 302.514 0)
 			(effects
 				(font
@@ -55264,7 +55264,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 46.99 304.038 0)
 			(effects
 				(font
@@ -55274,7 +55274,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 46.99 305.562 0)
 			(effects
 				(font
@@ -55293,7 +55293,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 49.53 294.64 0)
 			(effects
 				(font
@@ -55302,7 +55302,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 49.53 294.64 0)
 			(effects
 				(font
@@ -55381,7 +55381,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 107.95 0)
 			(effects
 				(font
@@ -55390,7 +55390,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 110.49 0)
 			(effects
 				(font
@@ -55400,7 +55400,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 110.49 0)
 			(effects
 				(font
@@ -55410,7 +55410,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 110.49 0)
 			(effects
 				(font
@@ -55428,7 +55428,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 107.95 0)
 			(effects
 				(font
@@ -55437,7 +55437,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 107.95 0)
 			(effects
 				(font
@@ -55710,7 +55710,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 146.05 187.96 90)
 			(effects
 				(font
@@ -55738,7 +55738,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 148.59 187.96 0)
 			(effects
 				(font
@@ -55747,7 +55747,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 146.05 195.834 0)
 			(effects
 				(font
@@ -55757,7 +55757,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 146.05 197.358 0)
 			(effects
 				(font
@@ -55767,7 +55767,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 146.05 198.882 0)
 			(effects
 				(font
@@ -55786,7 +55786,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 148.59 187.96 0)
 			(effects
 				(font
@@ -55795,7 +55795,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 148.59 187.96 0)
 			(effects
 				(font
@@ -56172,7 +56172,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 95.25 0)
 			(effects
 				(font
@@ -56181,7 +56181,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 97.79 0)
 			(effects
 				(font
@@ -56191,7 +56191,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 97.79 0)
 			(effects
 				(font
@@ -56201,7 +56201,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 97.79 0)
 			(effects
 				(font
@@ -56219,7 +56219,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 95.25 0)
 			(effects
 				(font
@@ -56228,7 +56228,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 95.25 0)
 			(effects
 				(font
@@ -56374,7 +56374,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 115.57 0)
 			(effects
 				(font
@@ -56383,7 +56383,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 118.11 0)
 			(effects
 				(font
@@ -56393,7 +56393,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 118.11 0)
 			(effects
 				(font
@@ -56403,7 +56403,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 118.11 0)
 			(effects
 				(font
@@ -56421,7 +56421,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 115.57 0)
 			(effects
 				(font
@@ -56430,7 +56430,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 115.57 0)
 			(effects
 				(font
@@ -56587,7 +56587,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 184.15 0)
 			(effects
 				(font
@@ -56596,7 +56596,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 186.69 0)
 			(effects
 				(font
@@ -56606,7 +56606,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 186.69 0)
 			(effects
 				(font
@@ -56616,7 +56616,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 186.69 0)
 			(effects
 				(font
@@ -56634,7 +56634,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 184.15 0)
 			(effects
 				(font
@@ -56643,7 +56643,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 184.15 0)
 			(effects
 				(font
@@ -57627,7 +57627,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 152.4 416.56 90)
 			(effects
 				(font
@@ -57655,7 +57655,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 152.4 414.02 0)
 			(effects
 				(font
@@ -57664,7 +57664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 160.274 416.56 0)
 			(effects
 				(font
@@ -57674,7 +57674,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 161.798 416.56 0)
 			(effects
 				(font
@@ -57684,7 +57684,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 163.322 416.56 0)
 			(effects
 				(font
@@ -57702,7 +57702,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 152.4 414.02 0)
 			(effects
 				(font
@@ -57711,7 +57711,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 152.4 414.02 0)
 			(effects
 				(font
@@ -58776,7 +58776,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 100.33 0)
 			(effects
 				(font
@@ -58785,7 +58785,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 102.87 0)
 			(effects
 				(font
@@ -58795,7 +58795,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 102.87 0)
 			(effects
 				(font
@@ -58805,7 +58805,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 102.87 0)
 			(effects
 				(font
@@ -58823,7 +58823,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 100.33 0)
 			(effects
 				(font
@@ -58832,7 +58832,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 100.33 0)
 			(effects
 				(font
@@ -58884,7 +58884,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 80.01 259.08 90)
 			(effects
 				(font
@@ -58912,7 +58912,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 82.55 259.08 0)
 			(effects
 				(font
@@ -58921,7 +58921,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 80.01 266.954 0)
 			(effects
 				(font
@@ -58931,7 +58931,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 80.01 268.478 0)
 			(effects
 				(font
@@ -58941,7 +58941,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 80.01 270.002 0)
 			(effects
 				(font
@@ -58960,7 +58960,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 82.55 259.08 0)
 			(effects
 				(font
@@ -58969,7 +58969,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 82.55 259.08 0)
 			(effects
 				(font
@@ -59191,7 +59191,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF_0603_16V"
+		(property "Value" "100nF"
 			(at 231.14 78.74 0)
 			(effects
 				(font
@@ -59219,7 +59219,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Description" "100nF, 50V, 10%, X7R, 1206"
 			(at 234.95 78.74 0)
 			(effects
 				(font
@@ -59228,7 +59228,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "0.1uF, Min. 16V 10%, X7R or X5R or similar"
+		(property "Specifications" "100nF, 50V, 10%, X7R, 1206"
 			(at 242.824 81.28 0)
 			(effects
 				(font
@@ -59238,7 +59238,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "AVX Corporation"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 244.348 81.28 0)
 			(effects
 				(font
@@ -59248,7 +59248,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603YC104KAT2A"
+		(property "Part Number" "CL31B104KBCNNNC"
 			(at 245.872 81.28 0)
 			(effects
 				(font
@@ -59336,7 +59336,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 524.51 146.05 0)
 			(effects
 				(font
@@ -59345,7 +59345,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 532.384 148.59 0)
 			(effects
 				(font
@@ -59355,7 +59355,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 533.908 148.59 0)
 			(effects
 				(font
@@ -59365,7 +59365,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 535.432 148.59 0)
 			(effects
 				(font
@@ -59383,7 +59383,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 524.51 146.05 0)
 			(effects
 				(font
@@ -59392,7 +59392,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 524.51 146.05 0)
 			(effects
 				(font
@@ -59709,7 +59709,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 152.4 434.34 90)
 			(effects
 				(font
@@ -59737,7 +59737,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 152.4 431.8 0)
 			(effects
 				(font
@@ -59746,7 +59746,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 160.274 434.34 0)
 			(effects
 				(font
@@ -59756,7 +59756,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 161.798 434.34 0)
 			(effects
 				(font
@@ -59766,7 +59766,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 163.322 434.34 0)
 			(effects
 				(font
@@ -59784,7 +59784,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 152.4 431.8 0)
 			(effects
 				(font
@@ -59793,7 +59793,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 152.4 431.8 0)
 			(effects
 				(font
@@ -60307,7 +60307,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "47R, 1%, 1/10W, 0603"
 			(at 618.49 92.71 0)
 			(effects
 				(font
@@ -60316,7 +60316,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "47R, 1%, 1/10W, 0603"
 			(at 626.364 95.25 0)
 			(effects
 				(font
@@ -60326,7 +60326,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 627.888 95.25 0)
 			(effects
 				(font
@@ -60336,7 +60336,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF470JT5E"
 			(at 629.412 95.25 0)
 			(effects
 				(font
@@ -60354,7 +60354,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 618.49 92.71 0)
 			(effects
 				(font
@@ -60363,7 +60363,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 618.49 92.71 0)
 			(effects
 				(font
@@ -60557,7 +60557,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0402"
+		(property "Value" "10k"
 			(at 48.26 223.52 90)
 			(effects
 				(font
@@ -60585,7 +60585,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10k, 1%, 1/16W, 0603"
+		(property "Description" "10k, 1%, 1/10W, 0603"
 			(at 50.8 223.52 0)
 			(effects
 				(font
@@ -60594,7 +60594,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "10k, 1%, 1/10W, 0402"
+		(property "Specifications" "10k, 1%, 1/10W, 0603"
 			(at 48.26 231.394 0)
 			(effects
 				(font
@@ -60604,7 +60604,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 48.26 232.918 0)
 			(effects
 				(font
@@ -60614,7 +60614,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "RT0402FRE0710KL"
+		(property "Part Number" "0603WAF1002T5E"
 			(at 48.26 234.442 0)
 			(effects
 				(font
@@ -60633,7 +60633,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer 2" "Yageo"
+		(property "Manufacturer 2" ""
 			(at 50.8 223.52 0)
 			(effects
 				(font
@@ -60642,7 +60642,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number 2" "RT0402DRE0710KL"
+		(property "Part Number 2" ""
 			(at 50.8 223.52 0)
 			(effects
 				(font
