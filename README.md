@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/images/renders/WEASEL_hero.png" alt="WEASEL synthesiser: black stacked-panel case with orange knobs and buttons, slide pots, toggle switches and patch sockets" width="100%">
+  <img src="assets/images/P1155505.jpg" alt="WEASEL synthesiser: black stacked-panel case with orange knobs and buttons, slide pots, toggle switches and patch sockets" width="100%">
 </p>
 
 # WEASEL
