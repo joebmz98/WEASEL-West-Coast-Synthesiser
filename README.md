@@ -5,7 +5,7 @@
 # WEASEL
 ### Buchla Music Easel inspired digital west coast synthesiser
 
-**firmware 1.2** | **hardware 1.0**
+**firmware 1.2.4** | **hardware 1.0**
 
 Designed by **[.axs instruments](https://github.com/axsinstruments)**
 
