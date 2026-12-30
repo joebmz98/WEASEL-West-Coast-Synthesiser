@@ -9344,6 +9344,12 @@
 		(uuid "643000ec-8665-4f94-a645-3f31de324b5c")
 	)
 	(junction
+		(at 81.28 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "648c520f-7684-4633-b003-33756eecda6a")
+	)
+	(junction
 		(at 529.59 153.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9396,6 +9402,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6adb43ca-fc60-4ac0-a5fe-1c1aba659949")
+	)
+	(junction
+		(at 529.59 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6bf6f7f7-1b8a-47a6-bea0-2a15a777952e")
 	)
 	(junction
 		(at 325.12 180.34)
@@ -9578,6 +9590,12 @@
 		(uuid "915fccd9-ca56-42a5-a2cb-fbe785a729e3")
 	)
 	(junction
+		(at 529.59 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94d1bf53-9142-467f-9b5d-2933053daa03")
+	)
+	(junction
 		(at 594.36 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9726,6 +9744,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a9662498-ef2b-4e1d-abd8-44f9df3f862e")
+	)
+	(junction
+		(at 76.2 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b04f98d5-db59-4169-9a3f-b8a06610189c")
 	)
 	(junction
 		(at 49.53 289.56)
@@ -10199,28 +10223,6 @@
 			(type default)
 		)
 		(uuid "7b865744-c6ef-4a4c-ac60-6047dbfc23f0")
-	)
-	(wire
-		(pts
-			(xy 529.59 158.75) (xy 529.59 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "912a7026-b6ef-4408-b0e3-cde656ddf717")
-	)
-	(junction
-		(at 529.59 158.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6bf6f7f7-1b8a-47a6-bea0-2a15a777952e")
-	)
-	(junction
-		(at 529.59 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "94d1bf53-9142-467f-9b5d-2933053daa03")
 	)
 	(wire
 		(pts
@@ -12774,6 +12776,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 146.05) (xy 81.28 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "540c0dbb-85f9-40c7-92c0-f4fffbabfdf5")
+	)
+	(wire
+		(pts
 			(xy 132.08 383.54) (xy 132.08 382.27)
 		)
 		(stroke
@@ -14651,6 +14663,16 @@
 			(type default)
 		)
 		(uuid "911dcf36-2fa6-4b1e-b99e-6c5d5a976e60")
+	)
+	(wire
+		(pts
+			(xy 529.59 158.75) (xy 529.59 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "912a7026-b6ef-4408-b0e3-cde656ddf717")
 	)
 	(wire
 		(pts
