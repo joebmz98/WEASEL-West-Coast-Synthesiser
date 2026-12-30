@@ -92,10 +92,10 @@ bolts together with M3 screws and standoffs.
 | **Buttons** | 15 x 6x6 mm tactile switches, 15 mm tall so they reach through the front panel |
 | **Toggles** | 5 x MTS-102 mini toggles (sequencer step on/off) |
 | **Button inputs** | 4x 74HC165 shift registers (32-bit chain): 3 for panel buttons, 1 for the patch bay destinations |
-| **LEDs** | 52 x 3 mm through-hole LEDs, driven by 4x AW9523B (I2C 0x58-0x5B) in constant-current mode |
+| **LEDs** | 51 x 3 mm through-hole LEDs, driven by 4x AW9523B (I2C 0x58-0x5B) in constant-current mode |
 | **Patch bay** | 19 x PJ398SM-style vertical mono jacks (tip / tip-normal / sleeve) |
 | **Audio out** | 3.5 mm stereo jack |
-| **MIDI in** | 3.5 mm TRS (Type A), 6N137 optocoupler |
+| **MIDI in** | 3.5 mm TRS (Type A), 6N138 optocoupler |
 | **Power** | DC barrel jack, centre positive. AP63205 5 V buck regulator with reverse-polarity protection (P-FET), SMBJ24A TVS and a resettable fuse, so a wrong or centre-negative plug won't damage the Seed. Use 9-12 V DC (24 V absolute max) |
 | **Keys connector** | J23 / J24: 2x5 2.54 mm right-angle pin headers carrying 3.3 V, GND, I2C (SCL / SDA) and IRQ |
 
