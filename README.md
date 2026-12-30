@@ -89,7 +89,7 @@ bolts together with M3 screws and standoffs.
 | --- | --- |
 | **Microcontroller** | Electro-Smith Daisy Seed (STM32H750) |
 | **Potentiometers** | 22 Bourns PTA2043 slide faders + 6 RV09 9 mm rotary pots, read by 2x CD74HC4067 16-channel multiplexers |
-| **Buttons** | 15 x 6x6 mm tactile switches, 13 mm tall so they reach through the front panel |
+| **Buttons** | 15 x 6x6 mm tactile switches, 15 mm tall so they reach through the front panel |
 | **Toggles** | 5 x MTS-102 mini toggles (sequencer step on/off) |
 | **Button inputs** | 4x 74HC165 shift registers (32-bit chain): 3 for panel buttons, 1 for the patch bay destinations |
 | **LEDs** | 52 x 3 mm through-hole LEDs, driven by 4x AW9523B (I2C 0x58-0x5B) in constant-current mode |
