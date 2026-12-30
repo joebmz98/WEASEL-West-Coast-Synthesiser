@@ -1,7 +1,7 @@
 ** Drc report for WEASEL_MainBoard.kicad_pcb **
-** Created on 2026-11-25T10:47:03+0000 **
+** Created on 2026-12-30T12:15:44+0000 **
 
-** Found 9 DRC violations **
+** Found 12 DRC violations **
 [items_not_allowed]: Items not allowed (keepout area)
     Rule: keepout area; error
     @(148.6600 mm, 202.2400 mm): Track [Net-(D26-A)] on F.Cu, length 18.0000 mm
@@ -31,6 +31,18 @@
     Rule: board setup constraints courtyard; error
     @(69.1600 mm, 62.9400 mm): Footprint R27
     @(65.7700 mm, 32.4400 mm): Footprint A1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(19.0600 mm, 28.9400 mm): Zone [AGND] on F.Cu, priority 2
+    @(96.5600 mm, 68.4150 mm): Pad 2 [AGND] of C43 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(19.0600 mm, 28.9400 mm): Zone [AGND] on F.Cu, priority 2
+    @(134.0627 mm, 196.7400 mm): PTH pad S [AGND] of J9
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(19.0600 mm, 28.9400 mm): Zone [AGND] on F.Cu, priority 2
+    @(61.8100 mm, 136.4900 mm): Pad 2 [AGND] of R84 on F.Cu
 
 ** Found 0 unconnected pads **
 
