@@ -25,10 +25,10 @@ class Leds
 
   // LED current (LED mode only, WEASEL_LED_SINK_WIRING 1). The AW9523 sinks a
   // regulated current in LED mode, so brightness is set here (as long as it stays
-  // below what the 47R series resistors allow). Full scale per pin, by ISEL:
+  // below what the series resistors allow: 330R, or 47R on earlier boards). Full scale per pin, by ISEL:
   //   0 = 37 mA, 1 = 27.75 mA, 2 = 18.5 mA, 3 = 9.25 mA
   // Pin current = full scale * brightness / 256. ISEL 2 makes 100 % roughly the
-  // resistor-limited current, so WEASEL_LED_BRIGHTNESS_PERCENT reads naturally.
+  // resistor-limited current with 47R; with 330R the limit is roughly 4 mA (~20-25 %).
   static const uint8_t kLedCurrentRange = 2;
   static_assert(WEASEL_LED_BRIGHTNESS_PERCENT >= 0 && WEASEL_LED_BRIGHTNESS_PERCENT <= 100,
                 "WEASEL_LED_BRIGHTNESS_PERCENT must be 0-100");
@@ -87,7 +87,7 @@ class Leds
   // Power-up "vactrol bloom", 2 s: each LED of `list` pings once at a random moment in
   // the first 1.2 s - a 30 ms rise, then a slow exponential decay like a vactrol / LPG
   // pluck - at the panel brightness, and all are off again at 2 s. Every LED lights,
-  // so one that never does is a hardware fault (LED, its 47R, a joint). The random
+  // so one that never does is a hardware fault (LED, its resistor, a joint). The random
   // timing is a fixed sequence (seed 7), the same at every power-up.
   WEASEL_NOINLINE void bloom(const LedLocation* list, int count, void (*idle)())
   {

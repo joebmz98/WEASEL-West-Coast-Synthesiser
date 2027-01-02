@@ -3871,7 +3871,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 180)
 			(layer "F.Fab")
 			(uuid "b12842ef-247b-4534-814e-1e02c2943149")
@@ -3894,7 +3894,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3906,7 +3906,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3932,7 +3932,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3945,7 +3945,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3984,7 +3984,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5319,7 +5319,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "e9904bd7-f12d-4b0c-ac07-fd651933fe9e")
@@ -5342,7 +5342,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -5354,7 +5354,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5380,7 +5380,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5393,7 +5393,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5432,7 +5432,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5566,7 +5566,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "eaebc1a3-4cdb-4b9c-9f4c-83fdc2c83001")
@@ -5589,7 +5589,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -5601,7 +5601,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5627,7 +5627,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5640,7 +5640,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5679,7 +5679,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6060,7 +6060,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "123fd73a-be19-41aa-946f-52339f8f8981")
@@ -6083,7 +6083,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -6095,7 +6095,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6121,7 +6121,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6134,7 +6134,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6173,7 +6173,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6923,7 +6923,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 0)
 			(layer "F.Fab")
 			(uuid "94f9a6ae-d895-47cf-a4d9-d07fdb3f9339")
@@ -6946,7 +6946,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6958,7 +6958,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6984,7 +6984,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6997,7 +6997,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7036,7 +7036,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7390,7 +7390,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 180)
 			(layer "F.Fab")
 			(uuid "60dd188e-8f35-40c7-aff2-c9a2fe445937")
@@ -7413,7 +7413,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -7425,7 +7425,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7451,7 +7451,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7464,7 +7464,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7503,7 +7503,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8364,7 +8364,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 90)
 			(layer "F.Fab")
 			(uuid "0e46a010-d83a-48ab-ad1e-977b78183f27")
@@ -8387,7 +8387,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8399,7 +8399,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8425,7 +8425,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8438,7 +8438,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8477,7 +8477,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9509,7 +9509,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 0)
 			(layer "F.Fab")
 			(uuid "9d6a52ec-45b5-4d8b-a1b6-79350d10029c")
@@ -9532,7 +9532,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9544,7 +9544,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9570,7 +9570,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9583,7 +9583,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9622,7 +9622,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15365,7 +15365,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 0)
 			(layer "F.Fab")
 			(uuid "0afb1354-65ba-4b93-8d9d-e5e2284cf903")
@@ -15388,7 +15388,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15400,7 +15400,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15426,7 +15426,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15439,7 +15439,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15478,7 +15478,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15829,7 +15829,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 180)
 			(layer "F.Fab")
 			(uuid "cca942ca-f0a5-49cb-85a6-ec93d8778c76")
@@ -15852,7 +15852,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -15864,7 +15864,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15890,7 +15890,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15903,7 +15903,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15942,7 +15942,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17814,7 +17814,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 180)
 			(layer "F.Fab")
 			(uuid "cf8bc83a-bd25-4f63-aab5-f680b4715ed4")
@@ -17837,7 +17837,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -17849,7 +17849,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17875,7 +17875,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17888,7 +17888,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17927,7 +17927,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19143,7 +19143,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "6dbabda9-bfb7-474f-ac40-ca93810e2462")
@@ -19166,7 +19166,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -19178,7 +19178,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19204,7 +19204,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19217,7 +19217,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19256,7 +19256,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19390,7 +19390,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 90)
 			(layer "F.Fab")
 			(uuid "13cc7f6e-543f-443e-a217-42e51d71d1db")
@@ -19413,7 +19413,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19425,7 +19425,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19451,7 +19451,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19464,7 +19464,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19503,7 +19503,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19637,7 +19637,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 0)
 			(layer "F.Fab")
 			(uuid "6fbf2050-5212-44c4-a600-3ca0b2863b6a")
@@ -19660,7 +19660,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19672,7 +19672,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19698,7 +19698,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19711,7 +19711,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19750,7 +19750,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21470,7 +21470,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 90)
 			(layer "F.Fab")
 			(uuid "7843e00a-497b-4a22-9423-90335b04ccf7")
@@ -21493,7 +21493,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -21505,7 +21505,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21531,7 +21531,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21544,7 +21544,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21583,7 +21583,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22403,7 +22403,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "d30a4156-1137-4ea4-ab19-481e59385893")
@@ -22426,7 +22426,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -22438,7 +22438,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22464,7 +22464,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22477,7 +22477,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22516,7 +22516,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25701,7 +25701,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 0)
 			(layer "F.Fab")
 			(uuid "e6dec60e-ab33-40c4-bd91-e180e1aa1cda")
@@ -25724,7 +25724,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25736,7 +25736,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25762,7 +25762,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25775,7 +25775,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25814,7 +25814,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26195,7 +26195,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 0)
 			(layer "F.Fab")
 			(uuid "027a08ca-178b-466e-a8b6-daa0b94dfdcb")
@@ -26218,7 +26218,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26230,7 +26230,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26256,7 +26256,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26269,7 +26269,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26308,7 +26308,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28327,7 +28327,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "71584362-fcb2-44e2-8184-07cbf5963b95")
@@ -28350,7 +28350,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -28362,7 +28362,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28388,7 +28388,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28401,7 +28401,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28440,7 +28440,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30941,7 +30941,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "a1559636-175b-492f-b1b0-45aaa9505597")
@@ -30964,7 +30964,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -30976,7 +30976,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31002,7 +31002,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31015,7 +31015,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31054,7 +31054,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33055,7 +33055,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 180)
 			(layer "F.Fab")
 			(uuid "ca3e91b6-f6bf-48a9-bfb2-6f7e8d165364")
@@ -33078,7 +33078,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -33090,7 +33090,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33116,7 +33116,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33129,7 +33129,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33168,7 +33168,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36323,7 +36323,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "589fe2af-a83f-4853-9a0a-347093bfdae6")
@@ -36346,7 +36346,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -36358,7 +36358,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36384,7 +36384,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36397,7 +36397,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36436,7 +36436,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43462,7 +43462,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 180)
 			(layer "F.Fab")
 			(uuid "7f6d70b9-2bb4-4cd8-92d2-91c22f246ee1")
@@ -43485,7 +43485,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -43497,7 +43497,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43523,7 +43523,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43536,7 +43536,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43575,7 +43575,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -45846,7 +45846,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 0)
 			(layer "F.Fab")
 			(uuid "fa9925c8-c335-484a-aba4-368093fea8b3")
@@ -45869,7 +45869,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -45881,7 +45881,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45907,7 +45907,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45920,7 +45920,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45959,7 +45959,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -48534,7 +48534,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "60619e73-4b83-4bf5-a940-84935bd9808e")
@@ -48557,7 +48557,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -48569,7 +48569,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48595,7 +48595,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48608,7 +48608,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48647,7 +48647,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -48781,7 +48781,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "5804e3a8-63f5-422d-81b8-22e0d8111d1e")
@@ -48804,7 +48804,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -48816,7 +48816,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48842,7 +48842,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48855,7 +48855,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48894,7 +48894,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -49725,7 +49725,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 90)
 			(layer "F.Fab")
 			(uuid "41b709bd-55bf-4594-9295-ef66b7469487")
@@ -49748,7 +49748,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -49760,7 +49760,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49786,7 +49786,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49799,7 +49799,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49838,7 +49838,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -50886,7 +50886,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 180)
 			(layer "F.Fab")
 			(uuid "9a893000-7d6a-4488-848a-b7c6862358dc")
@@ -50909,7 +50909,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -50921,7 +50921,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50947,7 +50947,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50960,7 +50960,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50999,7 +50999,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52046,7 +52046,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 180)
 			(layer "F.Fab")
 			(uuid "81ccf060-a31c-4e99-80f0-ebbc7b130ab3")
@@ -52069,7 +52069,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -52081,7 +52081,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52107,7 +52107,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52120,7 +52120,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52159,7 +52159,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52513,7 +52513,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 90)
 			(layer "F.Fab")
 			(uuid "1eec71cd-bf13-4f33-b29f-49835dcb6fb9")
@@ -52536,7 +52536,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -52548,7 +52548,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52574,7 +52574,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52587,7 +52587,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52626,7 +52626,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52760,7 +52760,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 90)
 			(layer "F.Fab")
 			(uuid "984a6ffe-e012-4304-9b6d-b18326b3c2b7")
@@ -52783,7 +52783,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -52795,7 +52795,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52821,7 +52821,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52834,7 +52834,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52873,7 +52873,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -53007,7 +53007,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 180)
 			(layer "F.Fab")
 			(uuid "484adb80-e616-4750-a083-3f87c5789663")
@@ -53030,7 +53030,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -53042,7 +53042,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53068,7 +53068,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53081,7 +53081,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -53120,7 +53120,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -55165,7 +55165,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "430c1b1b-0900-4cb8-ae66-d5e1b7412cb9")
@@ -55188,7 +55188,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -55200,7 +55200,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55226,7 +55226,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55239,7 +55239,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55278,7 +55278,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -58468,7 +58468,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "09daf609-8071-443b-8039-e2e6b1e083a5")
@@ -58491,7 +58491,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -58503,7 +58503,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58529,7 +58529,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58542,7 +58542,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58581,7 +58581,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -58715,7 +58715,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "2d36ed08-0498-4486-9d9e-7067e9e27cf5")
@@ -58738,7 +58738,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -58750,7 +58750,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58776,7 +58776,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58789,7 +58789,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58828,7 +58828,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -60870,7 +60870,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 90)
 			(layer "F.Fab")
 			(uuid "695b46b0-d932-40c8-a4e0-1cf22be12b5d")
@@ -60893,7 +60893,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -60905,7 +60905,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -60931,7 +60931,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -60944,7 +60944,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -60983,7 +60983,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -62446,7 +62446,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 180)
 			(layer "F.Fab")
 			(uuid "2827ea92-aa61-4d0f-b601-6263a59311ae")
@@ -62469,7 +62469,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -62481,7 +62481,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62507,7 +62507,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62520,7 +62520,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62559,7 +62559,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -63310,7 +63310,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 90)
 			(layer "F.Fab")
 			(uuid "4e510112-4232-4c49-a01f-0bb0ca72b1c7")
@@ -63333,7 +63333,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -63345,7 +63345,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -63371,7 +63371,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -63384,7 +63384,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -63423,7 +63423,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -67303,7 +67303,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "03f3f628-cd7e-417c-8caa-84e8751b9faf")
@@ -67326,7 +67326,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -67338,7 +67338,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -67364,7 +67364,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -67377,7 +67377,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -67416,7 +67416,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -69429,7 +69429,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 0)
 			(layer "F.Fab")
 			(uuid "cd107974-9a0b-46b0-9594-2986a31c2b8f")
@@ -69452,7 +69452,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -69464,7 +69464,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -69490,7 +69490,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -69503,7 +69503,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -69542,7 +69542,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -70740,7 +70740,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 90)
 			(layer "F.Fab")
 			(uuid "57f687b3-dc54-486c-b7f8-3b3fce7edf4f")
@@ -70763,7 +70763,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -70775,7 +70775,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70801,7 +70801,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70814,7 +70814,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70853,7 +70853,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -72971,7 +72971,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "9b2892ca-0901-4b15-8775-f21b868c7f9e")
@@ -72994,7 +72994,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -73006,7 +73006,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -73032,7 +73032,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -73045,7 +73045,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -73084,7 +73084,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -74285,7 +74285,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "383b53aa-b365-4033-9690-2824e2c65630")
@@ -74308,7 +74308,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -74320,7 +74320,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74346,7 +74346,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74359,7 +74359,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74398,7 +74398,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -74532,7 +74532,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 0)
 			(layer "F.Fab")
 			(uuid "dfbf094a-1ea5-44d8-bd20-d96aab21930a")
@@ -74555,7 +74555,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -74567,7 +74567,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74593,7 +74593,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74606,7 +74606,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -74645,7 +74645,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -76376,7 +76376,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 180)
 			(layer "F.Fab")
 			(uuid "25cf5a7b-6bd5-4c0b-afea-559fca5894fe")
@@ -76399,7 +76399,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -76411,7 +76411,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76437,7 +76437,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76450,7 +76450,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76489,7 +76489,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -76623,7 +76623,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 0)
 			(layer "F.Fab")
 			(uuid "4d9ec804-b3c0-4f29-bf42-bd7f2a6e2cf7")
@@ -76646,7 +76646,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -76658,7 +76658,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76684,7 +76684,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76697,7 +76697,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76736,7 +76736,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -76870,7 +76870,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 0)
 			(layer "F.Fab")
 			(uuid "8d119cbc-6be3-4301-a1dc-3ce4b8208be1")
@@ -76893,7 +76893,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -76905,7 +76905,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76931,7 +76931,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76944,7 +76944,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -76983,7 +76983,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -79591,7 +79591,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 0)
 			(layer "F.Fab")
 			(uuid "82089073-3b8f-4a59-846b-f1b9d268009b")
@@ -79614,7 +79614,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -79626,7 +79626,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -79652,7 +79652,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -79665,7 +79665,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -79704,7 +79704,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -80085,7 +80085,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 90)
 			(layer "F.Fab")
 			(uuid "402efe71-4aa7-42f0-832b-1f9b63686295")
@@ -80108,7 +80108,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -80120,7 +80120,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80146,7 +80146,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80159,7 +80159,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -80198,7 +80198,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -81277,7 +81277,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 180)
 			(layer "F.Fab")
 			(uuid "47883d1c-36cc-4564-8352-a9765d01037f")
@@ -81300,7 +81300,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -81312,7 +81312,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81338,7 +81338,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81351,7 +81351,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -81390,7 +81390,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -83014,7 +83014,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 0.09 -1.61 270)
 			(layer "F.Fab")
 			(uuid "231ae542-930d-476c-844f-a38cded3197b")
@@ -83037,7 +83037,7 @@
 				)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -83049,7 +83049,7 @@
 				)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83075,7 +83075,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83088,7 +83088,7 @@
 				)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83127,7 +83127,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)

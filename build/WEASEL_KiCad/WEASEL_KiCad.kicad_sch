@@ -24526,7 +24526,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 173.99 90)
 			(effects
 				(font
@@ -24554,7 +24554,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 171.45 0)
 			(effects
 				(font
@@ -24563,7 +24563,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 173.99 0)
 			(effects
 				(font
@@ -24583,7 +24583,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 173.99 0)
 			(effects
 				(font
@@ -24593,7 +24593,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 167.64 90)
 			(effects
 				(font
@@ -24619,7 +24619,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 173.99 0)
 			(effects
 				(font
@@ -24874,7 +24874,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 102.87 90)
 			(effects
 				(font
@@ -24902,7 +24902,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 100.33 0)
 			(effects
 				(font
@@ -24911,7 +24911,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 102.87 0)
 			(effects
 				(font
@@ -24931,7 +24931,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 102.87 0)
 			(effects
 				(font
@@ -24941,7 +24941,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 96.52 90)
 			(effects
 				(font
@@ -24967,7 +24967,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 102.87 0)
 			(effects
 				(font
@@ -25505,7 +25505,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 90.17 90)
 			(effects
 				(font
@@ -25533,7 +25533,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 87.63 0)
 			(effects
 				(font
@@ -25542,7 +25542,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 90.17 0)
 			(effects
 				(font
@@ -25562,7 +25562,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 90.17 0)
 			(effects
 				(font
@@ -25572,7 +25572,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 83.82 90)
 			(effects
 				(font
@@ -25598,7 +25598,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 90.17 0)
 			(effects
 				(font
@@ -26258,7 +26258,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 158.75 90)
 			(effects
 				(font
@@ -26286,7 +26286,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 156.21 0)
 			(effects
 				(font
@@ -26295,7 +26295,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 158.75 0)
 			(effects
 				(font
@@ -26315,7 +26315,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 158.75 0)
 			(effects
 				(font
@@ -26325,7 +26325,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 152.4 90)
 			(effects
 				(font
@@ -26351,7 +26351,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 158.75 0)
 			(effects
 				(font
@@ -26481,7 +26481,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 85.09 90)
 			(effects
 				(font
@@ -26509,7 +26509,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 82.55 0)
 			(effects
 				(font
@@ -26518,7 +26518,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 85.09 0)
 			(effects
 				(font
@@ -26538,7 +26538,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 85.09 0)
 			(effects
 				(font
@@ -26548,7 +26548,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 78.74 90)
 			(effects
 				(font
@@ -26574,7 +26574,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 85.09 0)
 			(effects
 				(font
@@ -26839,7 +26839,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 107.95 90)
 			(effects
 				(font
@@ -26867,7 +26867,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 105.41 0)
 			(effects
 				(font
@@ -26876,7 +26876,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 107.95 0)
 			(effects
 				(font
@@ -26896,7 +26896,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 107.95 0)
 			(effects
 				(font
@@ -26906,7 +26906,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 101.6 90)
 			(effects
 				(font
@@ -26932,7 +26932,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 107.95 0)
 			(effects
 				(font
@@ -28420,7 +28420,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 153.67 90)
 			(effects
 				(font
@@ -28448,7 +28448,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 151.13 0)
 			(effects
 				(font
@@ -28457,7 +28457,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 153.67 0)
 			(effects
 				(font
@@ -28477,7 +28477,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 153.67 0)
 			(effects
 				(font
@@ -28487,7 +28487,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 147.32 90)
 			(effects
 				(font
@@ -28513,7 +28513,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 153.67 0)
 			(effects
 				(font
@@ -29801,7 +29801,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 118.11 90)
 			(effects
 				(font
@@ -29829,7 +29829,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 115.57 0)
 			(effects
 				(font
@@ -29838,7 +29838,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 118.11 0)
 			(effects
 				(font
@@ -29858,7 +29858,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 118.11 0)
 			(effects
 				(font
@@ -29868,7 +29868,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 111.76 90)
 			(effects
 				(font
@@ -29894,7 +29894,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 118.11 0)
 			(effects
 				(font
@@ -30791,7 +30791,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 181.61 90)
 			(effects
 				(font
@@ -30819,7 +30819,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 179.07 0)
 			(effects
 				(font
@@ -30828,7 +30828,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 181.61 0)
 			(effects
 				(font
@@ -30848,7 +30848,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 181.61 0)
 			(effects
 				(font
@@ -30858,7 +30858,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 175.26 90)
 			(effects
 				(font
@@ -30884,7 +30884,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 181.61 0)
 			(effects
 				(font
@@ -31292,7 +31292,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 100.33 90)
 			(effects
 				(font
@@ -31320,7 +31320,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 97.79 0)
 			(effects
 				(font
@@ -31329,7 +31329,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 100.33 0)
 			(effects
 				(font
@@ -31349,7 +31349,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 100.33 0)
 			(effects
 				(font
@@ -31359,7 +31359,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 93.98 90)
 			(effects
 				(font
@@ -31385,7 +31385,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 100.33 0)
 			(effects
 				(font
@@ -33422,7 +33422,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 97.79 90)
 			(effects
 				(font
@@ -33450,7 +33450,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 95.25 0)
 			(effects
 				(font
@@ -33459,7 +33459,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 97.79 0)
 			(effects
 				(font
@@ -33479,7 +33479,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 97.79 0)
 			(effects
 				(font
@@ -33489,7 +33489,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 91.44 90)
 			(effects
 				(font
@@ -33515,7 +33515,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 97.79 0)
 			(effects
 				(font
@@ -34629,7 +34629,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 115.57 90)
 			(effects
 				(font
@@ -34657,7 +34657,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 113.03 0)
 			(effects
 				(font
@@ -34666,7 +34666,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 115.57 0)
 			(effects
 				(font
@@ -34686,7 +34686,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 115.57 0)
 			(effects
 				(font
@@ -34696,7 +34696,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 109.22 90)
 			(effects
 				(font
@@ -34722,7 +34722,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 115.57 0)
 			(effects
 				(font
@@ -34764,7 +34764,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 85.09 90)
 			(effects
 				(font
@@ -34792,7 +34792,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 82.55 0)
 			(effects
 				(font
@@ -34801,7 +34801,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 85.09 0)
 			(effects
 				(font
@@ -34821,7 +34821,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 85.09 0)
 			(effects
 				(font
@@ -34831,7 +34831,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 78.74 90)
 			(effects
 				(font
@@ -34857,7 +34857,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 85.09 0)
 			(effects
 				(font
@@ -35575,7 +35575,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 171.45 90)
 			(effects
 				(font
@@ -35603,7 +35603,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 168.91 0)
 			(effects
 				(font
@@ -35612,7 +35612,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 171.45 0)
 			(effects
 				(font
@@ -35632,7 +35632,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 171.45 0)
 			(effects
 				(font
@@ -35642,7 +35642,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 165.1 90)
 			(effects
 				(font
@@ -35668,7 +35668,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 171.45 0)
 			(effects
 				(font
@@ -36107,7 +36107,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 123.19 90)
 			(effects
 				(font
@@ -36135,7 +36135,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 120.65 0)
 			(effects
 				(font
@@ -36144,7 +36144,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 123.19 0)
 			(effects
 				(font
@@ -36164,7 +36164,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 123.19 0)
 			(effects
 				(font
@@ -36174,7 +36174,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 116.84 90)
 			(effects
 				(font
@@ -36200,7 +36200,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 123.19 0)
 			(effects
 				(font
@@ -36242,7 +36242,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 100.33 90)
 			(effects
 				(font
@@ -36270,7 +36270,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 97.79 0)
 			(effects
 				(font
@@ -36279,7 +36279,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 100.33 0)
 			(effects
 				(font
@@ -36299,7 +36299,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 100.33 0)
 			(effects
 				(font
@@ -36309,7 +36309,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 93.98 90)
 			(effects
 				(font
@@ -36335,7 +36335,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 100.33 0)
 			(effects
 				(font
@@ -36458,7 +36458,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 151.13 90)
 			(effects
 				(font
@@ -36486,7 +36486,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 148.59 0)
 			(effects
 				(font
@@ -36495,7 +36495,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 151.13 0)
 			(effects
 				(font
@@ -36515,7 +36515,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 151.13 0)
 			(effects
 				(font
@@ -36525,7 +36525,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 144.78 90)
 			(effects
 				(font
@@ -36551,7 +36551,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 151.13 0)
 			(effects
 				(font
@@ -38098,7 +38098,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 156.21 90)
 			(effects
 				(font
@@ -38126,7 +38126,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 153.67 0)
 			(effects
 				(font
@@ -38135,7 +38135,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 156.21 0)
 			(effects
 				(font
@@ -38155,7 +38155,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 156.21 0)
 			(effects
 				(font
@@ -38165,7 +38165,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 149.86 90)
 			(effects
 				(font
@@ -38191,7 +38191,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 156.21 0)
 			(effects
 				(font
@@ -38843,7 +38843,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 156.21 90)
 			(effects
 				(font
@@ -38871,7 +38871,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 153.67 0)
 			(effects
 				(font
@@ -38880,7 +38880,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 156.21 0)
 			(effects
 				(font
@@ -38900,7 +38900,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 156.21 0)
 			(effects
 				(font
@@ -38910,7 +38910,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 149.86 90)
 			(effects
 				(font
@@ -38936,7 +38936,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 156.21 0)
 			(effects
 				(font
@@ -40751,7 +40751,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 179.07 90)
 			(effects
 				(font
@@ -40779,7 +40779,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 176.53 0)
 			(effects
 				(font
@@ -40788,7 +40788,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 179.07 0)
 			(effects
 				(font
@@ -40808,7 +40808,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 179.07 0)
 			(effects
 				(font
@@ -40818,7 +40818,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 172.72 90)
 			(effects
 				(font
@@ -40844,7 +40844,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 179.07 0)
 			(effects
 				(font
@@ -41050,7 +41050,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 184.15 90)
 			(effects
 				(font
@@ -41078,7 +41078,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 181.61 0)
 			(effects
 				(font
@@ -41087,7 +41087,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 184.15 0)
 			(effects
 				(font
@@ -41107,7 +41107,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 184.15 0)
 			(effects
 				(font
@@ -41117,7 +41117,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 177.8 90)
 			(effects
 				(font
@@ -41143,7 +41143,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 184.15 0)
 			(effects
 				(font
@@ -41490,7 +41490,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 113.03 90)
 			(effects
 				(font
@@ -41518,7 +41518,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 110.49 0)
 			(effects
 				(font
@@ -41527,7 +41527,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 113.03 0)
 			(effects
 				(font
@@ -41547,7 +41547,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 113.03 0)
 			(effects
 				(font
@@ -41557,7 +41557,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 106.68 90)
 			(effects
 				(font
@@ -41583,7 +41583,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 113.03 0)
 			(effects
 				(font
@@ -42189,7 +42189,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 92.71 90)
 			(effects
 				(font
@@ -42217,7 +42217,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 90.17 0)
 			(effects
 				(font
@@ -42226,7 +42226,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 92.71 0)
 			(effects
 				(font
@@ -42246,7 +42246,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 92.71 0)
 			(effects
 				(font
@@ -42256,7 +42256,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 86.36 90)
 			(effects
 				(font
@@ -42282,7 +42282,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 92.71 0)
 			(effects
 				(font
@@ -42324,7 +42324,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 87.63 90)
 			(effects
 				(font
@@ -42352,7 +42352,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 85.09 0)
 			(effects
 				(font
@@ -42361,7 +42361,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 87.63 0)
 			(effects
 				(font
@@ -42381,7 +42381,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 87.63 0)
 			(effects
 				(font
@@ -42391,7 +42391,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 81.28 90)
 			(effects
 				(font
@@ -42417,7 +42417,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 87.63 0)
 			(effects
 				(font
@@ -42810,7 +42810,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 176.53 90)
 			(effects
 				(font
@@ -42838,7 +42838,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 173.99 0)
 			(effects
 				(font
@@ -42847,7 +42847,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 176.53 0)
 			(effects
 				(font
@@ -42867,7 +42867,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 176.53 0)
 			(effects
 				(font
@@ -42877,7 +42877,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 170.18 90)
 			(effects
 				(font
@@ -42903,7 +42903,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 176.53 0)
 			(effects
 				(font
@@ -43025,7 +43025,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 107.95 90)
 			(effects
 				(font
@@ -43053,7 +43053,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 105.41 0)
 			(effects
 				(font
@@ -43062,7 +43062,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 107.95 0)
 			(effects
 				(font
@@ -43082,7 +43082,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 107.95 0)
 			(effects
 				(font
@@ -43092,7 +43092,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 101.6 90)
 			(effects
 				(font
@@ -43118,7 +43118,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 107.95 0)
 			(effects
 				(font
@@ -43315,7 +43315,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 189.23 90)
 			(effects
 				(font
@@ -43343,7 +43343,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 186.69 0)
 			(effects
 				(font
@@ -43352,7 +43352,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 189.23 0)
 			(effects
 				(font
@@ -43372,7 +43372,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 189.23 0)
 			(effects
 				(font
@@ -43382,7 +43382,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 182.88 90)
 			(effects
 				(font
@@ -43408,7 +43408,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 189.23 0)
 			(effects
 				(font
@@ -43528,7 +43528,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 110.49 90)
 			(effects
 				(font
@@ -43556,7 +43556,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 107.95 0)
 			(effects
 				(font
@@ -43565,7 +43565,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 110.49 0)
 			(effects
 				(font
@@ -43585,7 +43585,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 110.49 0)
 			(effects
 				(font
@@ -43595,7 +43595,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 104.14 90)
 			(effects
 				(font
@@ -43621,7 +43621,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 110.49 0)
 			(effects
 				(font
@@ -43888,7 +43888,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 90.17 90)
 			(effects
 				(font
@@ -43916,7 +43916,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 87.63 0)
 			(effects
 				(font
@@ -43925,7 +43925,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 90.17 0)
 			(effects
 				(font
@@ -43945,7 +43945,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 90.17 0)
 			(effects
 				(font
@@ -43955,7 +43955,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 83.82 90)
 			(effects
 				(font
@@ -43981,7 +43981,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 90.17 0)
 			(effects
 				(font
@@ -44023,7 +44023,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 113.03 90)
 			(effects
 				(font
@@ -44051,7 +44051,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 110.49 0)
 			(effects
 				(font
@@ -44060,7 +44060,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 113.03 0)
 			(effects
 				(font
@@ -44080,7 +44080,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 113.03 0)
 			(effects
 				(font
@@ -44090,7 +44090,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 106.68 90)
 			(effects
 				(font
@@ -44116,7 +44116,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 113.03 0)
 			(effects
 				(font
@@ -44997,7 +44997,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 123.19 90)
 			(effects
 				(font
@@ -45025,7 +45025,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 120.65 0)
 			(effects
 				(font
@@ -45034,7 +45034,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 123.19 0)
 			(effects
 				(font
@@ -45054,7 +45054,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 123.19 0)
 			(effects
 				(font
@@ -45064,7 +45064,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 116.84 90)
 			(effects
 				(font
@@ -45090,7 +45090,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 123.19 0)
 			(effects
 				(font
@@ -45132,7 +45132,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 151.13 90)
 			(effects
 				(font
@@ -45160,7 +45160,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 148.59 0)
 			(effects
 				(font
@@ -45169,7 +45169,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 151.13 0)
 			(effects
 				(font
@@ -45189,7 +45189,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 151.13 0)
 			(effects
 				(font
@@ -45199,7 +45199,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 144.78 90)
 			(effects
 				(font
@@ -45225,7 +45225,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 151.13 0)
 			(effects
 				(font
@@ -45763,7 +45763,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 148.59 90)
 			(effects
 				(font
@@ -45791,7 +45791,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 146.05 0)
 			(effects
 				(font
@@ -45800,7 +45800,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 148.59 0)
 			(effects
 				(font
@@ -45820,7 +45820,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 148.59 0)
 			(effects
 				(font
@@ -45830,7 +45830,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 142.24 90)
 			(effects
 				(font
@@ -45856,7 +45856,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 148.59 0)
 			(effects
 				(font
@@ -46843,7 +46843,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 161.29 90)
 			(effects
 				(font
@@ -46871,7 +46871,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 158.75 0)
 			(effects
 				(font
@@ -46880,7 +46880,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 161.29 0)
 			(effects
 				(font
@@ -46900,7 +46900,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 161.29 0)
 			(effects
 				(font
@@ -46910,7 +46910,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 154.94 90)
 			(effects
 				(font
@@ -46936,7 +46936,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 161.29 0)
 			(effects
 				(font
@@ -48301,7 +48301,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 125.73 90)
 			(effects
 				(font
@@ -48329,7 +48329,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 123.19 0)
 			(effects
 				(font
@@ -48338,7 +48338,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 125.73 0)
 			(effects
 				(font
@@ -48358,7 +48358,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 125.73 0)
 			(effects
 				(font
@@ -48368,7 +48368,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 119.38 90)
 			(effects
 				(font
@@ -48394,7 +48394,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 125.73 0)
 			(effects
 				(font
@@ -48746,7 +48746,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 166.37 90)
 			(effects
 				(font
@@ -48774,7 +48774,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 163.83 0)
 			(effects
 				(font
@@ -48783,7 +48783,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 166.37 0)
 			(effects
 				(font
@@ -48803,7 +48803,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 166.37 0)
 			(effects
 				(font
@@ -48813,7 +48813,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 160.02 90)
 			(effects
 				(font
@@ -48839,7 +48839,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 166.37 0)
 			(effects
 				(font
@@ -49124,7 +49124,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 125.73 90)
 			(effects
 				(font
@@ -49152,7 +49152,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 123.19 0)
 			(effects
 				(font
@@ -49161,7 +49161,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 125.73 0)
 			(effects
 				(font
@@ -49181,7 +49181,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 125.73 0)
 			(effects
 				(font
@@ -49191,7 +49191,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 119.38 90)
 			(effects
 				(font
@@ -49217,7 +49217,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 125.73 0)
 			(effects
 				(font
@@ -49347,7 +49347,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 120.65 90)
 			(effects
 				(font
@@ -49375,7 +49375,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 118.11 0)
 			(effects
 				(font
@@ -49384,7 +49384,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 120.65 0)
 			(effects
 				(font
@@ -49404,7 +49404,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 120.65 0)
 			(effects
 				(font
@@ -49414,7 +49414,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 114.3 90)
 			(effects
 				(font
@@ -49440,7 +49440,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 120.65 0)
 			(effects
 				(font
@@ -49637,7 +49637,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 115.57 90)
 			(effects
 				(font
@@ -49665,7 +49665,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 113.03 0)
 			(effects
 				(font
@@ -49674,7 +49674,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 115.57 0)
 			(effects
 				(font
@@ -49694,7 +49694,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 115.57 0)
 			(effects
 				(font
@@ -49704,7 +49704,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 109.22 90)
 			(effects
 				(font
@@ -49730,7 +49730,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 115.57 0)
 			(effects
 				(font
@@ -50063,7 +50063,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 92.71 90)
 			(effects
 				(font
@@ -50091,7 +50091,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 90.17 0)
 			(effects
 				(font
@@ -50100,7 +50100,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 92.71 0)
 			(effects
 				(font
@@ -50120,7 +50120,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 92.71 0)
 			(effects
 				(font
@@ -50130,7 +50130,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 86.36 90)
 			(effects
 				(font
@@ -50156,7 +50156,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 92.71 0)
 			(effects
 				(font
@@ -50198,7 +50198,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 95.25 90)
 			(effects
 				(font
@@ -50226,7 +50226,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 92.71 0)
 			(effects
 				(font
@@ -50235,7 +50235,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 95.25 0)
 			(effects
 				(font
@@ -50255,7 +50255,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 95.25 0)
 			(effects
 				(font
@@ -50265,7 +50265,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 88.9 90)
 			(effects
 				(font
@@ -50291,7 +50291,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 95.25 0)
 			(effects
 				(font
@@ -50333,7 +50333,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 120.65 90)
 			(effects
 				(font
@@ -50361,7 +50361,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 118.11 0)
 			(effects
 				(font
@@ -50370,7 +50370,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 120.65 0)
 			(effects
 				(font
@@ -50390,7 +50390,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 120.65 0)
 			(effects
 				(font
@@ -50400,7 +50400,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 114.3 90)
 			(effects
 				(font
@@ -50426,7 +50426,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 120.65 0)
 			(effects
 				(font
@@ -52623,7 +52623,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 153.67 90)
 			(effects
 				(font
@@ -52651,7 +52651,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 151.13 0)
 			(effects
 				(font
@@ -52660,7 +52660,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 153.67 0)
 			(effects
 				(font
@@ -52680,7 +52680,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 153.67 0)
 			(effects
 				(font
@@ -52690,7 +52690,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 147.32 90)
 			(effects
 				(font
@@ -52716,7 +52716,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 153.67 0)
 			(effects
 				(font
@@ -52758,7 +52758,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 87.63 90)
 			(effects
 				(font
@@ -52786,7 +52786,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 85.09 0)
 			(effects
 				(font
@@ -52795,7 +52795,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 87.63 0)
 			(effects
 				(font
@@ -52815,7 +52815,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 87.63 0)
 			(effects
 				(font
@@ -52825,7 +52825,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 81.28 90)
 			(effects
 				(font
@@ -52851,7 +52851,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 87.63 0)
 			(effects
 				(font
@@ -55375,7 +55375,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 110.49 90)
 			(effects
 				(font
@@ -55403,7 +55403,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 107.95 0)
 			(effects
 				(font
@@ -55412,7 +55412,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 110.49 0)
 			(effects
 				(font
@@ -55432,7 +55432,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 110.49 0)
 			(effects
 				(font
@@ -55442,7 +55442,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 104.14 90)
 			(effects
 				(font
@@ -55468,7 +55468,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 110.49 0)
 			(effects
 				(font
@@ -56166,7 +56166,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 97.79 90)
 			(effects
 				(font
@@ -56194,7 +56194,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 95.25 0)
 			(effects
 				(font
@@ -56203,7 +56203,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 97.79 0)
 			(effects
 				(font
@@ -56223,7 +56223,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 97.79 0)
 			(effects
 				(font
@@ -56233,7 +56233,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 91.44 90)
 			(effects
 				(font
@@ -56259,7 +56259,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 97.79 0)
 			(effects
 				(font
@@ -56368,7 +56368,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 118.11 90)
 			(effects
 				(font
@@ -56396,7 +56396,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 115.57 0)
 			(effects
 				(font
@@ -56405,7 +56405,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 118.11 0)
 			(effects
 				(font
@@ -56425,7 +56425,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 118.11 0)
 			(effects
 				(font
@@ -56435,7 +56435,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 111.76 90)
 			(effects
 				(font
@@ -56461,7 +56461,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 118.11 0)
 			(effects
 				(font
@@ -56581,7 +56581,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 186.69 90)
 			(effects
 				(font
@@ -56609,7 +56609,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 184.15 0)
 			(effects
 				(font
@@ -56618,7 +56618,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 186.69 0)
 			(effects
 				(font
@@ -56638,7 +56638,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 186.69 0)
 			(effects
 				(font
@@ -56648,7 +56648,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 180.34 90)
 			(effects
 				(font
@@ -56674,7 +56674,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 186.69 0)
 			(effects
 				(font
@@ -58770,7 +58770,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 102.87 90)
 			(effects
 				(font
@@ -58798,7 +58798,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 100.33 0)
 			(effects
 				(font
@@ -58807,7 +58807,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 102.87 0)
 			(effects
 				(font
@@ -58827,7 +58827,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 102.87 0)
 			(effects
 				(font
@@ -58837,7 +58837,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 96.52 90)
 			(effects
 				(font
@@ -58863,7 +58863,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 102.87 0)
 			(effects
 				(font
@@ -59330,7 +59330,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 524.51 148.59 90)
 			(effects
 				(font
@@ -59358,7 +59358,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 524.51 146.05 0)
 			(effects
 				(font
@@ -59367,7 +59367,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 532.384 148.59 0)
 			(effects
 				(font
@@ -59387,7 +59387,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 535.432 148.59 0)
 			(effects
 				(font
@@ -59397,7 +59397,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 524.51 142.24 90)
 			(effects
 				(font
@@ -59423,7 +59423,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 537.21 148.59 0)
 			(effects
 				(font
@@ -60301,7 +60301,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "330R"
 			(at 618.49 95.25 90)
 			(effects
 				(font
@@ -60329,7 +60329,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "47R, 1%, 1/10W, 0603"
+		(property "Description" "330R, 1%, 1/10W, 0603"
 			(at 618.49 92.71 0)
 			(effects
 				(font
@@ -60338,7 +60338,7 @@
 				(hide yes)
 			)
 		)
-		(property "Specifications" "47R, 1%, 1/10W, 0603"
+		(property "Specifications" "330R, 1%, 1/10W, 0603"
 			(at 626.364 95.25 0)
 			(effects
 				(font
@@ -60358,7 +60358,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "0603WAF470JT5E"
+		(property "Part Number" "0603WAF3300T5E"
 			(at 629.412 95.25 0)
 			(effects
 				(font
@@ -60368,7 +60368,7 @@
 				(hide yes)
 			)
 		)
-		(property "Display" "47R"
+		(property "Display" "330R"
 			(at 618.49 88.9 90)
 			(effects
 				(font
@@ -60394,7 +60394,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C23182"
+		(property "LCSC Part #" "C23138"
 			(at 631.19 95.25 0)
 			(effects
 				(font

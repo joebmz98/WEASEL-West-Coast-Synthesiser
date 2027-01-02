@@ -104,7 +104,8 @@ bolts together with M3 screws and standoffs.
 The LEDs sit on the mainboard and shine up through 3.2 mm holes in the front panel. Fit them
 standing tall enough (or on spacers) that the lens reaches the panel. Brightness is set in
 firmware rather than by the resistors: the AW9523 sinks a regulated current from each LED
-(about half brightness by default). The 47R resistors to 3.3 V only limit the current.
+(20 % by default). The 330R resistors to 3.3 V only limit the current, to roughly 4 mA per LED,
+so settings above about 20-25 % look the same. Boards made before this change have 47R resistors.
 
 ### Pin map
 
@@ -230,7 +231,7 @@ To build it yourself:
 2. Open `src/WEASEL_FW/WEASEL_FW.ino`.
 3. Set the build options in `src/WEASEL_FW/config.h`:
    - `WEASEL_LED_SINK_WIRING`: `1` for the final board (LED cathodes on the AW9523, which sinks a set current), `0` for the prototype boards.
-   - `WEASEL_LED_BRIGHTNESS_PERCENT`: LED brightness on the final board, 0-100 (default 30). 100 % is about 18.5 mA per LED.
+   - `WEASEL_LED_BRIGHTNESS_PERCENT`: LED brightness on the final board, 0-100 (default 20). 100 % asks for about 18.5 mA per LED; the 330R resistors cap it at roughly 4 mA, so settings above about 20-25 % look the same.
    - `SEQ_STEP_SWITCHES_LATCHING`: `1` for toggle switches on the sequencer steps, `0` for momentary buttons.
    - `WEASEL_SHARED_MUX_SELECT`: `1` for the current board (both pot muxes on D0-D3), `0` for the prototype boards (second mux on D4, D5, D6, D10).
    - `WEASEL_COMPLEX_OVERSAMPLING`: `4` (default), `2`, or `1` for the 1.1.x complex oscillator (aliasing included), to compare.

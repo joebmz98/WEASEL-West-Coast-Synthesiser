@@ -16,7 +16,7 @@
 #define WEASEL_DEBUG 0
 
 // AW9523 LED wiring:
-//   1 = final board: D3V3 -> 47R -> LED anode, cathode -> AW9523 pin. The AW9523
+//   1 = final board: D3V3 -> 330R (47R on earlier boards) -> LED anode, cathode -> AW9523 pin. The AW9523
 //       sinks the current: pins run in constant-current LED mode, so a lit LED
 //       in the firmware is a lit LED on the panel, and the brightness is set
 //       below (WEASEL_LED_BRIGHTNESS_PERCENT).
@@ -26,8 +26,9 @@
 #define WEASEL_LED_SINK_WIRING 1
 
 // LED brightness (final board, WEASEL_LED_SINK_WIRING 1), 0-100 %.
-// 100 % = 18.5 mA per LED, about what the 47R resistors let through with the
-// pins fully on (the brightness before 1.2.1). 30 % = ~5.5 mA.
+// 100 % asks for 18.5 mA per LED, 20 % for ~3.7 mA. The 330R resistors cap the
+// current at roughly 4 mA (orange LEDs), so settings above about 20-25 % look the
+// same. Earlier boards with 47R resistors can reach the full 18.5 mA.
 // Every lit LED gets the same current, whatever its colour.
 #define WEASEL_LED_BRIGHTNESS_PERCENT 20
 
